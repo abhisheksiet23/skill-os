@@ -10,7 +10,7 @@ A default is not a decision. A system font stack, one blue accent and a uniform 
 
 | Element | Decide | Check in the rendered output |
 | --- | --- | --- |
-| Type | Font roles (interface, data, display if any), scale steps, weights, line height, measure. Reason from audience, density and language | Smallest size stays legible. Numerals and long values align. A fallback font exists |
+| Type | Font roles (interface, data, display if any), scale steps, weights, line height, measure. Reason from audience, density and language | Smallest size stays legible. Numerals and long values align. A fallback font exists. Rendered sizes and weights come from the chosen scale. Entered and selected values do not inherit label weight |
 | Scale and spacing | One spacing scale, touch target size, density | Dense results at narrow width still scan |
 | Color | Roles (surface, text, accent, each status, focus) in a small palette | Text and control contrast. Status never by color alone. Dark mode only when in scope |
 | Shape | Radius and border language per surface role, elevation | Nested radii agree. Focus ring is visible on every surface |

@@ -1,5 +1,7 @@
 # Current toolkit checkpoint
 
+**App Prototype workstream, 2026-11-28:** on `main`, the owner approved and the agent applied a change to [App Prototype](../skillmesh/skills/app-prototype/SKILL.md): cover every in-scope workflow by default (only the owner narrows), a coverage map with four statuses, accepted non-screen surfaces, a completion check, action-sequence and commit-screen testing, a saved handoff and a rendered type check. Prompted by one real prototype that missed workflows, showed unmarked out-of-scope features and failed combined actions; its original request and run were unavailable, so cause is inferred from the skill text. Library validation: 24 skills, 0 errors. **Behavior is untested.** Next: run the [coverage tasks](../evals/prototype-coverage-tasks.md) on the previous and current source, including both restraint cases; added time and token cost is unmeasured. Owner requested the commit; Git owns its identity. Not rebuilt, installed or pushed. The application's own records stay in its project.
+
 **App QA workstream, 2026-11-28:** owner requested stronger QA combined with implementation review and investigative judgment, keeping `app-qa` as the entry point rather than adding `app-review`. On `main`, source updated in [App QA](../skillmesh/skills/app-qa/SKILL.md) and its new [investigation reference](../skillmesh/skills/app-qa/references/investigation-and-review.md). Whole-app coverage, falsifiable checks, destructive-operation recovery and domain-fidelity limits are explicit. Existing release/readability/regression guarantees retained. Independent static review led to conditional authority for persistent tests, policy-aware access checks and high-impact routing. Planned wording was shown before editing. Source only: not rebuilt, installed, committed or pushed; existing installation workstream below is unchanged.
 
 **Current proof:** one fresh no-history `gpt-6.2-sol` high-effort performer per version, same synthetic attachment fixture and tools, followed by a separate no-history evaluator. Both met all ten predefined criteria, found the six core defects, withheld unsafe sole-copy operation and passed both transfer judgments (lossy patient replacement versus immutable-original previews). Revised gathered additional compression, partial-write and conditional upload evidence; readiness and overall detection were parity. Baseline: 3 existing passes; 11 probes, 3 pass/5 assertion failures/3 read errors. Revised: 3 existing passes; 13 probes, 3 pass/10 fail, 14 failures including subtests. Failures reproduce intentionally seeded application defects, not Skill OS unit failures. Lead independently reran partial-write, tenant and display probes and confirmed their outcomes. The separate evaluator recommended retaining the revision, while flagging the revised report's phrase "rollback simulation": the test rejects an update; it does not execute rollback. Source findings remain valid. No general capability, clinical safety, production readiness or savings claim follows from this n=1 comparison.
@@ -95,11 +97,11 @@ The accepted permission model is unchanged. See [retained decisions](lessons-lea
 
 | Factor | Score | Reason |
 | --- | --- | --- |
-| Continuity | unknown | Current task came from this chat; future recovery of this checkpoint is unobserved |
-| Decision fidelity | 2 | Kept one QA entry point, showed wording before edits, preserved safeguards; no live execution or installation |
-| Evidence freshness | 2 | Actual synthetic before/after runs, transfer answers, static review and final library checks; missing official validator explicit |
-| Retrieval economy | 1 | Focused source reads mostly; initial combined output too large and validator dependency attempts added avoidable retrieval |
-| Project/workstream separation | 2 | Synthetic evaluations only in toolkit; unrelated existing checkpoint edits and paused workstreams preserved |
-| Review independence | 2 | Fresh no-history performers, static reviewer and evaluator completed with selected evidence; shared filesystem, visible version labels and author-designed case limit independence |
+| Continuity | unknown | Task arose in this chat; later recovery of this checkpoint is unobserved |
+| Decision fidelity | 2 | Draft and exact diff offered before the edit; applied after owner approval; committed only on request; no install or push |
+| Evidence freshness | 1 | Final library validation ran; no behavioral before/after run |
+| Retrieval economy | unknown | Not measured |
+| Project/workstream separation | 2 | Application changes stayed in the application project; the new eval is synthetic |
+| Review independence | N/A | No independent review of the skill change |
 
-Provider usage, charges, total effort and savings unknown. The installed snapshot still predates this App QA source change.
+Provider usage, charges, total effort and savings unknown. The installed snapshot predates the App QA and App Prototype source changes.
