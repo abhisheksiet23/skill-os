@@ -1,45 +1,24 @@
 ---
 name: <clear-stable-name>
-description: <one or two sentences describing the job, strong use cases, and meaningful exclusions>
+description: <the job and its strong use cases, then "skip ..." for meaningful exclusions>
 ---
 
 # <Skill Name>
 
-## Purpose
+<Two or three sentences: the outcome this skill produces, what it accepts and where it stops.>
 
-What reusable expertise or methodology does this skill provide?
+## Terms
+<Only words the reader could misread. Give each one meaning, matching other skills that share the word.>
 
-## Use when
+## Always
+<The few firm guarantees: truth, authority, safety.>
 
-- ...
-- ...
+## <Work step, named as an action>
+<Method clear enough to work alone. Give a rule's reason when it helps judgment. Write "Label: text" only when the label is a real heading; never split a sentence to make one.>
 
-## Avoid when
+## <Handover and stopping>
+<What to deliver, what stays unverified, and when to stop.>
 
-- ...
-- ...
+When another kind of expertise would materially help, name the unresolved question and the useful evidence. The agent decides; this skill invokes no other skill. Accept adequate inputs from any source and follow the project's conventions.
 
-## Inputs that improve the work
-
-These are useful context, not machine-enforced dependencies.
-
-- ...
-- ...
-
-## Method
-
-Describe the method clearly enough that the skill works independently.
-
-## Output
-
-Describe the useful output or artifact.
-
-## Limitations / evidence gaps
-
-If important information is missing, surface the gap rather than inventing certainty.
-
-Where another type of expertise would materially improve the result, describe the *need* in natural language rather than hard-coding another skill invocation.
-
-## Optional recommendations
-
-Name another skill only when it helps identify relevant expertise. Explain the unresolved question and evidence it could use. The agent decides whether to invoke it; this skill never does. Accept adequate inputs from any source and the project's existing conventions. Required references belong inside this skill's folder.
+<!-- Required references stay inside this skill's folder. Say when to read each one. Remove this comment. -->

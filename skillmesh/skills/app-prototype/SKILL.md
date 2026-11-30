@@ -30,7 +30,7 @@ Inputs:
 - Adequate briefs and existing journeys are enough. A formal specification is not required, and missing records from earlier work are not missing requirements.
 - Use-case specification, when one exists: choose journeys and states from its actor goals, selected flows, alternatives, shared rules and done-checks.
 - Analysis findings: consult for the problem, rationale and open choices.
-- Owner brief, if one exists: link the decisions (D-n) and facts (F-n) the prototype touches. A flow resting on a recommended default the owner has not confirmed is marked "on defaults", and its prototype is provisional.
+- Owner brief, if one exists: link the decisions (D-n) and facts (N-n) the prototype touches. A flow resting on a recommended default the owner has not confirmed is marked "on defaults", and its prototype is provisional.
 - Job and journey: the primary lens for choosing the path. When absent and the UX is material, derive a provisional one from the brief and label each part inferred.
 - Unstated business rules, such as limits, windows and thresholds, are open facts. Mark them simulated and list them in the handoff.
 - Existing evidence: reuse settled behavior and design evidence. Retrieve only the journey, component and state details the open question needs.
@@ -102,5 +102,3 @@ Then:
 - After a change: reuse review evidence for unchanged states and inspect the affected states again.
 - Lessons: record pattern-selection lessons from review and later development in the project's design artifacts, even when the original choice was settled.
 - Missing consequential behavior: it may need analysis. An established direction may support frontend implementation. Name the gap and why. The agent decides whether more expertise changes the result.
-
-**Wording:** be truthful and growth-minded. Say "not yet" where something can still happen, and keep evidence, warnings and results exact.

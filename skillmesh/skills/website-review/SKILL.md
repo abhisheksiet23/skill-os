@@ -21,7 +21,7 @@ Find what is stopping the right customers from choosing this business, and show 
 
 ## Frame the review
 Do this first.
-- Identify: the URL or revision, environment, requested scope and success criteria.
+- Identify the URL or revision, environment, requested scope and success criteria.
 - Brief: use existing briefs and business records. Do not require a discovery project.
 - Right customer: state who they are, what brings them and what else they could choose, including doing nothing. Say whether each comes from evidence or your assumption, because the whole review depends on it.
 - Scope: respect review-only scope.

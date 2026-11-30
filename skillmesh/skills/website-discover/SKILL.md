@@ -17,7 +17,7 @@ Produce a usable website position: who the site serves, the buying situation, th
 ## Recover what is already known
 Do this first, for every engagement.
 - Sources: inspect supplied material, the current site, the repository and accepted decisions. Use adequate records from any author.
-- Clarify: offer and delivery scope, audience, trigger, alternatives, objections, fit and exclusions, and who owns conversion.
+- Clarify offer and delivery scope, audience, trigger, alternatives, objections, fit and exclusions, and who owns conversion.
 - Search behavior: how buyers currently search for and ask about this offer, including search engines, AI assistants, referrals and directories.
 - Roles: distinguish users, buyers and decision-makers only where their needs change the story.
 - Inventory early: claim support and usable assets: work, credentials, testimonials, imagery, source context and publication permission.
@@ -50,7 +50,7 @@ Privacy: keep private customer material out of public research tools and deploya
 - Reasoning: keep the reasoning and qualifications needed to support real copy. Do not deliver an unexplained keyword list.
 - Sources: put sources and limits beside consequential conclusions.
 - Records: in existing project records, keep accepted decisions, recommendations, assumptions, usable assets and open dependencies separate.
-- Stop: when the requested positioning decision is useful and its remaining limits are clear.
+- Stop when the requested positioning decision is useful and its remaining limits are clear.
 - Gaps: recommend the evidence gap. Category or competitor questions may call for market research. A stated price may call for pricing work, and unresolved demand for demand validation. Expression may call for copy and design work.
 
 **Wording:** be truthful and growth-minded. Say "not yet" where something can still happen, and keep evidence, warnings and results exact.

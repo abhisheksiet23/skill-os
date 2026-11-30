@@ -8,7 +8,7 @@ Use this for a meaningful launch or migration. Reuse adequate project release re
 - **Documented versus demonstrated:** a step written down versus a step actually exercised.
 
 ## Candidate-bound launch plan
-- Bind: the release to the reviewed frozen revision and the intended production destination.
+- Bind the release to the reviewed frozen revision and the intended production destination.
 - Record, as applicable: the previous live revision, build command, configuration names, domain and DNS changes, and operator. Keep secret values in their designated store.
 - Candidate changed after review: determine which evidence is invalidated before relying on it for launch.
 - Checks: identify which were performed locally, in preview and against real integrations.

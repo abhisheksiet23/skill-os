@@ -5,7 +5,7 @@ Part of the business skill; its rules on evidence, permission, safety and the sh
 Answer a business decision with a defensible view of the alternatives buyers can actually choose, including doing nothing. A primary source is where a claim originates, not a repetition of it.
 
 ## What it writes
-This work goes in sections 3 and 4. It informs the rows on what customers do instead and what shows they would switch.
+This work goes in sections 3 and 4. It informs the section 8 conditions on what customers do instead and what shows they would switch.
 
 - **Section 3.** Open with the implication: what the findings mean for the decision. Then buyer, job and trigger. For each need, as a job, pain or gain, give its priority and why, the current way, the offer part that serves it, how it is known and how to check it by asking about past behaviour.
 - **Section 4, alternatives.** For each, including doing nothing: price and unit, why buyers choose it, why not, and how that is known with source and date.

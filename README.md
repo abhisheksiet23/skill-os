@@ -1,8 +1,8 @@
 # Skill OS (SkillMesh)
 
-Skill OS and SkillMesh are names for the same product: a library of independently usable skills for Abhishek's business, naming, website and software-engineering practices, installable as a Codex plugin. We bootstrap it by using its own skills to analyze, design, implement and verify improvements to that same product.
+Skill OS and SkillMesh are names for the same product: a library of independently usable skills for Abhishek's business, naming, website and software-engineering practices, packaged as a Codex plugin, with a builder for a Claude plugin package. We bootstrap it by using its own skills to analyze, design, implement and verify improvements to that same product.
 
-Codex selects relevant methods to assess product opportunities, make authorized changes and verify their outcomes. The [evolution policy](EVOLUTION.md#improve-incrementally) governs proportionate validation, direct improvement and learning through use.
+The agent selects relevant methods to assess product opportunities, make authorized changes and verify their outcomes. The [evolution policy](EVOLUTION.md#improve-incrementally) governs proportionate validation, direct improvement and learning through use.
 
 For project maintenance, retrieve only the record needed for the question:
 
@@ -46,7 +46,7 @@ The nested `skillmesh/` folder preserves the workspace name while giving the plu
 
 ## Use
 
-Ask for the outcome normally. Codex selects expertise from descriptions; explicitly select a skill when you want its method. Installation exposes individual skills rather than loading the entire library for every task.
+Ask for the outcome normally. The agent selects expertise from descriptions; explicitly select a skill when you want its method. Installation exposes individual skills rather than loading the entire library for every task.
 
 Examples:
 
@@ -85,6 +85,8 @@ The [context policy](docs/project-context.md) records current adoption and reten
 ## Install and replace
 
 For cloning on another device and editing in Codex cloud, see [GitHub and cloud setup](docs/github-and-cloud.md).
+
+For Claude, `python scripts/build_claude_plugin.py` writes `dist/skillmesh.plugin`. Install it in Claude yourself, then check in a new session that the skill list matches [SKILLS.md](SKILLS.md); a build does not update an installed copy. The steps below are for Codex.
 
 See [migration](docs/migration.md). Validate first, install one plugin, then archive only the superseded individual skill copies. Keep old source repositories and specialized toolkit tools available until separately migrated.
 

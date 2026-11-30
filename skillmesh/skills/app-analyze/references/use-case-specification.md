@@ -39,7 +39,7 @@ When a Must flow already at Specified or beyond changes:
 
 ## Decisions and facts table
 Open the specification with a table:
-- Reference (D-n or F-n).
+- Reference (D-n or N-n).
 - One-line gloss.
 - The default or assumed value the flows use.
 - Status.

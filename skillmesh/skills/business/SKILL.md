@@ -1,6 +1,6 @@
 ---
 name: business
-description: Advise on a business idea or an existing business, including whether to pursue it, customers and competitors, demand tests, pricing, the business model and money, and skeptical review of a case. Use for new ideas, broad assessments and focused business questions; skip building the product, website or software and naming.
+description: Advise on a business idea or an existing business, including whether to pursue it, customers and competitors, demand tests, pricing, the business model and money, and skeptical review of a case. Use for new ideas, broad assessments and focused business questions; skip building the product, website or software and naming. Default for business advice unless the owner asks for a narrower business or research skill, or the business document already uses a nine-section layout without section 10.
 ---
 
 # Business

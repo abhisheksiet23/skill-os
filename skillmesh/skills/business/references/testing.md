@@ -11,7 +11,7 @@ Reduce the uncertainty that determines the next business decision. Design a test
 - **Inconclusive:** access or measurement cannot tell success from failure.
 
 ## What it writes
-This work goes in section 2, the one home for tests, including tests of the outreach plan. It informs the rows on whether customers will act.
+This work goes in section 2, the one home for tests, including tests of the outreach plan. It informs the section 8 conditions on whether customers will act.
 - Open section 2 with the learning decision, and keep one current test. When another section proposes a different rule, merge it or record the conflict.
 - When assessing results, add under the test: what we believed, what we observed, what we learned with its limit, and what we will do, pairing each observation with its interpretation and limit. Treat differing signals separately.
 - Beside the test, state the limits found when weighing the evidence and what a pass would not prove.

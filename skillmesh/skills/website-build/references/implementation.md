@@ -100,7 +100,7 @@ Inspection:
 - Do not claim accessibility certification from an automated scan or a few manual checks.
 
 ## Performance and measurement
-- Control: image dimensions and formats, fonts, script weight, third-party embeds and avoidable layout shifts.
+- Control image dimensions and formats, fonts, script weight, third-party embeds and avoidable layout shifts.
 - Measurement: measure a representative candidate under recorded conditions. Explain the limits of synthetic results. Do not promise a universal score or field performance without field evidence.
 - Images: use responsive sources and purposeful crops. Preserve visual quality while controlling transfer size. Do not lazy-load the main above-the-fold image by default.
 - Constraints: check the site with representative mobile network and CPU constraints and reduced motion as tools permit. Record conditions and simulation limits. Visual ambition must work on mobile hardware and connections, not only a powerful desktop.

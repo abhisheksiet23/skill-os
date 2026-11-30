@@ -1,10 +1,10 @@
 # Skill OS Product Evolution
 
-Skill OS, also called SkillMesh, is one product. Bootstrapping means using its own skills to analyze, design, implement and verify improvements to that same product. Codex selects the methods that materially help the current product decision and owns their orchestration; skills remain independently usable and never invoke one another. The stronger evidence requirements below govern new ecosystem mechanisms, not every bounded expertise improvement.
+Skill OS, also called SkillMesh, is one product. Bootstrapping means using its own skills to analyze, design, implement and verify improvements to that same product. The agent selects the methods that materially help the current product decision and owns their orchestration; skills remain independently usable and never invoke one another. The stronger evidence requirements below govern new ecosystem mechanisms, not every bounded expertise improvement.
 
 ## Improve incrementally
 
-The owner's direction is steady improvement: aim for one small useful addition or improvement each day toward practical perfection. Add missing expertise, refine a method, correct a failure or simplify an unnecessary burden. Use project experience, owner feedback and sound specialist reasoning to choose the next increment; repeated failures are not a prerequisite for a bounded improvement. Preserve working guarantees and verify the affected behavior at an appropriate depth. The stronger evidence requirements below still govern new ecosystem mechanisms.
+The owner's direction is steady improvement toward practical perfection. Add missing expertise, refine a method, correct a failure or simplify an unnecessary burden. Use project experience, owner feedback and sound specialist reasoning to choose the next improvement; repeated failures are not a prerequisite. Do not patch a skill with an added sentence, rule or line swap: treat the weakness as an input and [recompile the whole skill](#compile-inputs-into-skills). Preserve working guarantees, and test the compiled skill as a whole at an appropriate depth. The stronger evidence requirements below still govern new ecosystem mechanisms.
 
 Practical perfection means reliable handling of intended work with useful expertise, little avoidable ceremony and no known consequential gaps. When no worthwhile increment is apparent, observe use rather than manufacture an addition. Revisit as tasks, tools and observed needs change; keep this learning in existing records rather than creating a daily reporting system.
 

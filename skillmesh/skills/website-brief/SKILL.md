@@ -14,11 +14,11 @@ Turn a broad website request into one coherent visitor experience: a credible of
 
 ## Establish the site decision
 Start here for any broad website request.
-- Read: company material and adequate existing decisions. Then inspect the current site and repository.
-- Determine: who arrives, what makes the offer relevant now, what evidence helps them decide and what useful next action the business can support. Include how buyers search and ask, including AI assistants.
-- Include: alternatives, fit and exclusions, operating ownership and constraints.
+- Read company material and adequate existing decisions. Then inspect the current site and repository.
+- Determine who arrives, what makes the offer relevant now, what evidence helps them decide and what useful next action the business can support. Include how buyers search and ask, including AI assistants.
+- Include alternatives, fit and exclusions, operating ownership and constraints.
 - Scope: separate a website assignment from changing the business itself.
-- Preserve: valuable content, URLs, integrations and editing workflows.
+- Preserve valuable content, URLs, integrations and editing workflows.
 
 ## Use business findings
 A site's story is only as good as the business evidence under it.
@@ -44,7 +44,7 @@ Pick it from the uncertainty most likely to invalidate the result.
 - Unclear offer: clarify it first, because every later page depends on it.
 - Approved design: implement it. Do not redesign it without a reason.
 - Broken form: repair and retest it, because a failed conversion path loses enquiries.
-- Reuse: accepted direction, usable assets and candidate-bound proof, while their assumptions still hold. Reopen only what the change invalidates.
+- Reuse accepted direction, usable assets and candidate-bound proof, while their assumptions still hold. Reopen only what the change invalidates.
 - Contained correction to an established site: do not restart positioning or build a fresh prototype.
 - Work spanning several concerns: keep their decisions connected. Do not hand back separate reports.
 

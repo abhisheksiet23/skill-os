@@ -37,7 +37,7 @@ For a primarily content-driven company website with no contrary constraints, con
 - Next.js: decide between runtime hosting and static export from actual feature needs. Features requiring a runtime are not supplied by a static export.
 
 ## Record the decision
-- Record: the selected rendering, styling, interaction, editing and asset approach, with the form and data flow and hosting evidence.
+- Record the selected rendering, styling, interaction, editing and asset approach, with the form and data flow and hosting evidence.
 - Trade-offs: explain consequential ones, including why a migration is worthwhile if one is proposed. A departure from a default needs a reason, not an approval ceremony.
 - Dependencies: select supported stable versions at implementation time and pin them with a lockfile.
 - Proof: prove compatibility with the actual build, rendered output, important journeys and deployment behavior.

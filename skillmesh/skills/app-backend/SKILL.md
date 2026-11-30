@@ -9,7 +9,14 @@ Deliver backend behavior that consumers can rely on: enforced business rules, ex
 
 ## Establish the working boundary
 
-Inspect the affected implementation, project instructions and accepted decisions. Prefer the current use-case specification or adequate equivalent for selected flows, shared rules, access/data scope, state changes, exceptions and done-checks; use the technical design for mechanisms. Consult analysis findings only for rationale, evidence conflicts or unresolved decisions. Keep useful flow/rule references in implementation and proof without copying the specification. Locate and reuse the current API/data contracts, relevant handlers and existing checks before adding code or test scaffolding; deepen retrieval along the affected execution path. Resolve routine code choices locally; surface missing consequential behavior or architecture before building dependent work. Continue independent implementation while a genuine decision is pending.
+Inspect the affected implementation, project instructions and accepted decisions.
+
+- Prefer the current use-case specification or adequate equivalent for selected flows, shared rules, access/data scope, state changes, exceptions and done-checks; use the technical design for mechanisms.
+- Consult analysis findings only for rationale, evidence conflicts or unresolved decisions.
+- Keep useful flow/rule references in implementation and proof without copying the specification.
+- Locate and reuse the current API/data contracts, relevant handlers and existing checks before adding code or test scaffolding; deepen retrieval along the affected execution path.
+- Resolve routine code choices locally; surface missing consequential behavior or architecture before building dependent work.
+- Continue independent implementation while a genuine decision is pending.
 
 For uncertain existing-system or external contracts, test the consequential boundary with representative identity/configuration before multiplying dependent code. An adjacent successful operation or passing mock is insufficient. Preserve exact stored-to-domain mappings when they matter, and bound the affected work if the check is unavailable.
 
@@ -19,7 +26,13 @@ Use predictable folders. A single backend project's project file and source norm
 
 Trace endpoint or message entry through authorization, validation, business decisions, state mutation, persistence/external effects and response. Place enforcement at authoritative boundaries. Make transaction, concurrency, retry, idempotency and partial-failure behavior deliberate wherever the outcome depends on them; separating transport and storage helps only when it protects a real contract.
 
-Write for a developer returning after six years. Use business names, named consequential request/response contracts and structured values instead of opaque objects or delimiter conventions. Separate logical blocks with blank lines, expand branches/calls/initializers and keep normal, rejection and recovery paths visible. Read the relevant sections of [readable implementation](references/readable-implementation.md) when authoring or reviewing source, including small changes. Apply them to the affected code without expanding into an unrelated refactor. Fewer lines and formatter success do not establish readability.
+Write for a developer returning after six years.
+
+- Use business names, named consequential request/response contracts and structured values instead of opaque objects or delimiter conventions.
+- Separate logical blocks with blank lines, expand branches/calls/initializers and keep normal, rejection and recovery paths visible.
+- Read the relevant sections of [readable implementation](references/readable-implementation.md) when authoring or reviewing source, including small changes.
+- Apply them to the affected code without expanding into an unrelated refactor.
+- Fewer lines and formatter success do not establish readability.
 
 Load the relevant specialist detail as the change requires it:
 
@@ -32,7 +45,13 @@ Use supported secret input or references. Raw secrets must not enter recorded ar
 
 ## Prove and hand over the behavior
 
-Test business invariants and API/data boundaries with meaningful unit/integration checks. Run affected checks in the selected API suite against the authorized development/test API and the agreed regression set before handoff; maintain and run required Postman folders when applicable. Reuse candidate/environment-bound proof for unaffected behavior; broaden execution when shared enforcement, schema, configuration or failures create a concrete coverage gap. An API suite does not prove every concurrency, transaction or external-system guarantee. Report the actual target, candidate and results, or the exact unavailable runner/environment. Behavioral proof from another runner does not replace a separately required collection deliverable.
+Test business invariants and API/data boundaries with meaningful unit/integration checks.
+
+- Run affected checks in the selected API suite against the authorized development/test API and the agreed regression set before handoff; maintain and run required Postman folders when applicable.
+- Reuse candidate/environment-bound proof for unaffected behavior; broaden execution when shared enforcement, schema, configuration or failures create a concrete coverage gap.
+- An API suite does not prove every concurrency, transaction or external-system guarantee.
+- Report the actual target, candidate and results, or the exact unavailable runner/environment.
+- Behavioral proof from another runner does not replace a separately required collection deliverable.
 
 When a consumer is in scope, exercise the real agreed boundary; separately passing frontend mocks and backend tests do not prove agreement. API-only work does not require frontend changes. For defects, establish the reproduction, isolate the cause, correct it and rerun the original case and affected regressions. Prove coherent increments before expanding unverified work.
 
@@ -40,6 +59,10 @@ Review one material path in execution order for comprehension and report remaini
 
 SQL authoring and safe local generation belong to implementation. Release compilation, publishing, package production and database execution remain owner-controlled unless explicitly authorized. If SQL generation needs unavailable tooling or an unauthorized build, supply the authorable portions and exact blocker and mark the script incomplete.
 
-Keep code and runnable SQL/API checks primary. Finish with compact labeled facts for behavior, consumer impact, checks and migration/integration limits; link detailed evidence instead of repeating contracts or successful response bodies. Preserve enough explanation to trace consequential rules and recovery. In projects adopting automatic context maintenance, update authoritative API/data decisions, candidate-bound evidence and this workstream's checkpoint; distinguish proposed from applied migrations. Recommend analysis, technical design or independent verification only for a concrete unresolved need. The agent chooses expertise; this skill invokes none.
+Keep code and runnable SQL/API checks primary.
 
-**Wording:** be truthful and growth-minded. Say "not yet" where something can still happen, and keep evidence, warnings and results exact.
+- Finish with compact labeled facts for behavior, consumer impact, checks and migration/integration limits; link detailed evidence instead of repeating contracts or successful response bodies.
+- Preserve enough explanation to trace consequential rules and recovery.
+- In projects adopting automatic context maintenance, update authoritative API/data decisions, candidate-bound evidence and this workstream's checkpoint; distinguish proposed from applied migrations.
+- Recommend analysis, technical design or independent verification only for a concrete unresolved need.
+- The agent chooses expertise; this skill invokes none.

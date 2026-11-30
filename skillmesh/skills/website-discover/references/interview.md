@@ -33,7 +33,7 @@ Use this when the proposed position depends on why customers choose.
 - Contact: reach past buyers only through the owner or with the owner's authorization.
 - Cases: reconstruct a recent suitable win and a loss, stalled decision or poor-fit enquiry where available. Choose cases that could distinguish the competing explanations. Set no quota of interviews.
 - Privacy: keep names and private details out of publishable notes.
-- Walk: from the situation before contact to the decision. Cover trigger, previous workaround, alternatives actually considered, people involved, questions asked, evidence examined, hesitation, deciding event and result.
+- Walk from the situation before contact to the decision. Cover trigger, previous workaround, alternatives actually considered, people involved, questions asked, evidence examined, hesitation, deciding event and result.
 - Probe: after an interpretation, ask "What did they say or do that shows that?"
 - Lost deals: a lost deal with no buyer feedback establishes the outcome, not its cause.
 - No customer evidence: use owner hypotheses to draft a bounded position and name the specific assumption it rests on.
@@ -131,5 +131,5 @@ Stop asking when the website decision can be made honestly.
 - Classify each remaining gap by how it will be resolved: consequential owner decision, researchable question, implementation dependency or low-risk assumption.
 - Resolve owner and research gaps enough to avoid speculative positioning. Continue independent work around dependencies.
 - Young companies: lack of case studies does not stop them describing real scope, method and constraints.
-- Save: answers and reasoning that change the website. Keep recommendations separate from accepted decisions.
+- Save answers and reasoning that change the website. Keep recommendations separate from accepted decisions.
 - Delegation: honor existing delegation. Do not ask for approval again on settled choices.

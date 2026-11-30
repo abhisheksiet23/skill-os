@@ -18,11 +18,11 @@ Move a reviewed candidate to its authorized destination, prove what is live and 
 
 ## Prepare the concrete release
 Do this before any publication.
-- Identify: the exact candidate and shipped record, destination and provider, review evidence, configuration, redirects and limitations.
+- Identify the exact candidate and shipped record, destination and provider, review evidence, configuration, redirects and limitations.
 - Evidence: accept adequate proof from any author.
 - Checks: compare candidate, configuration and destination with the evidence. Reuse applicable proof and focus preparation on changed or unverified boundaries.
 - Prelaunch evidence: it cannot replace live destination checks.
-- Confirm: accepted content decisions, who operates the site and who receives enquiries.
+- Confirm accepted content decisions, who operates the site and who receives enquiries.
 - Guidance: for meaningful launches use [release guidance](references/release.md) for deploy steps, domain implications, recovery and live checks for the chosen provider. Use its section on operating gaps where ongoing actions could be orphaned.
 
 Authority:
@@ -36,16 +36,16 @@ Authority:
 - Launch work does not imply new accounts or unrelated infrastructure changes.
 
 ## Publish and verify the real destination
-- Deploy: the reviewed candidate, through the authorized mechanism.
+- Deploy the reviewed candidate, through the authorized mechanism.
 - Uncertain operations: inspect their result before retrying.
-- Check: actual live pages and assets, navigation, indexing intent, redirects, responsive presentation, and the primary conversion. Include production configuration and authorized delivery tests.
+- Check actual live pages and assets, navigation, indexing intent, redirects, responsive presentation, and the primary conversion. Include production configuration and authorized delivery tests.
 - Failures: diagnose them and apply bounded, authorized recovery.
 - Preview: it is not proof of production behavior.
 
 ## Hand over the observed state
 - Lead: the actual launch state and its consequence for visitors and operators.
 - Form: concise labels for prepared, deployed and verified facts, with evidence links and actionable gaps. Do not write a deployment diary.
-- Record: revision, time, URL, live evidence, residual risks and recovery information. Update the shipped record only with what shipped.
+- Record revision, time, URL, live evidence, residual risks and recovery information. Update the shipped record only with what shipped.
 - Owner actions: explain common content and asset edits. Explain who owns domains, hosting and enquiries, without exposing secrets.
 - Launch baseline: capture it before launch and record it with the handoff record.
 - Review: name who will review search and analytics after launch, and how often. Record whether recurring review is authorized, declined or not yet asked. It is a separate scope.

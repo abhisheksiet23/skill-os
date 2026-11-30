@@ -30,7 +30,7 @@ This is a human review aid, not a routing database. Each skill's description is 
 | [app-qa](skillmesh/skills/app-qa/SKILL.md) | Behavioral QA, implementation review and operational risk assessment | Existing apps and review-only work supported |
 | [app-deliver](skillmesh/skills/app-deliver/SKILL.md) | Authorized software release and knowledge | Preparation and verified delivery are distinct |
 
-`business` and the six business and research skills below it are alternatives while `business` is being tried. Their rules for `business.md` differ, so use one set for a given business document.
+`business` and the six business and research skills below it are alternatives while `business` is being tried. `business` is the default. Use one of the six when the owner asks for its method, or when the business document already uses their nine-section layout. Their rules for `business.md` differ, so use one set for a given business document.
 
 Website expertise emphasizes marketing narrative and conversion; app expertise emphasizes workflows and domain behavior. An application-backed marketing journey may benefit from both for actual gaps. Business validation establishes demand evidence; website discovery establishes a credible site story. Neither automatically reruns the other.
 

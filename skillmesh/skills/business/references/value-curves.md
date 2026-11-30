@@ -5,8 +5,8 @@ Use a canvas to inspect trade-offs in buyer value, or sizing to bound an opportu
 ## Compare experienced value
 When comparing alternatives:
 - Start with the buyer's choice, including staying put.
-- Size: build the smallest comparison that shows why a buyer would switch, why not, and what evidence could contradict that account.
-- Another competitor: it matters only if it changes the choice, a constraint or an uncertainty.
+- Build the smallest comparison that shows why a buyer would switch, why not, and what evidence could contradict that account.
+- Another competitor matters only if it changes the choice, a constraint or an uncertainty.
 
 | Alternative in a buying situation | Reason to choose it | Switching burden or contradiction to inspect |
 | --- | --- | --- |
@@ -18,7 +18,7 @@ When comparing alternatives:
 ## Handle disagreeing sources
 When sources disagree:
 - Placement: keep the contradiction near the claim.
-- Check: segment, task, version and evidence quality. Then decide whether they describe different conditions or a real gap between promise and performance.
+- Check segment, task, version and evidence quality. Then decide whether they describe different conditions or a real gap between promise and performance.
 - For example, vendor marketing may stress speed while recent buyer accounts stress approval delays.
 - Limits: vendor claims and buyer anecdotes each have them. Neither a vote count nor more competitor rows explains the mechanism.
 - Next research: choose the step that separates the explanations affecting the decision.
@@ -39,7 +39,7 @@ Use eliminate, reduce, raise and create to ask where the market overprovides, un
 When sizing a market, set rough bounds before building elaborate models.
 - Method: work bottom-up from reachable customer counts, plausible purchase frequency and comparable spend.
 - Honesty: label assumptions and avoid false precision.
-- State: geography, period, inclusion criteria, and whether the figure is customer spending or supplier revenue.
+- State geography, period, inclusion criteria, and whether the figure is customer spending or supplier revenue.
 - Double counting: prevent it across overlapping segments, and between sites and buying organizations.
 - Three levels: separate the broad market, the segment addressable by the actual offer, and the share channels and capacity could plausibly reach in the stated period.
 - Range: show which uncertain input drives it.

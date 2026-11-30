@@ -14,8 +14,8 @@ Choose the lenses below from the requested scope. A useful review connects an ob
 - **Polish:** a localized craft issue without material loss of function or meaning.
 
 ## Scope and severity
-- Identify: the frozen revision, environment and available acceptance evidence.
-- Choose: representative routes, unusual content and interaction patterns, and all business-critical journeys.
+- Identify the frozen revision, environment and available acceptance evidence.
+- Choose representative routes, unusual content and interaction patterns, and all business-critical journeys.
 - Boundary: record the sampling boundary. A large site can be reviewed systematically without claiming every page was visually inspected.
 - Reuse: check whether existing evidence still applies to this candidate.
 - Shared changes: a shared typography, template, navigation or integration change can invalidate proof across routes. Use that dependency to choose rechecks. Do not re-review every page, and do not check only the edited route.

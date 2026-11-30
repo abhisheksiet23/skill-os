@@ -1,6 +1,6 @@
 ---
 name: business-model
-description: Assess how a business creates, delivers and captures value, including delivery capacity, unit economics, acquisition, cash timing and growth scenarios. Use for viability and operating-model questions; skip claiming demand or investment readiness from spreadsheets alone.
+description: Assess how a business creates, delivers and captures value, including delivery capacity, unit economics, acquisition, cash timing and growth scenarios. Use for viability and operating-model questions; skip claiming demand or investment readiness from spreadsheets alone. Use it when the owner asks for this method or the business document already uses its nine-section layout; otherwise prefer the `business` skill where installed.
 ---
 
 # Business Model
@@ -172,23 +172,22 @@ An owner's statement does not show how customers behave. Never present a guess a
 Calculated figures: mark them "calculated" and give them the evidence tag of their weakest input.
 
 ### Length and style
-- Limits: section 1, 250 words. Sections 2 to 8, 400 words each. Tables count.
-- May exceed a limit: warnings, stop conditions, the canvas and required records.
-- Before saving: count each section you changed and cut it to its limit.
+- Length: there is no fixed length. Keep each section as short as it can be while the owner can still act correctly.
+- Never drop a warning, stop condition, the canvas or a required record to make it shorter.
 - Order: main choice first, then only what changes the decision.
 - Calculations: show the deciding inputs and results in a table, each formula once.
 - Detailed calculations and extra examples: add them only when the owner asks.
 - Writing: fragments, lists and tables in plain words. A sentence only for cause, trade-off or warning.
 - Leave out introductions, recaps and method notes.
-- Table cell: one idea, 15 words at most.
+- Table cell: one short idea, with its qualification beside the claim.
 - A later-stage warning sits beside its stage.
 
 ### Chat reply
-After writing the document, reply in five short lines at most, one sentence each:
+After writing the document, reply briefly, normally one sentence for each line:
 - Changed: what is new or different, and where.
 - Answer: the current recommendation.
 - Decide: the one decision the owner must make now.
-- Watch: the most serious warning, only if one applies.
+- Watch: the most serious warning, only if one applies. Add any other warning about harm, law, contract or loss.
 - Not verified: the biggest gap.
 
 No tables, figures lists or reasons. The document holds them. Add the file path.
@@ -225,7 +224,7 @@ State shared assumptions once above the table. Link a working model for longer c
 
 **What reverses the verdict:** put the observation in section 1. Put any proposed threshold in section 2.
 
-### Always
+### Before you finish
 Stop at the requested viability boundary.
 
 When a concrete uncertainty needs pricing, demand-validation or skeptical-review expertise:

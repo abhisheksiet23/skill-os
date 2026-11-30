@@ -49,7 +49,7 @@ Write each page so a visitor, a search engine and an AI assistant can each take 
 State the idea's connection to the business, then show what changes in layout, type, imagery, tone and interaction because of it. A company that makes complexity understandable might use annotations and clear sequencing. That is an example of a consequence, not a reusable house style.
 
 References:
-- Record: what works, why it is relevant, what would misrepresent this company and how the proposed design differs.
+- Record what works, why it is relevant, what would misrepresent this company and how the proposed design differs.
 - Learn principles. Do not copy proprietary text, branded graphics or a distinctive composition wholesale.
 
 Visual system:
@@ -87,7 +87,7 @@ Illustration: a specialist retrofit company compares these directions using the 
 ### Difficult-page test
 Run it on the page most likely to break the direction: for example a service page with exclusions, a long case study, a comparison or a mobile enquiry flow.
 - Carry through: one difficult passage, one proof unit with its qualification, one image and crop, and one consequential interaction.
-- Inspect: whether the character survives real content, and whether reading order keeps each qualification beside its claim.
+- Inspect whether the character survives real content, and whether reading order keeps each qualification beside its claim.
 - Fix first: if the concept works only with a short hero headline, revise it before multiplying pages.
 
 ## Asset decisions

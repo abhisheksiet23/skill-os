@@ -17,10 +17,10 @@ Deliver a functioning marketing website whose implemented content, responsive co
 
 ## Establish the implementation contract
 Do this before writing code.
-- Inspect: the repository, the existing site and adequate content and design decisions from any author.
+- Inspect the repository, the existing site and adequate content and design decisions from any author.
 - Contained corrections: use the established direction. Create no new documentation tree.
 - Uncertainty: resolve only what would make dependent pages speculative.
-- Preserve: suitable stack, provider, URLs, integrations and editing workflows.
+- Preserve suitable stack, provider, URLs, integrations and editing workflows.
 - Authority: accounts and publicly reachable previews need the owner's authorization. Never buy or register anything, including subscriptions and domains. Ask the user to.
 - Greenfield choices: read [technology selection](references/technology-selection.md).
 - Routes, forms, accessibility or performance: read the relevant sections of [implementation guidance](references/implementation.md).

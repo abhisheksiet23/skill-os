@@ -1,6 +1,6 @@
 # Money: price, model and cash
 
-Part of the business skill; its rules on evidence, permission, safety and the shared document apply. Use it for any money figure: from one price to whether the business can deliver, earn an adequate return and fund the path there. This work goes in sections 6 and 7, with any price test in section 2. It informs the rows on whether the price works for buyer and seller, the money meets the goal and capacity can deliver.
+Part of the business skill; its rules on evidence, permission, safety and the shared document apply. Use it for any money figure: from one price to whether the business can deliver, earn an adequate return and fund the path there. This work goes in sections 6 and 7, with any price test in section 2. It informs the section 8 conditions on whether the price works for buyer and seller, the money meets the goal and capacity can deliver.
 
 For a question only about price, stop at the requested pricing decision. For a question only about viability, stop at that boundary.
 

@@ -1,6 +1,6 @@
 ---
 name: business-pricing
-description: Develop and test pricing metrics, packaging and price hypotheses for products or services. Use for pricing decisions and weak willingness-to-pay evidence; distinguish provisional options from validated prices and avoid expanding into a full venture process.
+description: Develop and test pricing metrics, packaging and price hypotheses for products or services. Use for pricing decisions and weak willingness-to-pay evidence; distinguish provisional options from validated prices and avoid expanding into a full venture process. Use it when the owner asks for this method or the business document already uses its nine-section layout; otherwise prefer the `business` skill where installed.
 ---
 
 # Business Pricing
@@ -190,23 +190,22 @@ An owner's statement does not show how customers behave. Never present a guess a
 Calculated figures: mark them "calculated" and give them the evidence tag of their weakest input.
 
 ### Length and style
-- Limits: section 1, 250 words. Sections 2 to 8, 400 words each. Tables count.
-- May exceed a limit: warnings, stop conditions, the canvas and required records.
-- Before saving: count each section you changed and cut it to its limit.
+- Length: there is no fixed length. Keep each section as short as it can be while the owner can still act correctly.
+- Never drop a warning, stop condition, the canvas or a required record to make it shorter.
 - Order: main choice first, then only what changes the decision.
 - Calculations: show the deciding inputs and results in a table, each formula once.
 - Detailed calculations and extra examples: add them only when the owner asks.
 - Writing: fragments, lists and tables in plain words. A sentence only for cause, trade-off or warning.
 - Leave out introductions, recaps and method notes.
-- Table cell: one idea, 15 words at most.
+- Table cell: one short idea, with its qualification beside the claim.
 - A later-stage warning sits beside its stage.
 
 ### Chat reply
-After writing the document, reply in five short lines at most, one sentence each:
+After writing the document, reply briefly, normally one sentence for each line:
 - Changed: what is new or different, and where.
 - Answer: the current recommendation.
 - Decide: the one decision the owner must make now.
-- Watch: the most serious warning, only if one applies.
+- Watch: the most serious warning, only if one applies. Add any other warning about harm, law, contract or loss.
 - Not verified: the biggest gap.
 
 No tables, figures lists or reasons. The document holds them. Add the file path.
@@ -247,7 +246,7 @@ Then list the terms that apply from Check the commercial edges.
 - Value against the next best alternative: reference price, what you add or lack, effect, tag.
 - Features: leader drives the purchase, filler is nice to have, deal-killer reduces willingness to buy if bundled.
 
-### Always
+### Before you finish
 Stop at the requested decision.
 
 When demand evidence is missing or the economics are uncertain:

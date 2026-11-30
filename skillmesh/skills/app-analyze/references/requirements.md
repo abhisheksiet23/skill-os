@@ -29,10 +29,11 @@ When settled rules do not answer it, ask a question only if plausible answers pr
 
 ## Account convention
 When accounts are required, start from the owner's convention:
-- one role on each Users row;
-- separate local Roles, Modules and module-role grants;
-- bcrypt local credentials.
-- Assess real exceptions before proposing multi-role identity tables.
+- Users, Roles, Permissions with stable resource and action codes, UserRoles assignments and RolePermissions grants, or the existing framework's equivalent relations.
+- One assigned role per user when it fits. Further roles use the same assignment relation, and no single role field on the user competes with it.
+- A role name or a visible module grants no action by itself.
+- Local passwords use maintained bcrypt. Single sign-on needs no local password fallback.
+- Preserve an adequate existing system or accepted central policy. This convention does not authorize migrating one.
 - Keep authentication, application permissions and team, clinic or record scope distinct.
 - A future central identity must preserve local users, permissions and business history.
 - A public site needs no accounts without a use case.

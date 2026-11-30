@@ -17,7 +17,7 @@ Keep a launched website doing its job. Compare what is live with its baseline, r
 
 ## Frame the review
 Do this first.
-- Identify: the live URL, current revision, launch baseline and accepted decisions. From the handover, where recorded, also the operating owner, review cadence and whether recurring review is authorized.
+- Identify the live URL, current revision, launch baseline and accepted decisions. From the handover, where recorded, also the operating owner, review cadence and whether recurring review is authorized.
 - Authority: recurring or scheduled work needs the owner's authorization. This skill creates no monitoring obligation. Run it on request or on the owner's schedule.
 - Access: list the sources available, such as search console, analytics, server logs, uptime checks and the enquiry destination. Missing access leaves its checks unverified.
 - No baseline: capture one now, dated. State that earlier change cannot be attributed.
@@ -25,9 +25,9 @@ Do this first.
 
 ## Review findability
 Read [search review](references/search-review.md).
-- Compare: indexing, impressions, clicks and key queries with the baseline, the season and known site changes.
+- Compare indexing, impressions, clicks and key queries with the baseline, the season and known site changes.
 - Snapshots: repeat the baseline's AI-answer snapshots with the same assistants and questions.
-- Report: change with its limits. Do not claim causation from a short window.
+- Report change with its limits. Do not claim causation from a short window.
 - Promises: never promise rankings, citations or traffic.
 
 ## Review analytics and enquiries

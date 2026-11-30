@@ -89,7 +89,7 @@ When a discovery is worth keeping beyond the increment:
 
 ## Write the documents
 **Owner brief** (read [owner brief](references/owner-brief.md)):
-- One page, plain language, actionable without the other documents.
+- Short, in plain language, actionable without the other documents. The reference sets the length.
 - Contents: outcome and measure, why now, decisions needed now, release cut, decision register.
 - It is the authoritative home for gaps and decisions.
 
