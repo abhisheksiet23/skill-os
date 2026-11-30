@@ -69,7 +69,7 @@ A site can work in every part and still give nobody a reason to choose it.
 
 Source readability, only when implementation or source is in scope:
 - Standard: readable for an owner returning after six years.
-- Look for: blank lines between logical blocks and meaningful UI sections, cohesive groups, expanded guards, branches, error handling and object literals, visible template nesting, and separated CSS rules.
+- Look for blank lines between logical blocks and meaningful UI sections, cohesive groups, expanded guards, branches, error handling and object literals, visible template nesting, and separated CSS rules.
 - An attractive page or a formatter pass does not establish source readability.
 - Exclude generated and minified assets. Preserve behavior and scope.
 - Owner readability stays unresolved until the owner reviews the concrete code.
@@ -87,7 +87,7 @@ A better page cannot answer an open business question. When a finding depends on
 
 ## Return what to change first
 Write the summary for the owner's decision and the findings for whoever makes the fix.
-- Lead: with readiness, whether verification is complete or what it lacks, and what most stands between the right customer and choosing the business.
+- Lead with readiness, whether verification is complete or what it lacks, and what most stands between the right customer and choosing the business.
 - Short summary: keep it to readiness, verification, the assumed customer, blockers, first changes, the business question and, in a first look, the owner questions. Put what to keep, open questions and how to learn after it, before the findings.
 - Assumed customer: say who the review judged for and how sure you are.
 - Blockers: show every one, because they cannot wait their turn.

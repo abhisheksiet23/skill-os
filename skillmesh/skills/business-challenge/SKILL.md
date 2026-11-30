@@ -19,7 +19,7 @@ Help the owner decide whether a case survives scrutiny, needs a different premis
 4. Keep criticism tied to the decision. Do not perform negativity, or rerun the whole investigation without cause.
 
 ## Establish the decision
-- Case: review what is supplied. Require no earlier skill run or template.
+- Review what is supplied. Require no earlier skill run or template.
 - Before challenging: establish the pending decision and the exposure.
 
 ## Find the claims that carry the decision
@@ -56,7 +56,7 @@ Build a countercase, not a list of things that could go wrong.
 
 ## Set fair reversal conditions
 Each reversal condition must be achievable, observable and tied to the pending commitment.
-- State its effect: it reverses the verdict, reduces exposure or only justifies another test.
+- State whether it reverses the verdict, reduces exposure or only justifies another test.
 - Proportion: for a small reversible experiment, do not demand proof that only a full launch could produce.
 
 ## Reconcile conflicting analyses

@@ -10,7 +10,7 @@ Bound the recovery by the requested outcome, actors and entry points.
 - Record source and environment identity; a commit alone does not identify a deployment.
 - Find paths, symbols and exact database objects before retrieving contents. Narrow searches and truncated results; missing evidence is unknown, not absent.
 - Confirm usable read-only tools once and reuse them.
-- Trace consequential validation, permission and data scope, persistence, jobs, reports, history and external effects. One screen or role is not the system.
+- Trace the validation that matters, permission and data scope, persistence, jobs, reports, history and external effects. One screen or role is not the system.
 - Reuse unchanged evidence only while its code, deployment, data and question still apply.
 
 ## Handle secrets

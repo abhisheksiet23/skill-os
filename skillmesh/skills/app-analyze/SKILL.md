@@ -5,10 +5,9 @@ description: Analyze software needs and existing behavior, producing an owner br
 
 # App Analyze
 
-Turn an unclear software request into decisions the owner can make and behavior the team can build and verify without consequential guesses. Work from the problem and the people's goals, not from the proposed solution. Write no production code. Choose no architecture.
+Turn an unclear software request into decisions the owner can make and behavior the team can build and verify without guessing at anything that matters. Work from the problem and the people's goals, not from the proposed solution. Write no production code. Choose no architecture.
 
 ## Terms
-- **Consequential:** changes observable behavior, cost, risk or rework.
 - **Authoritative home:** the one document that owns a rule or decision. Others link to it.
 - **Increment:** the next coherent slice to specify in detail.
 - **Delegated decision:** a choice the owner has said the team may make. A recommended default is not one until the owner says so.
@@ -67,7 +66,7 @@ When the owner is in the conversation, ask before writing the documents:
 - Record each answer as confirmed, with date and decider.
 - Do not wait for the owner to read the documents to collect these answers.
 
-Ask the owner only when the answer is consequential. When you ask:
+Ask the owner only when the answer changes observable behavior, cost, risk or rework. When you ask:
 - Include your recommended answer, what it changes and the work it affects.
 - Reversible details: decide within your delegation and note them.
 - Unrelated questions: record with a revisit condition and keep working.
@@ -103,7 +102,7 @@ When a discovery is worth keeping beyond the increment:
 - Domain risks that need an owner call, linked to their decision.
 - Recommended next increment and the limits of the analysis.
 
-**Specification** (read [use-case specification](references/use-case-specification.md)). Flows, rules, alternatives and done-checks that an implementer and tester can use without consequential guesses:
+**Specification** (read [use-case specification](references/use-case-specification.md)). Flows, rules, alternatives and done-checks that an implementer and tester can use without guessing at anything that matters:
 - Keep quality, security, compatibility and failure requirements visible at every depth.
 - Express UX, API, data, authorization and deployment constraints as behavior.
 - Give each flow one source reference. Name the flow each quality item constrains.
@@ -117,7 +116,7 @@ After a decision changes:
 - Update the authoritative rule or decision and its links.
 - Reopen a settled choice only for changed scope or new evidence.
 
-Before a consequential handoff:
+Before a handoff that others will build or decide from:
 - Confirm a reader can recover current versus target, rules, dependencies and acceptance without this conversation.
 - Ask a fresh reader to state the rules back. Resolve any difference in the authoritative document.
 - Owner brief test: its reader can say which decisions they can make now.
@@ -132,7 +131,7 @@ How the documents are used:
 - A specification's existence or flow status does not establish owner acceptance, tested behavior or release authority.
 - Do not require a prior skill run. Do not duplicate adequate existing requirements.
 
-Finish at the requested boundary: supported findings, or flows that can be built and verified without consequential guesses.
+Finish at the requested boundary: supported findings, or flows that can be built and verified without guessing at anything that matters.
 - One alternative stays blocked: hand over the settled flows separately. Its decision gates others only when a shared dependency blocks them.
 - State partial readiness precisely.
 - Preserve the release boundary, accepted choices, evidence and gaps for continuation.

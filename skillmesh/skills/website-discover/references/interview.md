@@ -3,13 +3,13 @@
 Use the bank to resolve decisions, not to administer an intake form.
 
 ## Terms
-- **Consequential gap:** an unanswered question that could change positioning, scope, page structure, trust, conversion or art direction.
+- **Deciding gap:** an unanswered question that could change positioning, scope, page structure, trust, conversion or art direction.
 - **Buying episode:** one customer's path from the situation before contact to the decision and its result.
 
 ## Start
-- Synthesize supplied material first. Identify the consequential gaps.
+- Synthesize supplied material first. Identify the deciding gaps.
 - Read **Conduct each round**, **Exit discipline** and the question sections relevant to those gaps.
-- Preserve answered questions. Expand only when a finding exposes another consequential gap.
+- Preserve answered questions. Expand only when a finding exposes another deciding gap.
 - Publicly researchable facts are not owner homework.
 
 ## Conduct each round
@@ -128,7 +128,7 @@ A useful synthesis keeps the story honest without making a research programme a 
 
 ## Exit discipline
 Stop asking when the website decision can be made honestly.
-- Classify each remaining gap by how it will be resolved: consequential owner decision, researchable question, implementation dependency or low-risk assumption.
+- Classify each remaining gap by how it will be resolved: deciding owner decision, researchable question, implementation dependency or low-risk assumption.
 - Resolve owner and research gaps enough to avoid speculative positioning. Continue independent work around dependencies.
 - Young companies: lack of case studies does not stop them describing real scope, method and constraints.
 - Save answers and reasoning that change the website. Keep recommendations separate from accepted decisions.

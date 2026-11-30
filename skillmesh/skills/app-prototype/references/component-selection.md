@@ -16,7 +16,7 @@ These are starting hypotheses. Combine or replace them when the task requires. R
 | Read a long explanation or assess a case in context | Reading view with headings and adjacent decision evidence | Cards fragment the narrative. Dense tables hide reasoning. Add a compact comparison only for attributes that need alignment |
 | Choose exactly one option | Radios for a visible manageable set. Select or searchable combobox for a larger set | Hidden options hinder comparison. Rich alternatives may need selectable summaries with explicit single-selection semantics. Check keyboard and focus support |
 | Include several independent options | Checkboxes, or a multi-select with visible selected items | A single-choice control changes the rule. Large sets may need search, grouping and a selected-items review. Distinguish selection from immediate execution |
-| Review before a consequential commitment | Review surface showing scope and consequence, then an explicit action | A modal can hide needed context. Use an inline or full-page review for long content. A routine clear action needs no invented confirmation |
+| Review before a high-stakes commitment | Review surface showing scope and consequence, then an explicit action | A modal can hide needed context. Use an inline or full-page review for long content. A routine clear action needs no invented confirmation |
 | Edit a short local value or a related set of fields | Inline edit for a local change. Grouped form for related validation | Inline editing can hide cross-field constraints. Use a larger surface when relationships, drafts or recovery need context. Invent no draft persistence |
 | Reason about time, position or relationships | Calendar, timeline, spatial view or a domain composition | A list may hide the deciding relationship. A visual view may exclude keyboard or assistive-technology users. Keep an operable way to inspect and act on the same information |
 
@@ -37,7 +37,7 @@ New UI without an adequate system:
 - **New domain composition:** a reviewer connects passages in a long incident account to evidence and unresolved contradictions. Compose a reading pane, linked evidence and an annotation or decision surface, not a record table. Keep keyboard access and context while moving between them. A sequential reading and evidence view may fit a narrow screen better. This departure needs no approval.
 - **Settled design:** an accepted journey already uses accessible expandable summaries. Reuse it when adequate. The table suggestion and library preference do not reopen it or justify replacing the system.
 
-Record in design artifacts only consequential choices, supported-component mappings and deliberate deviations. The inspectable prototype and its observed interaction and viewport evidence stay primary. These suggestions do not replace rendering and exercising the journey. They do not prove user comprehension, production integration or savings.
+Record in design artifacts only choices that matter later, supported-component mappings and deliberate deviations. The inspectable prototype and its observed interaction and viewport evidence stay primary. These suggestions do not replace rendering and exercising the journey. They do not prove user comprehension, production integration or savings.
 
 ## Refine suggestions from development feedback
 Use feedback from prototyping, implementation, QA and actual use to refine this reference as well as the application.

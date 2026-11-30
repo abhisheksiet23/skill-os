@@ -9,7 +9,7 @@ Use this for a meaningful launch or migration. Reuse adequate project release re
 
 ## Candidate-bound launch plan
 - Bind the release to the reviewed frozen revision and the intended production destination.
-- Record, as applicable: the previous live revision, build command, configuration names, domain and DNS changes, and operator. Keep secret values in their designated store.
+- Record, as applicable, the previous live revision, build command, configuration names, domain and DNS changes, and operator. Keep secret values in their designated store.
 - Candidate changed after review: determine which evidence is invalidated before relying on it for launch.
 - Checks: identify which were performed locally, in preview and against real integrations.
 - Unresolved items: state the impact and an actionable owner or dependency.
@@ -43,7 +43,7 @@ Then:
 - Size: keep maintenance proportional to the site. Do not create a large operations manual for a small static website. Document the few actions the owner needs and the material dependencies that could expire or fail.
 
 ## Close operating gaps without inventing ownership
-- Operating owner: for each consequential recurring action, establish who can act, how they recognize a problem and what supported fallback exists.
+- Operating owner: for each important recurring action, establish who can act, how they recognize a problem and what supported fallback exists.
 - Reuse: existing roles and runbooks. A small site may need only a few labeled facts.
 - Unknown ownership: confirm it with the business. Do not assign people by inference.
 

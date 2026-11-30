@@ -30,7 +30,7 @@ Work iteratively with the owner. At the start:
 
 ## Investigate in order of decision value
 - First: investigate the claim most likely to invalidate the next commitment.
-- Evidence: start with the cheapest that could falsify the most consequential claim.
+- Evidence: start with the cheapest that could falsify the claim that matters most.
 - Order follows the case. A costly delivery model may matter before market sizing. An obvious feasibility constraint may matter before interviews.
 - Coverage: do not complete every lens for its own sake.
 - Reassess after each meaningful finding.
@@ -38,7 +38,7 @@ Work iteratively with the owner. At the start:
 To locate important gaps or choose a bounded commitment, read [investigation lenses and commitment contrasts](references/investigation.md). The lenses are not mandatory stages.
 
 ## Keep claims honest
-Give each consequential claim an evidence tag, source, scope and limitations.
+Give each important claim an evidence tag, source, scope and limitations.
 - Demand: commitment, payment and repeat use usually support it more strongly than praise or competitor presence. Strength still depends on relevance and sampling.
 - Public offers: they do not establish competitor profitability.
 - Simulated economics: they are not evidence of sales.

@@ -15,9 +15,9 @@ Act as an investigating QA engineer: understand what users and operators could l
 
 ## Define what the evidence must establish
 
-Identify the candidate revision/snapshot, relevant uncommitted changes, requirement sources, environment and requested scope. Accept adequate tickets, specifications, contracts and tests; SkillMesh lifecycle records are not prerequisites. Mark consequential requirement ambiguity and investigate observable defects without inventing intent.
+Identify the candidate revision/snapshot, relevant uncommitted changes, requirement sources, environment and requested scope. Accept adequate tickets, specifications, contracts and tests; SkillMesh lifecycle records are not prerequisites. Mark requirement ambiguity that affects the assessment and investigate observable defects without inventing intent.
 
-Identify consequential assets, failure impact, trust boundaries and permitted test side effects before execution. Inspect unfamiliar setup/test commands before running them; a review request does not authorize production mutation or exposing private data. Missing specifications limit requirement conclusions, but do not prevent finding demonstrable defects.
+Identify the assets at risk, failure impact, trust boundaries and permitted test side effects before execution. Inspect unfamiliar setup/test commands before running them; a review request does not authorize production mutation or exposing private data. Missing specifications limit requirement conclusions, but do not prevent finding demonstrable defects.
 
 For whole-app or inherited-code reviews, map entry points, components, authoritative stores and external effects before selecting representative critical flows.
 
@@ -85,7 +85,7 @@ Lead with the assessment and highest-consequence finding.
 - Use a short check/result/limit table when it helps compare coverage; retain candidate/environment identity and executed, passed, failed, blocked and untested coverage.
 - Link commands and detailed reports rather than copying successful logs; compact reporting must preserve reproduction details.
 
-Prioritize by credible impact, exposure and recoverability; state the conditions that make a finding consequential.
+Prioritize by credible impact, exposure and recoverability; state the conditions that make a finding matter.
 
 - Separate confirmed defects from hypotheses needing a distinguishing check and preferences needing no fix.
 - State what can proceed, what needs correction or evidence, and which exact operation is unsafe or not yet assessed.

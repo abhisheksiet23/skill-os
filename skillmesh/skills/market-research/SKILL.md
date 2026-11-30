@@ -36,7 +36,7 @@ Before researching:
 
 ## Establish what each source can support
 - Sources: use current primary sources where possible.
-- Consequential claims: triangulate them.
+- Claims the decision depends on: triangulate them.
 - Record source and date, offer scope, qualifications and uncertainty.
 - Repeats: several sites repeating one estimate are one underlying source, not independent support.
 - Vendor page: it establishes the advertised offer. It does not establish effectiveness, market share, revenue or profitability.

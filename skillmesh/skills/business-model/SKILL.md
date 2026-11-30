@@ -22,8 +22,8 @@ Determine whether the proposed business can deliver its offer, earn an adequate 
 
 ## Establish the question
 Before modelling:
-- Owner's decision: establish it as sustainable income, operating change, growth investment or venture-scale potential.
-- Start from: customer, offer, payer, delivery process, pricing hypothesis and actual constraints.
+- Establish whether the owner's decision concerns sustainable income, operating change, growth investment or venture-scale potential.
+- Start from the customer, offer, payer, delivery process, pricing hypothesis and actual constraints.
 - Evidence: accept what exists. Require no earlier skill run.
 - Unit and period: choose both.
 - Key unknown: identify which one can change viability before building a large model.
@@ -32,7 +32,7 @@ Before modelling:
 - Order: calculate the binding driver first. Expand the model only if another driver can change viability.
 - Reuse: take existing inputs with their units and dates. Do not rebuild a full spreadsheet.
 - Averages: keep realized price, volume and mix separate, so discounts or a changing customer mix stay visible.
-- Trace: acquisition channel and sales effort, conversion, onboarding, delivery, support and rework, repeat purchase or retention, cash collection.
+- Trace acquisition channel and sales effort, conversion, onboarding, delivery, support and rework, repeat purchase or retention, cash collection.
 - Costs: separate variable delivery, acquisition, fixed costs and founder time.
 - Counting: count each cost once.
 - Founder labor: unpaid time still has an economic cost.
@@ -56,7 +56,7 @@ Check operational capacity as well as revenue.
 - Cash cycle: account for the sales cycle and working capital.
 - Dependencies: account for the reliability of suppliers and channels.
 - Growth: if it exceeds delivery capacity or cash, the plan is not executable.
-- Defensibility, distribution and expansion: assess them only as far as they change the requested decision.
+- Assess defensibility, distribution and expansion only as far as they change the requested decision.
 - Ambition: distinguish sustainable small-business economics from venture-scale return potential.
 
 ## Report and stop

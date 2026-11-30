@@ -43,8 +43,8 @@ Authority:
 - Preview: it is not proof of production behavior.
 
 ## Hand over the observed state
-- Lead: the actual launch state and its consequence for visitors and operators.
-- Form: concise labels for prepared, deployed and verified facts, with evidence links and actionable gaps. Do not write a deployment diary.
+- Lead with the actual launch state and its consequence for visitors and operators.
+- Use concise labels for prepared, deployed and verified facts, with evidence links and actionable gaps. Do not write a deployment diary.
 - Record revision, time, URL, live evidence, residual risks and recovery information. Update the shipped record only with what shipped.
 - Owner actions: explain common content and asset edits. Explain who owns domains, hosting and enquiries, without exposing secrets.
 - Launch baseline: capture it before launch and record it with the handoff record.

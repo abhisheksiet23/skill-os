@@ -99,6 +99,6 @@ For subscription or usage products:
 - Order: calculate the decision-sensitive drivers first.
 - Negative unit contribution: volume cannot fix it without a credible change in economics.
 - Working form: keep a compact input, formula and result table, or an executable model.
-- Beside inputs: units, periods, assumptions and evidence status.
+- Beside each input, show units, periods, assumptions and evidence status.
 - Avoid arbitrary precision, hidden plug values and invented growth.
 - Missing data: show the conditional scenario and the observation that would narrow it.

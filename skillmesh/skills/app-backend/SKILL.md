@@ -15,10 +15,10 @@ Inspect the affected implementation, project instructions and accepted decisions
 - Consult analysis findings only for rationale, evidence conflicts or unresolved decisions.
 - Keep useful flow/rule references in implementation and proof without copying the specification.
 - Locate and reuse the current API/data contracts, relevant handlers and existing checks before adding code or test scaffolding; deepen retrieval along the affected execution path.
-- Resolve routine code choices locally; surface missing consequential behavior or architecture before building dependent work.
+- Resolve routine code choices locally; surface missing important behavior or architecture before building dependent work.
 - Continue independent implementation while a genuine decision is pending.
 
-For uncertain existing-system or external contracts, test the consequential boundary with representative identity/configuration before multiplying dependent code. An adjacent successful operation or passing mock is insufficient. Preserve exact stored-to-domain mappings when they matter, and bound the affected work if the check is unavailable.
+For uncertain existing-system or external contracts, test the boundary most likely to fail with representative identity/configuration before multiplying dependent code. An adjacent successful operation or passing mock is insufficient. Preserve exact stored-to-domain mappings when they matter, and bound the affected work if the check is unavailable.
 
 Use predictable folders. A single backend project's project file and source normally belong directly in `backend/`; add subprojects for actual component boundaries, not scaffolding defaults. Preserve adequate existing layouts. A justified move includes project/solution references, scripts and documentation.
 
@@ -28,7 +28,7 @@ Trace endpoint or message entry through authorization, validation, business deci
 
 Write for a developer returning after six years.
 
-- Use business names, named consequential request/response contracts and structured values instead of opaque objects or delimiter conventions.
+- Use business names, named request/response contracts at important boundaries and structured values instead of opaque objects or delimiter conventions.
 - Separate logical blocks with blank lines, expand branches/calls/initializers and keep normal, rejection and recovery paths visible.
 - Read the relevant sections of [readable implementation](references/readable-implementation.md) when authoring or reviewing source, including small changes.
 - Apply them to the affected code without expanding into an unrelated refactor.
@@ -36,10 +36,27 @@ Write for a developer returning after six years.
 
 Load the relevant specialist detail as the change requires it:
 
-- **Accounts or permissions:** use [identity and permissions](references/identity-and-authorization.md). Settle Users, Roles, Permissions, UserRoles and RolePermissions, or equivalent existing framework relations, before dependent implementation. Combine explicit action grants only from assignments applicable to the target scope, then enforce active-user, resource and workflow conditions at one authoritative boundary and guarded writes. UI modules and external role claims confer no grants. Add identity links, typed memberships or scoped assignments only when needed; simplicity is not a table limit. Use maintained bcrypt only for local passwords. Preserve adequate existing/central policy and stable IDs; changing deployed access requires a data-preserving mapping and effective-access comparison.
+- **Accounts or permissions:** use [identity and permissions](references/identity-and-authorization.md).
+  - Settle Users, Roles, Permissions, UserRoles and RolePermissions, or equivalent existing framework relations, before dependent implementation.
+  - Combine explicit action grants only from assignments applicable to the target scope, then enforce active-user, resource and workflow conditions at one authoritative boundary and guarded writes.
+  - UI modules and external role claims confer no grants.
+  - Add identity links, typed memberships or scoped assignments only when needed; simplicity is not a table limit.
+  - Use maintained bcrypt only for local passwords.
+  - Preserve adequate existing/central policy and stable IDs; changing deployed access requires a data-preserving mapping and effective-access comparison.
 - **Business invariants, persistence, external effects or coexistence:** use [data and integration](references/data-and-integration.md) to map invariant to authoritative enforcement and a distinguishing boundary/concurrency/recovery check. Inspect representative existing data and query growth; prove upgrade as well as fresh setup and distinguish local rollback from already accepted external effects.
-- **Relational schema or master data:** use [manual database releases](references/manual-database-releases.md). Preserve an adequate existing native migration workflow with actual versioned artifacts, repeatable install/upgrade steps and recovery; no duplicate SQL handoff is required unless explicitly requested by the owner/project. Otherwise deliver initial SQL, normally `database/initial.sql`, with required DDL/master data and ordered `database/changes/<sequence>-<purpose>.sql` changes. Include guarded database creation where the operator owns provisioning; for managed databases identify the provisioning prerequisite and schema-install path. Commands or placeholder bodies do not replace required artifacts. New .NET relational applications retain EF migrations as schema authority and SQL Server/SSMS operator application; other stacks keep appropriate native mechanisms. Production startup checks compatibility without creating, migrating or seeding; administrator bootstrap is separate.
-- **HTTP API changes:** use [API checks and runner selection](references/postman-api-checks.md). Postman remains the default from the first increment, normally in `postman/`, and explicit owner/project collection requirements remain deliverables. Extend an existing collection. When an existing native suite already provides an adequate readable contract/examples, real HTTP assertions and repeatable execution, retain it under the reference's bounded exception instead of adding a duplicate platform. Internal-only refactors need relevant regression runs, not cosmetic collection edits. Non-HTTP systems use appropriate native checks.
+- **Relational schema or master data:** use [manual database releases](references/manual-database-releases.md).
+  - Preserve an adequate existing native migration workflow with actual versioned artifacts, repeatable install/upgrade steps and recovery; no duplicate SQL handoff is required unless explicitly requested by the owner/project.
+  - Otherwise deliver initial SQL, normally `database/initial.sql`, with required DDL/master data and ordered `database/changes/<sequence>-<purpose>.sql` changes.
+  - Include guarded database creation where the operator owns provisioning; for managed databases identify the provisioning prerequisite and schema-install path.
+  - Commands or placeholder bodies do not replace required artifacts.
+  - New .NET relational applications retain EF migrations as schema authority and SQL Server/SSMS operator application; other stacks keep appropriate native mechanisms.
+  - Production startup checks compatibility without creating, migrating or seeding; administrator bootstrap is separate.
+- **HTTP API changes:** use [API checks and runner selection](references/postman-api-checks.md).
+  - Postman remains the default from the first increment, normally in `postman/`, and explicit owner/project collection requirements remain deliverables.
+  - Extend an existing collection.
+  - When an existing native suite already provides an adequate readable contract/examples, real HTTP assertions and repeatable execution, retain it under the reference's bounded exception instead of adding a duplicate platform.
+  - Internal-only refactors need relevant regression runs, not cosmetic collection edits.
+  - Non-HTTP systems use appropriate native checks.
 
 Use supported secret input or references. Raw secrets must not enter recorded arguments, URLs, scripts, logs or evidence; output redaction cannot undo input exposure. Missing secure input blocks the authenticated check, not independent work. Make failures diagnosable without leaking private payloads.
 
@@ -62,7 +79,7 @@ SQL authoring and safe local generation belong to implementation. Release compil
 Keep code and runnable SQL/API checks primary.
 
 - Finish with compact labeled facts for behavior, consumer impact, checks and migration/integration limits; link detailed evidence instead of repeating contracts or successful response bodies.
-- Preserve enough explanation to trace consequential rules and recovery.
+- Preserve enough explanation to trace important rules and recovery.
 - In projects adopting automatic context maintenance, update authoritative API/data decisions, candidate-bound evidence and this workstream's checkpoint; distinguish proposed from applied migrations.
 - Recommend analysis, technical design or independent verification only for a concrete unresolved need.
 - The agent chooses expertise; this skill invokes none.

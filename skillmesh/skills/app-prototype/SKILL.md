@@ -8,7 +8,6 @@ description: Design and build an inspectable, high-fidelity software prototype w
 Answer the open UX questions of a software change with a realistic, clickable prototype that the owner can react to and the frontend implementer can build from, before production code exists. Choose the questions first and build only the path that answers them. Inspect the result where it runs and hand over the prototype, what you observed and the design direction to keep. It proves the experience, not production behavior.
 
 ## Terms
-- **Consequential:** changes observable behavior, cost, risk or rework.
 - **Hardest decision:** the user decision most likely to be misunderstood or costly to get wrong.
 - **Representative path:** the smallest path through the journey that exposes the hardest decision.
 - **Inspected:** run where the prototype runs (a browser for web, otherwise the simulator, emulator or device its format targets), exercised, and the actual output examined. A saved screenshot nobody examined, or source reading, is not inspection.
@@ -91,7 +90,7 @@ Source readability:
 Keep the inspectable prototype primary. Add compact labeled facts:
 - The job the prototype serves, in one line, with its evidence label.
 - Launch.
-- Consequential choices, with the reason for those that affect the journey.
+- Key choices, with the reason for those that affect the journey.
 - Observed states and viewports.
 - Limitations.
 
@@ -101,4 +100,4 @@ Then:
 - Durable direction: save useful tokens, component treatments, icon mapping and direction using project conventions.
 - After a change: reuse review evidence for unchanged states and inspect the affected states again.
 - Lessons: record pattern-selection lessons from review and later development in the project's design artifacts, even when the original choice was settled.
-- Missing consequential behavior: it may need analysis. An established direction may support frontend implementation. Name the gap and why. The agent decides whether more expertise changes the result.
+- Missing behavior that matters: it may need analysis. An established direction may support frontend implementation. Name the gap and why. The agent decides whether more expertise changes the result.

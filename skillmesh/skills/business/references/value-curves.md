@@ -20,7 +20,7 @@ When sources disagree:
 - Placement: keep the contradiction near the claim.
 - Check segment, task, version and evidence quality. Then decide whether they describe different conditions or a real gap between promise and performance.
 - For example, vendor marketing may stress speed while recent buyer accounts stress approval delays.
-- Limits: vendor claims and buyer anecdotes each have them. Neither a vote count nor more competitor rows explains the mechanism.
+- Vendor claims and buyer anecdotes each have limits. Neither a vote count nor more competitor rows explains the mechanism.
 - Next research: choose the step that separates the explanations affecting the decision.
 
 ## Build a Strategy Canvas
@@ -33,7 +33,7 @@ When sources disagree:
 Use eliminate, reduce, raise and create to ask where the market overprovides, underprovides or misses value.
 - Cost: raising every factor generally raises cost and complexity. Show the trade-off and delivery implications.
 - Status: a distinctive curve is a hypothesis, not proof of uncontested demand.
-- Revision: revise it after observed choice, payment or repeat behavior.
+- Revise a proposed curve after observed choice, payment or repeat behavior.
 
 ## Bound the reachable business
 When sizing a market, set rough bounds before building elaborate models.
@@ -42,5 +42,5 @@ When sizing a market, set rough bounds before building elaborate models.
 - State geography, period, inclusion criteria, and whether the figure is customer spending or supplier revenue.
 - Double counting: prevent it across overlapping segments, and between sites and buying organizations.
 - Three levels: separate the broad market, the segment addressable by the actual offer, and the share channels and capacity could plausibly reach in the stated period.
-- Range: show which uncertain input drives it.
+- When you give a range, show which uncertain input drives it.
 - An arbitrary percentage of a huge market does not prove an opportunity.

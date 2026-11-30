@@ -11,9 +11,9 @@ Use the current use-case specification or adequate equivalent as the primary beh
 
 - Consult analysis findings for rationale or unresolved choices, rather than deriving behavior again.
 - Keep the prototype's copy, tokens and icon mapping unless a contract forces a change, and record any change.
-- Retain useful flow references in checks, and surface consequential gaps instead of treating proposed behavior as accepted.
+- Retain useful flow references in checks, and surface important gaps instead of treating proposed behavior as accepted.
 
-## Settle the consequential interaction
+## Settle new interaction design first
 
 For material new UX, establish a concrete reviewed direction before expanding production UI.
 
@@ -31,7 +31,7 @@ Reuse the project's suitable components, styling, tokens and interaction convent
 
 ## Build the journey and its states
 
-Use real domain copy and meaningful loading, empty, error, success and recovery states. Preserve hierarchy, responsive intent, semantic structure, keyboard/focus, accessible errors, security and performance. Consequential strings belong in acceptance checks with their state conditions: action labels must match behavior, pending is not complete, and shortening must preserve validation rules and consequences.
+Use real domain copy and meaningful loading, empty, error, success and recovery states. Preserve hierarchy, responsive intent, semantic structure, keyboard/focus, accessible errors, security and performance. Strings that define state or consequences belong in acceptance checks with their state conditions: action labels must match behavior, pending is not complete, and shortening must preserve validation rules and consequences.
 
 For asynchronous or stateful interactions, use [interaction transitions](references/interaction-transitions.md): decide stale-response ownership, repeated-action identity, navigation and recovery where they can change the outcome. Keep the state representation as simple as the journey permits.
 
@@ -55,7 +55,7 @@ Consume the backend's current-user and effective action-permission contract, der
 
 ## Inspect actual behavior
 
-Run relevant development builds and meaningful tests for state transitions and consequential behavior.
+Run relevant development builds and meaningful tests for state transitions and important behavior.
 
 - Render affected routes and states at appropriate widths and compare them with the reviewed direction or established product.
 - Inspect actual screenshots, keyboard/focus and recovery; correct drift and rerun affected checks.

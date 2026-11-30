@@ -15,7 +15,7 @@ Before editing a string, identify the user's task, the actual system state, the 
 | Field validation | Requirement and how to meet it, next to the field | Match the actual rule. An email containing @ is not necessarily valid |
 | Recoverable failure | What failed, known context, supported next action | Retry only when appropriate. An unknown payment outcome needs a status check before another payment |
 | Blocking failure | What is unavailable, and the alternative or next step | Give a restoration estimate or reassurance only when established |
-| Success | What completed, and any consequential next step | Accepted, queued, sent and delivered are different states |
+| Success | What completed, and any important next step | Accepted, queued, sent and delivered are different states |
 | First-use empty state | What belongs here, and a useful starting action | Offer creation only when the user can create |
 | Completed work | What is complete, and when more work appears if known | An empty list alone does not establish completion |
 | No results | Which search or filters found nothing, and how to adjust them | Do not imply the underlying collection is empty |

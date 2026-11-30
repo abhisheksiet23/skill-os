@@ -28,7 +28,7 @@ Icons carry meaning, so keep them semantic.
 - One icon has one meaning, used the same way everywhere.
 - Pair an icon with a visible label unless its meaning is universal in this product, such as close or search.
 - An icon-only control gets an accessible name and a tooltip.
-- For a consequential or ambiguous action, never rely on an icon alone or on color alone.
+- For a high-stakes or ambiguous action, never rely on an icon alone or on color alone.
 - Use one set with a consistent style, stroke and size on a grid. Prefer the project's existing set.
 - Add no decorative icon that carries no meaning.
 - Record the icon-to-meaning mapping with the tokens.

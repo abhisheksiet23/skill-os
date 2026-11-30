@@ -26,7 +26,12 @@ This work goes in section 2, the one home for tests, including tests of the outr
 - Identify the current workaround, how buyer differs from user, and the reachable sample. Without customer access, treat access as an assumption to address.
 
 ## Fix the test before it runs
-Fix: the claim that could prove false; who is eligible, how many, how they are reached and what is offered or done; what is counted; what counts as pass, fail and unclear, with thresholds the reachable audience can produce, each with its basis; the limit on time, money and exposure; and the action after each result, with any stop or reversal, its trigger, date and effect. Do not lower a pass mark after results. Tell a bad test from a failed idea: did qualified buyers meet the offer, and could the method detect the behaviour? That another test might succeed does not excuse this result, and changing several assumptions at once does not repair a failed premise. Say what each way of approaching people must not do or record.
+Fix: the claim that could prove false; who is eligible, how many, how they are reached and what is offered or done; what is counted; what counts as pass, fail and unclear, with thresholds the reachable audience can produce, each with its basis; the limit on time, money and exposure; and the action after each result, with any stop or reversal, its trigger, date and effect.
+
+- Do not lower a pass mark after results.
+- Tell a bad test from a failed idea: did qualified buyers meet the offer, and could the method detect the behaviour?
+- That another test might succeed does not excuse this result, and changing several assumptions at once does not repair a failed premise.
+- Say what each way of approaching people must not do or record.
 
 ## Choose the evidence
 Prefer an available observation or record that tests the same uncertainty. Otherwise choose the cheapest credible evidence that could change the decision: usage, support or sales records, interviews about recent behaviour, observation, offer tests, concierge delivery, prototype tests or payments. Match the test to the uncertainty: visual preference cannot validate willingness to pay, and polite interest is not a sale.

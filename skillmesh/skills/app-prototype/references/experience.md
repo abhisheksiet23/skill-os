@@ -28,7 +28,7 @@ Alternatives and evidence:
 - An agent walkthrough is not a user study.
 
 ## Explore a choice when users must compare its effects
-Applies to a consequential choice. Add no preview flow to a routine choice that is already clear.
+Applies to a high-stakes choice. Add no preview flow to a routine choice that is already clear.
 
 - Show proposed and committed state distinctly.
 - Allow revision or cancellation without committing the business change or sending its notifications.

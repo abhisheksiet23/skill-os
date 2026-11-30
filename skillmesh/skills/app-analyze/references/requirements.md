@@ -13,11 +13,11 @@ Use these to find gaps that change the contract in the affected behavior. They a
 | Integration | API shapes, authentication, errors, paging, filter and sort, timeouts, retries, idempotency, partial failure |
 | Job and journey | Situation and motivation, current workaround, desired outcome, journey stages with the decision and pain at each, evidence label |
 | Experience | Navigation, density, meaningful states, accessibility, supported devices, customer terminology and tone |
-| Consequential copy | Wording and state conditions where a message defines behavior or consequences; queued work is not completed work |
+| Behavior-defining copy | Wording and state conditions where a message defines behavior or consequences; queued work is not completed work |
 | Domain risk | Who else can be the subject of or act in the transaction (proxies, minors, delegates, third parties); consent or regulatory regime for the data and messages involved; misuse and fraud paths; safety or eligibility limits on who may receive an outcome. These raise questions for the owner, never compliance claims |
 | Quality | Performance and load, recovery and reliability, security, compatibility, observability, auditability. Ground targets in applicable evidence or mark them assumptions; a compliance claim needs actual evidence |
 
-Scope quality targets to the subsystem and actual usage. Business audit history identifies consequential actions and actors; diagnostic logs do not replace it.
+Scope quality targets to the subsystem and actual usage. Business audit history identifies important actions and who took them; diagnostic logs do not replace it.
 
 ## Resolve ambiguity with contrasting behavior
 When settled rules do not answer it, ask a question only if plausible answers produce different observable behavior.

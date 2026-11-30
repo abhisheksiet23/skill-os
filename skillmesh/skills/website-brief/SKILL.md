@@ -82,8 +82,8 @@ Apply this to every claim, price, guarantee and image on the site.
 - Conceptual imagery and simulated forms must be recognizable as such. Neither supplies documentary or delivery proof.
 
 ## Complete at the requested boundary
-- Primary: keep the site or concrete direction primary.
-- Explain: consequential page and journey choices through buyer evidence and the action they support.
+- Keep the site or concrete direction primary.
+- Explain important page and journey choices through buyer evidence and the action they support.
 - Form: use meaningful labels and short lists for decisions, proof and dependencies. Use a comparison table when it makes an actual choice easier. Keep the buyer argument and its qualifications intact. Do not reduce website copy to keywords.
 - Records: in existing project records, distinguish accepted decisions, the reviewed candidate, live facts and unresolved dependencies.
 - Evidence: report what was actually inspected and tested. Missing evidence remains a gap.

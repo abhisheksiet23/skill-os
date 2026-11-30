@@ -20,7 +20,7 @@ Do this first, for every engagement.
 - Clarify offer and delivery scope, audience, trigger, alternatives, objections, fit and exclusions, and who owns conversion.
 - Search behavior: how buyers currently search for and ask about this offer, including search engines, AI assistants, referrals and directories.
 - Roles: distinguish users, buyers and decision-makers only where their needs change the story.
-- Inventory early: claim support and usable assets: work, credentials, testimonials, imagery, source context and publication permission.
+- Inventory claim support and usable assets early: work, credentials, testimonials, imagery, source context and publication permission.
 - Young companies: tell an honest story through scope, method, people and constraints. Do not invent proof.
 
 ## Resolve the uncertainty that changes the site
@@ -36,19 +36,19 @@ Reuse before asking:
 - Do not infer unapproved prices, guarantees or commitments.
 
 References, loaded only for the unresolved question:
-- Consequential owner gaps: inspect the headings of the [interview bank](references/interview.md). Read its method, the buying-episode method when buyer motivations are uncertain, exit discipline and the relevant question sections.
+- Deciding owner gaps: inspect the headings of the [interview bank](references/interview.md). Read its method, the buying-episode method when buyer motivations are uncertain, exit discipline and the relevant question sections.
 - Questions to the owner: lead with the current interpretation and, when supported, a recommendation. Preserve delegated authority.
 - Externally answerable questions: read [research guidance](references/research.md). Choose sources that test a decision, including contradictory evidence. Do not research merely to fill a section.
 
 Privacy: keep private customer material out of public research tools and deployable content.
 
 ## Deliver a position someone can use
-- Lead: the recommended audience, buying situation, promise, differentiation, objections and conversion.
-- Then show: their consequences for page priority, narrative, proof and creative direction.
+- Lead with the recommended audience, buying situation, promise, differentiation, objections and conversion.
+- Then show their consequences for page priority, narrative, proof and creative direction.
 - Findability: include target queries when the site must be found through search or AI assistants.
 - Form: use descriptive labels and short lists. Use a compact comparison table for competing positions when it helps the decision.
 - Reasoning: keep the reasoning and qualifications needed to support real copy. Do not deliver an unexplained keyword list.
-- Sources: put sources and limits beside consequential conclusions.
+- Sources: put sources and limits beside important conclusions.
 - Records: in existing project records, keep accepted decisions, recommendations, assumptions, usable assets and open dependencies separate.
 - Stop when the requested positioning decision is useful and its remaining limits are clear.
 - Gaps: recommend the evidence gap. Category or competitor questions may call for market research. A stated price may call for pricing work, and unresolved demand for demand validation. Expression may call for copy and design work.

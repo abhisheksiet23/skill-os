@@ -22,7 +22,12 @@ Check that evidence supports the precise claim: segment, buying situation, geogr
 Distinguish a demonstrated contradiction, an unsupported assumption, an execution risk and a mere preference, and say which is which where it matters.
 
 ## Test the strongest case
-Build a countercase, not a list of things that could go wrong. Pair it with the best defence of the thesis and a fair reversal condition. Do not accept optimistic intent while demanding perfect proof of risk, or reject observed sales because every future risk is unresolved. Search for decisive counterexamples and other explanations. For a critical claim, identify its evidence, the strongest competing explanation and an observation that would separate them.
+Build a countercase, not a list of things that could go wrong.
+
+- Pair it with the best defence of the thesis and a fair reversal condition.
+- Do not accept optimistic intent while demanding perfect proof of risk, or reject observed sales because every future risk is unresolved.
+- Search for decisive counterexamples and other explanations.
+- For a critical claim, identify its evidence, the strongest competing explanation and an observation that would separate them.
 
 | Thesis and evidence | Strongest countercase | Fair deciding observation |
 | --- | --- | --- |

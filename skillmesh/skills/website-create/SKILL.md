@@ -52,7 +52,7 @@ Inspect the rendered result before presenting it.
 - Missing browser access: visual proof stays pending. A numerical self-score cannot replace inspection.
 
 ## Present and hand off
-- Present: the concrete revision, why its key choices support the buyer story, the actual review evidence and any consequential unresolved choices.
+- Present the concrete revision, why its key choices support the buyer story, the actual review evidence and any important unresolved choices.
 - Form: keep explanatory artifacts scannable, with specific labels, short lists or a focused direction-comparison table. The rendered design and substantive copy remain the main result.
 - Reuse: reuse unchanged accepted direction and applicable review evidence. Check the views and journeys a revision can affect.
 - Save: store copy and assets, page titles and descriptions, target queries, tokens, responsive intent and prototype launch instructions using project conventions.

@@ -30,7 +30,7 @@ Only when it changes the decision or the owner asks:
 - Compare by job and buying situation, not feature counts alone. Separate user from payer. Identify switching costs and channels.
 
 ## What each source can support
-- Use current primary sources where possible, and triangulate consequential claims.
+- Use current primary sources where possible, and triangulate claims the decision depends on.
 - Record source and date, offer scope, qualifications and uncertainty.
 - Report a figure with the source's own unit, place, period and status, and say who produced an estimate.
 - Several sites repeating one estimate are one source, not independent support.

@@ -8,7 +8,7 @@ description: Design or assess cheap, falsifiable tests of customer problems, dem
 Reduce the uncertainty that determines the next business decision. Design a test or assess its results, and finish with a learning decision.
 
 ## Terms
-- **Consequential assumption:** one that could change the next business decision.
+- **Deciding assumption:** one that could change the next business decision.
 - **Falsifiable hypothesis:** which segment will perform what observable action, under what conditions, and why.
 - **Exposure:** an eligible person actually encountering the offer.
 - **Commitment:** an observable action by which a buyer commits to the offer. Praise and polite interest are not commitments.
@@ -16,7 +16,7 @@ Reduce the uncertainty that determines the next business decision. Design a test
 - **Learning decision:** stop, reshape, test or proceed within stated uncertainty.
 
 ## Always
-1. Start from the next decision and its consequential assumption, not from the easiest experiment.
+1. Start from the next decision and its deciding assumption, not from the easiest experiment.
 2. Treat owner knowledge and existing research as framing. They do not by themselves establish customer behavior.
 3. Planning a test does not authorize contacting people, spending, publishing or collecting payments.
 4. Keep a failed result and its criteria as recorded. Put a changed hypothesis and its new test in a separate record.
@@ -63,7 +63,7 @@ Contrast, to show the distinction. These counts are not thresholds.
 
 ## Weigh the evidence
 When assessing any result:
-- Report: source, sample bias, observed versus stated behavior, commitments and limitations.
+- Report source, sample bias, observed versus stated behavior, commitments and limitations.
 - Generalization: check whether founder relationships, incentives or heavy manual help explain the result.
 - Payment: for some demand questions it is stronger than praise. Alone, it proves neither repeatability nor profitable delivery.
 

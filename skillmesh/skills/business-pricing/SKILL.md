@@ -22,15 +22,15 @@ Produce a price and package hypothesis the owner can credibly test, or assess an
 
 ## Establish the buying situation
 Before shaping options:
-- Establish: who pays, what valuable outcome they buy, the current alternative and spend, usage variability and delivery cost.
+- Establish who pays, what valuable outcome they buy, the current alternative and spend, usage variability and delivery cost.
 - Evidence: use what the project already has, including the current offer and known cost boundary.
-- Questions: ask only for consequential facts that are unavailable. Label provisional assumptions.
+- Questions: ask only for facts that could change the price or package and that are unavailable. Label provisional assumptions.
 - Investigation: pursue only unknowns that could change the package or its test.
 
 ## Design the options
 Decide five things separately: payer, purchased value, price metric, package and price level.
 - Options: compare only those credible for the buying situation, such as bounded engagements, usage, subscription, seats or outcomes.
-- Compare on: predictability, measurement clarity, incentives, customer risk and supplier capacity.
+- Compare them on predictability, measurement clarity, incentives, customer risk and supplier capacity.
 - Terms of offer: where relevant, define inclusions, exclusions, overages, retest and support, and renewal.
 - Anchor: use observed alternatives, buyer value and cost-to-serve. Neither copying competitor prices nor cost-plus is enough alone.
 - Cost checks: effort variability, onboarding, acquisition, idle capacity and repeat work.
@@ -73,8 +73,8 @@ When designing or assessing a test:
 - Evidence: test with recent spend, package choice and credible offers.
 - Strength: stated willingness to pay and survey techniques can inform hypotheses. Actual purchase and repeat behavior are stronger commercial evidence.
 - Before the test: define success and failure.
-- Include: relevant buyer eligibility, actual commitment and a delivery-cost guardrail.
-- Track: offer exposure and rejection reasons.
+- Include relevant buyer eligibility, actual commitment and a delivery-cost guardrail.
+- Track offer exposure and rejection reasons.
 - Low conversion: consider weak access, poor fit and unclear packaging as well as price.
 
 ## Report and stop

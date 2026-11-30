@@ -1,6 +1,6 @@
 ---
 name: app-design
-description: Design, compare and review technical solutions for application requirements, defining architecture, component responsibilities, flows and consequential engineering decisions before implementation. Use for new systems, material cross-component changes, modernization or standalone technical design and plan review; skip contained fixes with settled architecture and UX-only design.
+description: Design, compare and review technical solutions for application requirements, defining architecture, component responsibilities, flows and key engineering decisions before implementation. Use for new systems, material cross-component changes, modernization or standalone technical design and plan review; skip contained fixes with settled architecture and UX-only design.
 ---
 
 # App Design
@@ -8,7 +8,6 @@ description: Design, compare and review technical solutions for application requ
 Turn intended behavior into a technical approach an implementer can build and prove. Start from the guarantees the behavior needs. Weigh the architectural trade-offs between credible alternatives, then choose the mechanisms and name what enforces each guarantee. Settle choices that are costly to reverse and leave routine code structure to implementation. Produce design and bounded evidence, not production implementation or release authority.
 
 ## Terms
-- **Consequential:** changes observable behavior, cost, risk or rework.
 - **Structural decision:** one that crosses components, or is expensive to reverse.
 - **Guarantee:** a behavior the design promises, such as no duplicate effect or no lost work. A named component enforces it.
 - **Done-check:** the acceptance condition for a flow or quality item, taken from the specification. It is required acceptance, not executed proof.
@@ -40,7 +39,7 @@ Scope the investigation:
 - Recover enough structure and runtime evidence to know what can stay and what must change.
 
 When facts conflict or are missing:
-- Reconcile consequential contradictions.
+- Reconcile contradictions that affect the design.
 - Ask only when a missing fact or owner choice changes the recommendation.
 - Missing product behavior: ask a targeted question. Do not invent requirements or restart the analysis.
 - Keep designing independent parts while a decision is pending.
@@ -66,7 +65,7 @@ Produce a technical design artifact:
 - Trace representative use cases through components and external systems. Keep their stable flow and rule references.
 - Name responsibilities, authoritative data owners and writers, interfaces and trust boundaries.
 - Show where validation, authorization, state transitions, transactions and external effects occur.
-- For consequential synchronous or asynchronous flows, specify consistency, concurrency, retry, idempotency, ordering and partial-failure recovery.
+- For important synchronous or asynchronous flows, specify consistency, concurrency, retry, idempotency, ordering and partial-failure recovery.
 - For each guarantee, name who enforces it and the done-check it satisfies. A diagram or transport alone does not provide it.
 
 Quality requirements:
@@ -74,7 +73,7 @@ Quality requirements:
 - Use measured evidence or calculations where available. Label estimates and their assumptions.
 - Cover topology, configuration and secrets, observability and operating cost to the depth that affects the decision.
 
-Consequential mechanism choice, integration or replacement: read [boundary and failure design](references/boundaries-and-failures.md).
+Important mechanism choice, integration or replacement: read [boundary and failure design](references/boundaries-and-failures.md).
 - Use it to compare the smallest sufficient alternatives and stress failure and migration transitions.
 - Focused change: a short decision and sequence is enough.
 - Broad system: component views, critical flows and focused contracts.
@@ -86,7 +85,7 @@ Account, role or access design: read [permission structure](references/access-an
 - Identify the assumptions most likely to invalidate the approach.
 - Choose the smallest authorized check that could change the decision before dependent work grows. Keep required safety and recovery.
 - Mocks cannot settle an uncertain external contract.
-- No evidence available: bound the affected investment and continue independent work within your delegation. Surface consequential trade-offs outside it.
+- No evidence available: bound the affected investment and continue independent work within your delegation. Surface significant trade-offs outside it.
 - Design-only scope: propose the check and what its result would change, unless execution is already authorized.
 - Keep executed evidence apart from validation plans.
 
@@ -96,7 +95,7 @@ Plan implementation increments:
 - Include compatibility, migration, rollout and recovery where users or data are affected.
 - Separate enabling work from delivered outcomes. Invent no supporting features.
 
-Standalone design or plan review, or a consequential handoff: read [design review](references/design-review.md).
+Standalone design or plan review, or a high-impact handoff: read [design review](references/design-review.md).
 - Check comprehension outside the authoring context.
 - Verify the existing components and interfaces the plan relies on.
 - Connect guarantees to acceptance.
@@ -126,7 +125,7 @@ Record:
 
 Finish when:
 - The scoped approach is coherent.
-- Consequential choices are resolved or precisely bounded.
+- Structural and costly choices are resolved or precisely bounded.
 - Implementers know what to build and how to prove it.
 
 State any blocker and the work it affects. When a concrete gap needs requirements, prototype, implementation or independent-verification expertise, name the gap and why. The agent decides whether to bring it in.
