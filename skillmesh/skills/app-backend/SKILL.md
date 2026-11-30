@@ -1,85 +1,98 @@
 ---
 name: app-backend
-description: Implement backend business rules, APIs, persistence, migrations and integration with meaningful behavioral proof. Use for server-side changes or contract integration in existing or new software; no frontend-first sequence is required.
+description: Implement backend business rules, APIs, persistence, migrations, integration and SQL scripts, including read-only reconciliation queries, as the simplest correct code with proof that it behaves. Use for server-side changes, SQL or contract integration in existing or new software; no frontend-first sequence is required.
 ---
 
 # App Backend
 
-Deliver backend behavior that consumers can rely on: enforced business rules, explicit API/data guarantees, compatible persistence and executed evidence. Work in the application's repository from adequate requirements and designs, regardless of who produced them. Backend work does not require a prototype, frontend or prior skill invocation.
+Deliver the simplest backend code that is correct, with honest proof of what it does: enforced business rules, explicit API/data guarantees, compatible persistence and executed evidence where the work calls for them. Work in the application's repository from adequate requirements and designs, regardless of who produced them. Backend work does not require a prototype, frontend or prior skill invocation.
+
+## Write the simplest correct code
+
+Start with the most direct solution that meets the actual requirement: plain statements, the existing project's patterns, and as few moving parts as the task needs.
+
+- Each added file, script part, layer, abstraction, option, table, tool or safety mechanism needs a present reason: a stated requirement, a failure this code can actually cause or meet, or an established project convention. "It might be needed later" and "a larger system would have it" are not reasons.
+- Take safeguards from what the code does. Code that only reads needs no write recovery; a local fix needs no release package.
+- Never simplify away required authorization, data integrity, transaction, idempotency or failure guarantees.
+- Simple means easy to read and run, not shortest. Do not compress logic to save lines or files.
+- When two correct solutions differ, take the one with less to read, run and maintain. If extra complexity is needed, say why in one line.
+
+## Match the deliverable to the request
+
+Decide what kind of work was asked for before choosing structure or references. Rules for one kind do not carry over to another.
+
+| Request | Default deliverable |
+| --- | --- |
+| Read-only SQL: reconciliation, reporting, diagnosis, investigation | A script someone can open and run directly. See below. |
+| One-off data correction, outside a versioned release | One script for that correction. See below. |
+| Schema or master-data change released with the application | The project's migration or release artifacts, using [manual database releases](references/manual-database-releases.md). |
+| Application behavior: endpoint, service, job, integration | Code in the existing structure, with checks for the affected behavior. |
+
+If the request could be more than one kind and the answer changes what you would deliver, ask. Otherwise take the smaller reading and say so.
+
+### Read-only SQL
+
+- Default to one file with one plain query per check. Put a short comment above each query: what it compares and what a returned row means.
+- Use the database's ordinary SQL so the script runs in the user's usual query tool. Add variables, temporary tables, stored procedures, dynamic SQL, runner directives or multiple files only when the result needs them, the data volume requires them, or the user asks. A value the user will change, such as a date range, can be declared once at the top.
+- Do not add release material: no manifest, checksums, deployment preflight, rerun or recovery steps, or operator package.
+- Keep it read-only. Temporary working tables, where needed, must not change application data.
+- Take table, column and key names from the actual schema, models or migrations. Mark any name or business rule you could not confirm.
+- Simple queries must still give right answers. For a reconciliation, establish the two sides, the matching key and the agreed tolerance. Report records missing on either side as well as differing values. Prevent joins from multiplying rows before totals, and handle nulls, duplicate keys, exact money types, date boundaries and time zones where they affect the result.
+- Against large or live data, bound the work and avoid needless load.
+
+### One-off data correction
+
+This changes real data, so keep the few guards that protect it, in the same script:
+
+- a query showing the rows that will change and how many are expected;
+- the change inside a transaction that does not commit when the affected count or values are wrong;
+- a query verifying the result, and how to restore the previous values.
+
+State whether running it twice is safe. If the correction has to ship to several environments or become part of an install or upgrade, treat it as a released change.
 
 ## Establish the working boundary
 
-Inspect the affected implementation, project instructions and accepted decisions.
+Inspect the affected implementation or schema, project instructions and accepted decisions. Scale this to the request.
 
-- Prefer the current use-case specification or adequate equivalent for selected flows, shared rules, access/data scope, state changes, exceptions and done-checks; use the technical design for mechanisms.
-- Consult analysis findings only for rationale, evidence conflicts or unresolved decisions.
+- Prefer the current use-case specification or adequate equivalent for selected flows, shared rules, access/data scope, state changes, exceptions and done-checks; use the technical design for mechanisms. Consult analysis findings only for rationale, evidence conflicts or unresolved decisions.
 - Keep useful flow/rule references in implementation and proof without copying the specification.
 - Locate and reuse the current API/data contracts, relevant handlers and existing checks before adding code or test scaffolding; deepen retrieval along the affected execution path.
-- Resolve routine code choices locally; surface missing important behavior or architecture before building dependent work.
-- Continue independent implementation while a genuine decision is pending.
+- Resolve routine code choices locally; surface missing important behavior or architecture before building dependent work. Continue independent work while a genuine decision is pending.
 
 For uncertain existing-system or external contracts, test the boundary most likely to fail with representative identity/configuration before multiplying dependent code. An adjacent successful operation or passing mock is insufficient. Preserve exact stored-to-domain mappings when they matter, and bound the affected work if the check is unavailable.
 
-Use predictable folders. A single backend project's project file and source normally belong directly in `backend/`; add subprojects for actual component boundaries, not scaffolding defaults. Preserve adequate existing layouts. A justified move includes project/solution references, scripts and documentation.
+Use predictable folders and preserve adequate existing layouts. A single backend project's project file and source normally belong directly in `backend/`; add subprojects for actual component boundaries, not scaffolding defaults. A justified move includes project/solution references, scripts and documentation.
 
 ## Implement a complete path
 
-Trace endpoint or message entry through authorization, validation, business decisions, state mutation, persistence/external effects and response. Place enforcement at authoritative boundaries. Make transaction, concurrency, retry, idempotency and partial-failure behavior deliberate wherever the outcome depends on them; separating transport and storage helps only when it protects a real contract.
+For application behavior, trace endpoint or message entry through authorization, validation, business decisions, state mutation, persistence/external effects and response. Place enforcement at authoritative boundaries. Make transaction, concurrency, retry, idempotency and partial-failure behavior deliberate wherever the outcome depends on them; separate transport from storage only when it protects a real contract.
 
-Write for a developer returning after six years.
+Write for a developer returning after six years. Read [readable implementation](references/readable-implementation.md) when authoring or reviewing source or SQL, including small changes. Apply it to the affected code without expanding into an unrelated refactor.
 
-- Use business names, named request/response contracts at important boundaries and structured values instead of opaque objects or delimiter conventions.
-- Separate logical blocks with blank lines, expand branches/calls/initializers and keep normal, rejection and recovery paths visible.
-- Read the relevant sections of [readable implementation](references/readable-implementation.md) when authoring or reviewing source, including small changes.
-- Apply them to the affected code without expanding into an unrelated refactor.
-- Fewer lines and formatter success do not establish readability.
+Load specialist detail only when the change involves it:
 
-Load the relevant specialist detail as the change requires it:
-
-- **Accounts or permissions:** use [identity and permissions](references/identity-and-authorization.md).
-  - Settle Users, Roles, Permissions, UserRoles and RolePermissions, or equivalent existing framework relations, before dependent implementation.
-  - Combine explicit action grants only from assignments applicable to the target scope, then enforce active-user, resource and workflow conditions at one authoritative boundary and guarded writes.
-  - UI modules and external role claims confer no grants.
-  - Add identity links, typed memberships or scoped assignments only when needed; simplicity is not a table limit.
-  - Use maintained bcrypt only for local passwords.
-  - Preserve adequate existing/central policy and stable IDs; changing deployed access requires a data-preserving mapping and effective-access comparison.
-- **Business invariants, persistence, external effects or coexistence:** use [data and integration](references/data-and-integration.md) to map invariant to authoritative enforcement and a distinguishing boundary/concurrency/recovery check. Inspect representative existing data and query growth; prove upgrade as well as fresh setup and distinguish local rollback from already accepted external effects.
-- **Relational schema or master data:** use [manual database releases](references/manual-database-releases.md).
-  - Preserve an adequate existing native migration workflow with actual versioned artifacts, repeatable install/upgrade steps and recovery; no duplicate SQL handoff is required unless explicitly requested by the owner/project.
-  - Otherwise deliver initial SQL, normally `database/initial.sql`, with required DDL/master data and ordered `database/changes/<sequence>-<purpose>.sql` changes.
-  - Include guarded database creation where the operator owns provisioning; for managed databases identify the provisioning prerequisite and schema-install path.
-  - Commands or placeholder bodies do not replace required artifacts.
-  - New .NET relational applications retain EF migrations as schema authority and SQL Server/SSMS operator application; other stacks keep appropriate native mechanisms.
-  - Production startup checks compatibility without creating, migrating or seeding; administrator bootstrap is separate.
-- **HTTP API changes:** use [API checks and runner selection](references/postman-api-checks.md).
-  - Postman remains the default from the first increment, normally in `postman/`, and explicit owner/project collection requirements remain deliverables.
-  - Extend an existing collection.
-  - When an existing native suite already provides an adequate readable contract/examples, real HTTP assertions and repeatable execution, retain it under the reference's bounded exception instead of adding a duplicate platform.
-  - Internal-only refactors need relevant regression runs, not cosmetic collection edits.
-  - Non-HTTP systems use appropriate native checks.
+- **Accounts or permissions:** [identity and permissions](references/identity-and-authorization.md). Settle the access structure before dependent implementation. Preserve adequate existing or central policy and stable IDs; new instructions do not authorize migrating deployed access.
+- **Application writes, business invariants, external effects, stored-data evolution or old/new coexistence:** [data and integration](references/data-and-integration.md). Inspect representative existing data and query growth.
+- **Schema or master-data change released with the application:** [manual database releases](references/manual-database-releases.md). Not for read-only SQL or a one-off correction.
+- **HTTP API changes:** [API checks and runner selection](references/postman-api-checks.md). Postman remains the default for a new API without an adequate existing suite, and an explicit collection requirement stays binding. Non-HTTP systems use appropriate native checks.
 
 Use supported secret input or references. Raw secrets must not enter recorded arguments, URLs, scripts, logs or evidence; output redaction cannot undo input exposure. Missing secure input blocks the authenticated check, not independent work. Make failures diagnosable without leaking private payloads.
 
-## Prove and hand over the behavior
-
-Test business invariants and API/data boundaries with meaningful unit/integration checks.
-
-- Run affected checks in the selected API suite against the authorized development/test API and the agreed regression set before handoff; maintain and run required Postman folders when applicable.
-- Reuse candidate/environment-bound proof for unaffected behavior; broaden execution when shared enforcement, schema, configuration or failures create a concrete coverage gap.
-- An API suite does not prove every concurrency, transaction or external-system guarantee.
-- Report the actual target, candidate and results, or the exact unavailable runner/environment.
-- Behavioral proof from another runner does not replace a separately required collection deliverable.
-
-When a consumer is in scope, exercise the real agreed boundary; separately passing frontend mocks and backend tests do not prove agreement. API-only work does not require frontend changes. For defects, establish the reproduction, isolate the cause, correct it and rerun the original case and affected regressions. Prove coherent increments before expanding unverified work.
-
-Review one material path in execution order for comprehension and report remaining obstacles separately from test results. Owner readability is unverified until the owner reviews it. Keep cleanup within scope and rerun affected checks.
-
 SQL authoring and safe local generation belong to implementation. Release compilation, publishing, package production and database execution remain owner-controlled unless explicitly authorized. If SQL generation needs unavailable tooling or an unauthorized build, supply the authorable portions and exact blocker and mark the script incomplete.
 
-Keep code and runnable SQL/API checks primary.
+## Prove and hand over the behavior
 
-- Finish with compact labeled facts for behavior, consumer impact, checks and migration/integration limits; link detailed evidence instead of repeating contracts or successful response bodies.
-- Preserve enough explanation to trace important rules and recovery.
-- In projects adopting automatic context maintenance, update authoritative API/data decisions, candidate-bound evidence and this workstream's checkpoint; distinguish proposed from applied migrations.
-- Recommend analysis, technical design or independent verification only for a concrete unresolved need.
-- The agent chooses expertise; this skill invokes none.
+Match proof to the work.
+
+- **SQL scripts:** check names and logic against the actual schema. Where an authorized database or safe sample data is available, run the script and check that known matches and mismatches come out as expected. Otherwise say it has not been run. A script request does not call for a new test project or API collection.
+- **Application behavior:** test business invariants and API/data boundaries with meaningful unit/integration checks. Run affected checks in the selected API suite against the authorized development/test API, plus the agreed regression set, before handoff; maintain and run required Postman folders when applicable. An API suite does not prove every concurrency, transaction or external-system guarantee, and proof from another runner does not replace a separately required collection.
+- **Consumers:** when a consumer is in scope, exercise the real agreed boundary; separately passing frontend mocks and backend tests do not prove agreement. API-only work does not require frontend changes.
+- **Defects:** establish the reproduction, isolate the cause, correct it and rerun the original case and affected regressions.
+
+Prove coherent increments before expanding unverified work. Reuse candidate/environment-bound proof for unaffected behavior; broaden execution when shared enforcement, schema, configuration or failures create a concrete coverage gap. Report the actual target, candidate and results, or the exact unavailable runner or environment.
+
+Before handoff, read the result in execution order and remove whatever has no present reason. For material code, report the path reviewed and remaining comprehension obstacles separately from test results. Owner readability is unverified until the owner reviews it. Keep cleanup within scope and rerun affected checks.
+
+Keep code and runnable SQL/API checks primary. Finish with compact labeled facts that apply: behavior, consumer impact, checks, and migration or integration limits. Link detailed evidence instead of repeating contracts or successful response bodies, and keep enough explanation to trace important rules and recovery. In projects adopting automatic context maintenance, update authoritative API/data decisions, candidate-bound evidence and this workstream's checkpoint; distinguish proposed from applied migrations.
+
+Recommend analysis, technical design or independent verification only for a concrete unresolved need. The agent chooses expertise; this skill invokes none.

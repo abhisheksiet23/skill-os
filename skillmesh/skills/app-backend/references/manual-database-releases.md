@@ -2,6 +2,10 @@
 
 Deliver complete versioned database artifacts and an honest account of what has been executed.
 
+This applies to schema and master-data changes released into an application's databases, whether a first install or an upgrade. It does not apply to read-only SQL (reconciliation, reporting, diagnosis) or to a one-off data correction outside a release; do not give those scripts any of the structure below.
+
+Meet these guarantees with the fewest files and mechanisms that satisfy them. One release change that needs several related statements is one script, not one part per statement, table or step. Split only for ordering the runner requires, such as provisioning outside a transaction, for a separately released change, or on request.
+
 - The library default is operator-reviewed, operator-executed database release; artifact authoring and safe generation are implementation work.
 - For new .NET relational projects use EF Core migrations as schema history; for SQL Server deliver SQL for SSMS.
 - Do not retrofit EF into another stack or silently replace an established migration system.

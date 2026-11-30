@@ -4,6 +4,7 @@ Current state only. Git history holds earlier workstream reports and test result
 
 ## Current position
 
+- **`app-backend` simple-code recompile, 2026-11-30:** applied to `main` from `skill-os-test/simple-code/` after the owner approved the summarized wording; committed and pushed on the owner's request, not installed; Git owns the commit identity. Raised by the owner's report of over-structured recon SQL; those scripts were not inspected, so the cause is inferred from skill text. Simplest-correct code is now the main rule; read-only SQL and one-off data correction have their own paths; release rules cover only released schema or master-data changes; the data reference now loads for writes and stored-data changes. `app-frontend` unchanged. Library check: 25 skills, 0 errors. Unit tests and behaviour tests not run. Next: try a real recon SQL request after installation.
 - **Editorial fixes, 2026-11-30:** applied to `main` from `skill-os-test/editorial-fixes/` on the owner's request; committed, not installed. Git owns the commit identity and push state. They are targeted edits, not whole-skill recompiles, and no skill behaviour was tested. Library check: 25 skills, 0 errors. Unit tests: 49 run, 48 passed, 1 skipped. Migration and live-host checks not run. Next: owner review of the commit.
 - **Style fixes, 2026-11-30:** applied to `main` from `skill-os-test/style-fixes/` on the owner's request; committed, not installed. "Consequential" replaced throughout the skill files (its shared definition removed), 35 split label lines repaired, and long paragraphs and lists split. Replaced wording may change how strict some rules read. No skill behaviour was tested. Library check: 25 skills, 0 errors. Unit tests: 49 run, 48 passed, 1 skipped. Still open: repeated text in the six business skills. Next: owner review of the changed wording, starting with rules where a replacement could change strictness.
 - **`business` skill, 2026-11-30:** in source beside the six business and research skills; the owner chose to keep both. Not installed. Next: test on an unused owner idea against no skill, with the pass rule fixed first, then the app and website handoff. Do not tune further on the old idea.
@@ -59,11 +60,11 @@ The accepted permission model is unchanged. See [retained decisions](lessons-lea
 
 | Factor | Score | Reason |
 | --- | --- | --- |
-| Continuity | 2 | This editorial session recovered the draft location, branch rule and owner preferences from saved notes |
-| Decision fidelity | 1 | Wording was drafted outside the repository and applied only on request; edits were targeted, against the owner's recompile rule, and this was disclosed |
-| Evidence freshness | 2 | Library, unit and link checks ran on the applied files; the applied skills match the draft |
-| Retrieval economy | 0 | One session read the whole library, then drafted and applied, past the fresh-session threshold; the owner was not told in time |
-| Project/workstream separation | 2 | Draft and scripts stayed in the sibling test folder |
+| Continuity | 2 | Saved notes supplied the recompile rule, draft location and branch rule |
+| Decision fidelity | 2 | Whole-skill recompile drafted outside the repository and applied only after approval; committed and pushed only on request |
+| Evidence freshness | 2 | Applied files match the draft; the library check ran on them. No behaviour evidence |
+| Retrieval economy | 2 | Reading stayed on `app-backend`, its references and related authoring records |
+| Project/workstream separation | 2 | Draft stayed in the sibling test folder |
 | Review independence | N/A | No independent review was attempted |
 
 Total session usage, cost and savings are unknown.
