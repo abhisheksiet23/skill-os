@@ -10,14 +10,17 @@
 
 **Installation workstream, 2026-11-28:** owner-requested latest-source rebuild/reinstall completed from bb647be. Enabled release 0.2.0+codex.20261128081758825 passes fresh source/cache/host verification: 24 skills and seven Serena tools. Package and all official skill metadata checks passed; 49 unit tests ran (48 passed, one Windows symlink skip); migration checks passed with junction permissions. Existing local checkpoint edits are preserved in stash named checkpoint before Skill OS update 2026-11-28. No commit, push or behavioral evaluation. The paused business workstream below remains paused.
 
-**Workstream, 2026-11-27: business skills effectiveness.** Branch `main`. **Paused; resume Monday.** The commit holding this record also holds four edits to the six business and research skills; Git owns its identity. The owner asked for commit and push at the pause, before testing finished.
+**Workstream, 2026-11-30: one `business` skill.** Branch `main`. Added [business](../skillmesh/skills/business/SKILL.md), copied unchanged from the last tested draft. Owner chose to keep the six business and research skills beside it; they are restored to their `05e22b1` text after round 2 (the `bb647be` edits failed their keep rule). The owner asked to commit and push, and to keep enhancing later. Source only: not rebuilt or installed.
 
-- **Applied, untested:** pre-sale needs become section 2 step rows; venture-investigate drafts the message the next step sends; the At risk row asks what counts toward the loss limit; the section 8 "Finding type" column is removed. About 17 words added per skill, 28 in venture-investigate.
-- **Round 1:** one run each, with skills at `05e22b1` and without, on Keenspan and a fictional tiffin business, blind review. Without skills scored higher on critical items in both (8.5 vs 8.0; 9.0 vs 7.5 of 9) and was the reviewer's pick. Baselines still saw project instructions and skill names; the pass-mark author was not independent.
-- **Round 2, unfinished:** new fictional trek case and keep rule fixed before runs. Only the no-skills trek run finished. The edited trek, current-skills trek and edited tiffin runs were stopped to save tokens; rerun them in fresh run folders.
-- **Next:** finish round 2, blind review, apply the keep rule; revert the four edits if it fails. A stripped-layout arm was left out by owner choice. If skills still do not beat no skills on the trek, reconsider simplifying.
-- **Keenspan:** old business document and fresh rerun both kept as they are.
-- **Material:** `skill-os-test/with-without/` (round 1 `grading/results.md`, `review/review.md`; round 2 `round2/grading/pass-marks.md`, `round2/skills-b/`; resume note `RESUME.md`).
+- **Owner goals:** practical rather than imaginative; a realistic path to something real; this business's pitfalls; usable input for app and website work. Starting small is not a fault. The Business Model Canvas is always in the document. Change skills by recompiling them whole, not by small patches; every test run must be able to change the skill.
+- **Last test:** one idea that had shaped the skill, one run per version, one blind AI review. It beat a no-skill answer on all four goals; the author confirmed the quoted differences. It failed the "lighter" rule only because chat length tied the earlier four-goal version (1,168 words). Against no skill: cost 4.0x ($0.50 v $0.13 list), tokens 6.0x, chat 1.5x, plus a 2,524-word document. The version before it lost one goal after dropping the instruction to create the document.
+- **Not shown:** any benefit on an unused idea; that the app or website skills can use its document; its rewrite rules for existing documents; selection by its description, or behaviour beside the six; any real business result.
+- **Known weaknesses:** heavy reading with internal codes; a headline volume once rested on a placeholder cost. The build checks used while drafting test phrases, not behaviour.
+- **Overlap:** the six write `business.md` under different rules; [SKILLS.md](../SKILLS.md) says to use one set per document. [EVOLUTION.md](../EVOLUTION.md) "Improve incrementally" still conflicts with the owner's recompile rule and is unchanged.
+- **Next:** test on an unused owner idea against no skill, pass rule fixed first; then the app and website handoff. Do not tune further on the old idea.
+- **Source checks:** library validation 25 skills, 0 errors; unit tests 49 run, 48 passed, 1 skipped; diff whitespace check clean. Migration and live-host checks not run.
+- **Installed copy:** Codex was installed from `bb647be` (below): it has the reverted wording and no `business` skill until reinstalled.
+- **Material:** sibling `skill-os-test/unit-design/` (`compare/`, `retest-v4/`, `retest-v5/`, `one-skill-v5/`) and `skill-os-test/with-without/`.
 
 ## Website workstream, 2026-11-26
 
@@ -91,15 +94,15 @@ The accepted permission model is unchanged. See [retained decisions](lessons-lea
 
 **Next:** further commits or pushes only when asked. Real-application adoption, cross-device rollout, account usage, charges, rework and savings remain unknown.
 
-## Latest session assessment, 2026-11-28, self-assessment
+## Latest session assessment, 2026-11-30, self-assessment
 
 | Factor | Score | Reason |
 | --- | --- | --- |
-| Continuity | unknown | Current task came from this chat; future recovery of this checkpoint is unobserved |
-| Decision fidelity | 2 | Kept one QA entry point, showed wording before edits, preserved safeguards; no live execution or installation |
-| Evidence freshness | 2 | Actual synthetic before/after runs, transfer answers, static review and final library checks; missing official validator explicit |
-| Retrieval economy | 1 | Focused source reads mostly; initial combined output too large and validator dependency attempts added avoidable retrieval |
-| Project/workstream separation | 2 | Synthetic evaluations only in toolkit; unrelated existing checkpoint edits and paused workstreams preserved |
-| Review independence | 2 | Fresh no-history performers, static reviewer and evaluator completed with selected evidence; shared filesystem, visible version labels and author-designed case limit independence |
+| Continuity | 2 | Saved notes and run files carried the work across many rounds |
+| Decision fidelity | 1 | Owner choices and fixed rules were followed; one rebuild dropped the always-include-canvas decision and was caught only by its retest |
+| Evidence freshness | 1 | The added skill is byte-identical to the tested draft; evidence is one reused idea |
+| Retrieval economy | 0 | A single very long session ran past the fresh-session threshold |
+| Project/workstream separation | 2 | Runs stayed in the sibling test folder |
+| Review independence | 1 | Blind AI reviews; the author wrote the skill, rules and checks |
 
-Provider usage, charges, total effort and savings unknown. The installed snapshot still predates this App QA source change.
+Total session usage, cost and savings are unknown.
