@@ -4,8 +4,8 @@ Current state only. Git history holds earlier workstream reports and test result
 
 ## Current position
 
-- **Editorial fixes, 2026-11-30:** applied to `main` from `skill-os-test/editorial-fixes/` on the owner's request; committed, not installed. Git owns the commit identity and push state. The choices made for the owner are listed in that folder's `REVIEW.md`. They are targeted edits, not whole-skill recompiles, and no skill behaviour was tested. Library check: 25 skills, 0 errors. Unit tests: 49 run, 48 passed, 1 skipped. Migration and live-host checks not run. Next: owner review of the commit.
-- **Style fixes, 2026-11-30:** applied to `main` from `skill-os-test/style-fixes/` on the owner's request; committed, not installed. "Consequential" replaced throughout the skill files (its shared definition removed), 35 split label lines repaired, and long paragraphs and lists split. Review limits and wording risks are in that folder's `REVIEW.md`. No skill behaviour was tested. Library check: 25 skills, 0 errors. Unit tests: 49 run, 48 passed, 1 skipped. Still open: repeated text in the six business skills. Next: owner review of the changed wording, starting with rules where a replacement could change strictness.
+- **Editorial fixes, 2026-11-30:** applied to `main` from `skill-os-test/editorial-fixes/` on the owner's request; committed, not installed. Git owns the commit identity and push state. They are targeted edits, not whole-skill recompiles, and no skill behaviour was tested. Library check: 25 skills, 0 errors. Unit tests: 49 run, 48 passed, 1 skipped. Migration and live-host checks not run. Next: owner review of the commit.
+- **Style fixes, 2026-11-30:** applied to `main` from `skill-os-test/style-fixes/` on the owner's request; committed, not installed. "Consequential" replaced throughout the skill files (its shared definition removed), 35 split label lines repaired, and long paragraphs and lists split. Replaced wording may change how strict some rules read. No skill behaviour was tested. Library check: 25 skills, 0 errors. Unit tests: 49 run, 48 passed, 1 skipped. Still open: repeated text in the six business skills. Next: owner review of the changed wording, starting with rules where a replacement could change strictness.
 - **`business` skill, 2026-11-30:** in source beside the six business and research skills; the owner chose to keep both. Not installed. Next: test on an unused owner idea against no skill, with the pass rule fixed first, then the app and website handoff. Do not tune further on the old idea.
 - **App QA, 2026-11-28:** strengthened source is ready for owner review. Next: observe a real application review in that application's directory.
 - **Website skills, 2026-11-26:** editorial rewrite committed. The website-looks work is closed by the owner.
@@ -16,7 +16,7 @@ Current state only. Git history holds earlier workstream reports and test result
 - App QA: one synthetic comparison. It showed parity on readiness and detection, and some extra evidence. No general capability, production readiness or savings claim follows.
 - Website skills: small, mostly non-blind runs showed no clear visual or overall advantage over no skill.
 - Static validation and unit tests establish packaging only.
-- Local test material, where the sibling folder exists: `skill-os-test/unit-design/`, `with-without/`, `website-*/`.
+- Test material, 2026-11-30: the owner had the contents of the sibling `skill-os-test` folder deleted, so earlier references to files there are historical. It was moved to the Recycle Bin, except the last draft copy of this repository; availability after the bin is emptied is not expected. New experiments still go in that folder.
 
 ## Accepted owner decisions
 
