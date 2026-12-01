@@ -4,6 +4,7 @@ Current state only. Git history holds earlier workstream reports and test result
 
 ## Current position
 
+- **Code reading and writing, 2026-12-01:** on `main`: rewritten `code-navigation` (with a project snippet), `app-qa` (with a bounded test runner), `app-frontend`, edits to `app-backend` and `SKILLS.md`. One run per cell on two tasks in one Python project: all solutions passed; project rules plus the runner used less and finished sooner than the code alone, but the time limit never fired; code notes and the facts script showed no clear benefit. The rewritten skill files were not tested. Details are in `skill-os-test/code-io/results2.md`. The owner then chose to remove the code notes and facts script; copies are in `skill-os-test/code-io/removed-code-notes/`. After removal: library check 25 skills, 0 errors; 49 tests, 48 passed, 1 skipped. No independent review. A 10-minute old-against-new skill test followed (`code-navigation`, `app-backend`, `app-qa`; `app-frontend` untested; one run per cell): no gain seen. The new versions used more; both bug-fix runs fixed the bug but ran the whole suite and hit the 8-minute cutoff (`skill-os-test/code-io/results3.md`). With the owner's approval, full-suite rules were then rewritten in `app-qa`, `app-backend` and the project snippet (when to run it, five-minute default with no recorded time, required runs stay required). Loose wider-run guidance remains in `app-frontend`. After the edit: library check 25 skills, 0 errors; 49 tests, 48 passed, 1 skipped. A short comparison followed (one bug fix, one run each): both the previous and revised wording fixed it without a full-suite run, so no effect is shown. The revised run skipped tests of checks that read the changed output (`skill-os-test/code-io/results4.md`). The owner approved naming readers of written data in "what uses it" in the three places; added, untested. After it: library check 25 skills, 0 errors; 49 tests, 48 passed, 1 skipped. Committed on the owner's request as unproven work; not installed. Git owns the commit identity and push state. Next: test on tasks not used to shape the wording, and decide whether `app-frontend` gets the same full-suite rule.
 - **`app-backend` simple-code recompile, 2026-11-30:** applied to `main` from `skill-os-test/simple-code/` after the owner approved the summarized wording; committed and pushed on the owner's request, not installed; Git owns the commit identity. Raised by the owner's report of over-structured recon SQL; those scripts were not inspected, so the cause is inferred from skill text. Simplest-correct code is now the main rule; read-only SQL and one-off data correction have their own paths; release rules cover only released schema or master-data changes; the data reference now loads for writes and stored-data changes. `app-frontend` unchanged. Library check: 25 skills, 0 errors. Unit tests and behaviour tests not run. Next: try a real recon SQL request after installation.
 - **Editorial fixes, 2026-11-30:** applied to `main` from `skill-os-test/editorial-fixes/` on the owner's request; committed, not installed. Git owns the commit identity and push state. They are targeted edits, not whole-skill recompiles, and no skill behaviour was tested. Library check: 25 skills, 0 errors. Unit tests: 49 run, 48 passed, 1 skipped. Migration and live-host checks not run. Next: owner review of the commit.
 - **Style fixes, 2026-11-30:** applied to `main` from `skill-os-test/style-fixes/` on the owner's request; committed, not installed. "Consequential" replaced throughout the skill files (its shared definition removed), 35 split label lines repaired, and long paragraphs and lists split. Replaced wording may change how strict some rules read. No skill behaviour was tested. Library check: 25 skills, 0 errors. Unit tests: 49 run, 48 passed, 1 skipped. Still open: repeated text in the six business skills. Next: owner review of the changed wording, starting with rules where a replacement could change strictness.
@@ -56,15 +57,15 @@ The accepted permission model is unchanged. See [retained decisions](lessons-lea
 
 **Next:** commit or push only when asked. Real-application adoption, cross-device rollout, account usage, charges, rework and savings remain unknown.
 
-## Latest session assessment, 2026-11-30, self-assessment
+## Latest session assessment, 2026-12-01, self-assessment
 
 | Factor | Score | Reason |
 | --- | --- | --- |
-| Continuity | 2 | Saved notes supplied the recompile rule, draft location and branch rule |
-| Decision fidelity | 2 | Whole-skill recompile drafted outside the repository and applied only after approval; committed and pushed only on request |
-| Evidence freshness | 2 | Applied files match the draft; the library check ran on them. No behaviour evidence |
-| Retrieval economy | 2 | Reading stayed on `app-backend`, its references and related authoring records |
-| Project/workstream separation | 2 | Draft stayed in the sibling test folder |
-| Review independence | N/A | No independent review was attempted |
+| Continuity | 2 | The work resumed from its summary and test records after context compaction |
+| Decision fidelity | 2 | Changes left uncommitted for comparison; agents compared before any commit; task 1 not rerun |
+| Evidence freshness | 2 | Library check and tests ran after the last skill change; the comparison does not cover the skill files |
+| Retrieval economy | unknown | Not measured for this session |
+| Project/workstream separation | 2 | Test runs stayed in the sibling test folder; the source application was not written to by the runs checked |
+| Review independence | 0 | One author wrote the notes, tasks, checks and redesign and graded the runs |
 
 Total session usage, cost and savings are unknown.

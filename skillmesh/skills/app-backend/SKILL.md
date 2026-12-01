@@ -80,16 +80,28 @@ Use supported secret input or references. Raw secrets must not enter recorded ar
 
 SQL authoring and safe local generation belong to implementation. Release compilation, publishing, package production and database execution remain owner-controlled unless explicitly authorized. If SQL generation needs unavailable tooling or an unauthorized build, supply the authorable portions and exact blocker and mark the script incomplete.
 
-## Prove and hand over the behavior
+## Prove the behavior
 
-Match proof to the work.
+Match proof to the work. Prove coherent increments before expanding unverified work.
 
 - **SQL scripts:** check names and logic against the actual schema. Where an authorized database or safe sample data is available, run the script and check that known matches and mismatches come out as expected. Otherwise say it has not been run. A script request does not call for a new test project or API collection.
 - **Application behavior:** test business invariants and API/data boundaries with meaningful unit/integration checks. Run affected checks in the selected API suite against the authorized development/test API, plus the agreed regression set, before handoff; maintain and run required Postman folders when applicable. An API suite does not prove every concurrency, transaction or external-system guarantee, and proof from another runner does not replace a separately required collection.
 - **Consumers:** when a consumer is in scope, exercise the real agreed boundary; separately passing frontend mocks and backend tests do not prove agreement. API-only work does not require frontend changes.
 - **Defects:** establish the reproduction, isolate the cause, correct it and rerun the original case and affected regressions.
 
-Prove coherent increments before expanding unverified work. Reuse candidate/environment-bound proof for unaffected behavior; broaden execution when shared enforcement, schema, configuration or failures create a concrete coverage gap. Report the actual target, candidate and results, or the exact unavailable runner or environment.
+### Running checks
+
+- Start with the tests for the changed code and what uses it, including code that reads the data it writes, and say which they were. This sets the order; the required API checks and agreed regression set above are still due before handoff.
+- Broaden execution when shared enforcement, schema, configuration or failures create a concrete coverage gap, by adding the tests that cover it. Shared code means adding tests for its users, not automatically running everything. Reuse candidate/environment-bound proof for unaffected behavior.
+- Run the full suite only when the project instructions or the task require it, including as the agreed regression set, or when affected behavior cannot be covered by selecting tests. Say which reason applies. A command listed in documentation does not by itself make the full suite required.
+- Enforce a time limit in the test command, using the project's runner or the host's own limit. Send long output to a log and show the summary and failures.
+- Before a full run, check recorded run times. If there are none, limit it to five minutes unless the task or project allows longer. If it is expected to exceed the available time, do not start it in this session. If it reaches its limit, do not keep retrying with longer limits here.
+- Do not spend further steps checking on a run. Stop a test run at its limit, with the processes it started, and report it as not run to completion. A time limit meant for tests is not applied to database writes or migrations, where stopping part way can leave data inconsistent.
+- A required test run is still required. Run it somewhere that gives it enough time, within the task's authorization. Until it passes, report it as incomplete or not run, never as passed, and give the command.
+
+Report the actual target, candidate and results, or the exact unavailable runner or environment.
+
+## Hand over
 
 Before handoff, read the result in execution order and remove whatever has no present reason. For material code, report the path reviewed and remaining comprehension obstacles separately from test results. Owner readability is unverified until the owner reviews it. Keep cleanup within scope and rerun affected checks.
 

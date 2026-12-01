@@ -6,7 +6,7 @@ This is a human review aid, not a routing database. Each skill's description is 
 | --- | --- | --- |
 | [project-context](skillmesh/skills/project-context/SKILL.md) | Automatic project-owned context, continuation and session assessment | Adopted projects and handoffs; no global memory store or mandatory skill chain |
 | [project-manage](skillmesh/skills/project-manage/SKILL.md) | Outcome control, next-path planning, schedule/AI-tool-spend forecasts and corrective decisions | Tailored AI-led delivery or standalone project review; no simulated roles, routine approval loop or mandatory artifacts |
-| [code-navigation](skillmesh/skills/code-navigation/SKILL.md) | Definitions, references, implementations and code impact with semantic tools and search | Explicit current-project binding, source verification and fallback; no required provider or semantic editing |
+| [code-navigation](skillmesh/skills/code-navigation/SKILL.md) | Finding and reading the code a task needs and tracing impact | No required provider or semantic editing; savings are untested |
 | [business](skillmesh/skills/business/SKILL.md) | One view of a business idea or question: harm and money checks, a path to something real, pitfalls, and one document later app and website work can build on | New single skill, still being tried; overlaps the six business and research skills below |
 | [venture-investigate](skillmesh/skills/venture-investigate/SKILL.md) | Evidence-backed pursue, reshape, park or reject decision | Broad investigation; focused questions need less expertise |
 | [market-research](skillmesh/skills/market-research/SKILL.md) | Competitors, substitutes, buyer/market evidence and value curves | Advertised offers do not prove purchases or profitability |
