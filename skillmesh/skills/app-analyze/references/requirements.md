@@ -19,6 +19,8 @@ Use these to find gaps that change the contract in the affected behavior. They a
 
 Scope quality targets to the subsystem and actual usage. Business audit history identifies important actions and who took them; diagnostic logs do not replace it.
 
+When changing a journey with saved state, specify the precision of resume, who can replace saved work, what survives a failed or cancelled action, and what happens to older or unreadable data where relevant. For example, reopening the same item and reopening the same position within it require different done-checks.
+
 ## Resolve ambiguity with contrasting behavior
 When settled rules do not answer it, ask a question only if plausible answers produce different observable behavior.
 - State the accepted outcome and the nearest rejected or alternate outcome, using only the starting state, actor and input, result and side effect that distinguish them. Mark them proposed until supported.

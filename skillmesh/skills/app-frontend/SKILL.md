@@ -60,6 +60,8 @@ Write for a developer returning after six years.
 
 Run relevant development builds and meaningful tests for state transitions and important behavior. Keep useful assertions in the project's existing tests as implementation grows.
 
+When the change can replace durable user state or commit a previewed action, exercise the relevant conflicting or failed sequence from [interaction transitions](references/interaction-transitions.md). Check the visible result and the state read back after the action. Report any such sequence that remains untested.
+
 ### Running tests
 
 - Start with the tests that cover the change and name them. Run a wider set when shared code or failures reach further, or the project requires it.

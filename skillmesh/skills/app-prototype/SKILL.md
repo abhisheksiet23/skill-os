@@ -74,7 +74,8 @@ Build more than the happy screen.
 - Content integrity: content that carries authority, such as scripture, law, medicine or prices, comes from a named source or is plainly placeholder. A prototype must not lend credibility to invented material.
 - States: include realistic density and long content. Include permission, loading, empty, success, validation, error and recovery states that affect the journey.
 - Layouts: render narrow, intermediate and wide layouts appropriate to the product.
-- Exercise: run the primary journey, keyboard and focus, and recovery.
+- Exercise: run the primary journey, keyboard and focus, and relevant recovery. When a failed or cancelled action could cost users work, exercise the highest-risk recovery path as an interaction. Show what remains available and what the user can do next.
+- First viewport: on the narrowest relevant layout, inspect how much of the primary content or action is visible before scrolling. Reduce secondary controls that displace it.
 - Review loop: inspect the actual output, correct visible defects, then inspect again.
 - Compare: set the output beside the reference products and the job. Name where yours is harder to scan, heavier or less oriented, and fix the largest gap.
 - Measure: check with a script what the environment can measure, such as contrast, tap-target size and focus order. State what you measured and what you did not.
@@ -96,7 +97,7 @@ Keep the inspectable prototype primary. Add compact labeled facts:
 
 Then:
 - Comparing coverage: a short state, viewport and result table helps.
-- Detailed evidence: link it. Do not narrate every screen.
+- Detailed evidence: link it with the actual captured viewport and label full-page or cropped images. Mark superseded evidence that could be mistaken for the current design.
 - Durable direction: save useful tokens, component treatments, icon mapping and direction using project conventions.
 - After a change: reuse review evidence for unchanged states and inspect the affected states again.
 - Lessons: record pattern-selection lessons from review and later development in the project's design artifacts, even when the original choice was settled.

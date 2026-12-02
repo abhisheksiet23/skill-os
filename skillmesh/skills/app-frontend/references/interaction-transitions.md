@@ -13,6 +13,14 @@ For the affected interaction, identify the current state, triggering event, perm
 
 For example, disabling Save while a request is in flight improves feedback but does not establish server-side duplicate safety.
 
+For an affected restore or durable save, use the relevant sequence below. Control completion order instead of relying on ordinary timing.
+
+| Sequence | Expected result |
+| --- | --- |
+| Select slow file A, then fast file B. Repeat with Cancel while a read is pending. | Only B can be previewed and confirmed. A cancelled read cannot reopen the preview. Stored state changes only after successful confirmation. |
+| Open two writers, save from A and then make an unrelated edit from stale B. | A's accepted changes survive. B merges safely under the contract, reloads, or is blocked at the write boundary. A warning alone cannot protect state. |
+| Seed unreadable saved data, reload and perform an ordinary edit. Separately, force a confirmed restore write to fail. | Preserve the unreadable original until supported recovery or an explicit reset. When storage is unavailable, allow safe fallback where feasible and report its persistence limits. A failed restore preserves the prior stored and visible state and gives a retry path. |
+
 - Keep the operation identifier for a retry of an unknown result; replace it only for a genuinely new action under the contract.
 - For a read-only search, ignoring an obsolete response may suffice; for a payment or reservation, ignoring its response does not cancel the accepted effect.
 - Trace both visible state and the service outcome before choosing cancellation or retry behavior.

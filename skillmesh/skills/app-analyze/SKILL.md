@@ -53,6 +53,7 @@ When existing behavior matters:
 - Load only what applies.
 - Reuse evidence only while its source, revision and question still apply.
 - Do not treat an existing defect as a compatibility obligation by default.
+- Carry affected guarantees into the increment and its done-checks. Record a material weakening or deferral as a scope decision, including its consequence for existing users or data.
 
 ## Resolve uncertainty
 Investigate before asking. Go deeper only where evidence could change the increment or protect existing behavior.

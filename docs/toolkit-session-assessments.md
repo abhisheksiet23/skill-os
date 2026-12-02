@@ -4,6 +4,10 @@ Current state only. Git history holds earlier workstream reports and test result
 
 ## Current position
 
+- **Stateful application guidance, 2026-12-02:** updated source for app-analyze, app-prototype and app-frontend. Carry affected guarantees through scope, inspect risky recovery and the first narrow viewport, and exercise ordered save/restore conflicts with stored-state readback. Added a reusable field-notes evaluation case. Library: 25 skills, 0 errors. Unit suite: 48 passed, 1 skipped. Matched field-notes trial: both bundles passed all 9 independent Chromium checks. Six checks rejected their isolated deliberate faults. Revised performer used 12.3% fewer cumulative tokens, with longer elapsed time and a slightly late cutoff. Both preserved the required state in this explicit brief. One pair gives no general savings estimate. Evidence: ../skill-os-test/field-notes-matched-20261202/REPORT.md. Next evidence: held-out brief with implied guarantees and a separately metered small change. Git records the source revision.
+
+- **Reinstallation, 2026-12-01:** fetched origin/main with fast-forward-only pull; already current at 13064c9. Installed and enabled SkillMesh 0.2.0+codex.20261201154017997 with 25 skills. Library, migration and official per-skill validation passed; unit checks: 49 run, 48 passed, 1 skipped. All 88 cached files match source after normalizing manifest versions and line endings. Serena 2.1.0 and three language-server dependencies prepared. Native installer and personal-marketplace verification succeeded. Behavioral tests were not run. Earlier entries below describe source work before this installation.
+
 - **Code reading and writing, 2026-12-01:** on `main`: rewritten `code-navigation` (with a project snippet), `app-qa` (with a bounded test runner), `app-frontend`, edits to `app-backend` and `SKILLS.md`. One run per cell on two tasks in one Python project: all solutions passed; project rules plus the runner used less and finished sooner than the code alone, but the time limit never fired; code notes and the facts script showed no clear benefit. The rewritten skill files were not tested. Details are in `skill-os-test/code-io/results2.md`. The owner then chose to remove the code notes and facts script; copies are in `skill-os-test/code-io/removed-code-notes/`. After removal: library check 25 skills, 0 errors; 49 tests, 48 passed, 1 skipped. No independent review. A 10-minute old-against-new skill test followed (`code-navigation`, `app-backend`, `app-qa`; `app-frontend` untested; one run per cell): no gain seen. The new versions used more; both bug-fix runs fixed the bug but ran the whole suite and hit the 8-minute cutoff (`skill-os-test/code-io/results3.md`). With the owner's approval, full-suite rules were then rewritten in `app-qa`, `app-backend` and the project snippet (when to run it, five-minute default with no recorded time, required runs stay required). Loose wider-run guidance remains in `app-frontend`. After the edit: library check 25 skills, 0 errors; 49 tests, 48 passed, 1 skipped. A short comparison followed (one bug fix, one run each): both the previous and revised wording fixed it without a full-suite run, so no effect is shown. The revised run skipped tests of checks that read the changed output (`skill-os-test/code-io/results4.md`). The owner approved naming readers of written data in "what uses it" in the three places; added, untested. After it: library check 25 skills, 0 errors; 49 tests, 48 passed, 1 skipped. Committed on the owner's request as unproven work; not installed. Git owns the commit identity and push state. Next: test on tasks not used to shape the wording, and decide whether `app-frontend` gets the same full-suite rule.
 - **`app-backend` simple-code recompile, 2026-11-30:** applied to `main` from `skill-os-test/simple-code/` after the owner approved the summarized wording; committed and pushed on the owner's request, not installed; Git owns the commit identity. Raised by the owner's report of over-structured recon SQL; those scripts were not inspected, so the cause is inferred from skill text. Simplest-correct code is now the main rule; read-only SQL and one-off data correction have their own paths; release rules cover only released schema or master-data changes; the data reference now loads for writes and stored-data changes. `app-frontend` unchanged. Library check: 25 skills, 0 errors. Unit tests and behaviour tests not run. Next: try a real recon SQL request after installation.
 - **Editorial fixes, 2026-11-30:** applied to `main` from `skill-os-test/editorial-fixes/` on the owner's request; committed, not installed. Git owns the commit identity and push state. They are targeted edits, not whole-skill recompiles, and no skill behaviour was tested. Library check: 25 skills, 0 errors. Unit tests: 49 run, 48 passed, 1 skipped. Migration and live-host checks not run. Next: owner review of the commit.
@@ -53,19 +57,19 @@ The accepted permission model is unchanged. See [retained decisions](lessons-lea
 3. Installed copies do not carry the AGENTS.md purchase rule. Adding it to the [portable project instructions](../skillmesh/skills/project-context/assets/project-instructions.md) is a proposal only.
 4. [Roadmap](opportunity-roadmap.md) items such as CR-02/03 remain proposals.
 
-**Installation:** the last verified Codex installation was built from `bb647be`; it has no `business` skill. Claude's copy is not updated or verified. Device details stay in the ignored `docs/installation-status.local.md`.
+**Installation:** verified on 2026-12-01 from `13064c9`, including all 25 skills and `business`. The ignored `docs/installation-status.local.md` records the current device status.
 
 **Next:** commit or push only when asked. Real-application adoption, cross-device rollout, account usage, charges, rework and savings remain unknown.
 
-## Latest session assessment, 2026-12-01, self-assessment
+## Latest session assessment, 2026-12-02, self-assessment
 
 | Factor | Score | Reason |
 | --- | --- | --- |
-| Continuity | 2 | The work resumed from its summary and test records after context compaction |
-| Decision fidelity | 2 | Changes left uncommitted for comparison; agents compared before any commit; task 1 not rerun |
-| Evidence freshness | 2 | Library check and tests ran after the last skill change; the comparison does not cover the skill files |
-| Retrieval economy | unknown | Not measured for this session |
-| Project/workstream separation | 2 | Test runs stayed in the sibling test folder; the source application was not written to by the runs checked |
-| Review independence | 0 | One author wrote the notes, tasks, checks and redesign and graded the runs |
+| Continuity | 2 | Used the frozen comparison to select and bound the changes |
+| Decision fidelity | 2 | Preserved fresh readback, rendered review and explicit handoff while adding targeted state checks |
+| Evidence freshness | 1 | Current static checks and two frozen before/after browser runs. One pair and an imperfect time cutoff limit inference |
+| Retrieval economy | 1 | Batched checks and reused the comparison. One combined read exceeded its output limit |
+| Project/workstream separation | 2 | Application evidence stays in its workspace. Toolkit carries generic guidance and a synthetic case |
+| Review independence | 2 | Fresh isolated performers with common acceptance and browser grading independent of both performers |
 
-Total session usage, cost and savings are unknown.
+Performer token usage is measured in the matched report. Provider charges, general savings and small-task-only usage remain unknown.
