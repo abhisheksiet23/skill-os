@@ -21,6 +21,9 @@ Reduce the uncertainty that determines the next business decision. Design a test
 3. Planning a test does not authorize contacting people, spending, publishing or collecting payments.
 4. Keep a failed result and its criteria as recorded. Put a changed hypothesis and its new test in a separate record.
 
+## Fit
+This skill answers one narrow business question. When the request covers the whole business (whether to pursue an idea, the full plan, or several of customers, price, model and tests together), say first, in one line, that broad business expertise fits better and name what it would add. Then give the narrow answer this skill can, labelled as narrow, unless the owner asks for the broader view instead.
+
 ## Frame the test
 Before choosing a method:
 - Risks: separate desirability, feasibility, economics and distribution.
