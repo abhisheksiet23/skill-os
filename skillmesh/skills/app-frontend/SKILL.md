@@ -60,6 +60,8 @@ Write for a developer returning after six years.
 
 Run relevant development builds and meaningful tests for state transitions and important behavior. Keep useful assertions in the project's existing tests as implementation grows.
 
+Make repeatable checks one command. Put the state sequences, stored-state readbacks and forced failures in one check script, or in the project's existing tests, and rerun that command after each fix. Do not drive the browser one action at a time for checks a script can assert. Use step-by-step browser work for what only a person or screenshot can judge: layout, focus and how recovery looks.
+
 When the change can replace durable user state or commit a previewed action, exercise the relevant conflicting or failed sequence from [interaction transitions](references/interaction-transitions.md). Check the visible result and the state read back after the action. Report any such sequence that remains untested.
 
 ### Running tests
