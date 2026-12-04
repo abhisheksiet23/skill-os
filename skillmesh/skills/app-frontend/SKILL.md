@@ -32,7 +32,7 @@ Reuse the project's suitable components, styling, tokens and interaction convent
 
 Use real domain copy and meaningful loading, empty, error, success and recovery states. Preserve hierarchy, responsive intent, semantic structure, keyboard and focus, accessible errors, security and performance. Strings that define state or consequences belong in acceptance checks with their state conditions: action labels must match behavior, pending is not complete, and shortening must preserve validation rules and consequences.
 
-For asynchronous or stateful interactions, use [interaction transitions](references/interaction-transitions.md): decide stale-response ownership, repeated-action identity, navigation and recovery where they can change the outcome. Keep the state representation as simple as the journey permits.
+For asynchronous or stateful interactions, use [interaction transitions](references/interaction-transitions.md): decide stale-response ownership, repeated-action identity, navigation and recovery where they can change the outcome. Keep the state representation as simple as the journey permits: describing a state does not mean storing it separately. Keep one source of truth for each fact and derive lists, labels and flags from it rather than keeping copies in step.
 
 Use the real API when available. If a dependency is unavailable, put contract-faithful mocks behind the same service boundary, label them and identify the unproved integration. Do not alter API, data or authorization rules for UI convenience. Frontend-only scope does not authorize backend changes.
 
@@ -54,7 +54,7 @@ Write for a developer returning after six years.
 - Separate logical handler blocks and UI sections with blank lines; expand branches, error handling, calls, object literals and template nesting.
 - Keep state, payload, API call and recovery easy to trace.
 - Apply this to the affected code without expanding into an unrelated refactor.
-- A formatter or passing build is not comprehension evidence.
+- A formatter or passing build is not comprehension evidence, and line count is not simplicity evidence. Judge by how much reasoning a reader needs to understand and safely change it.
 
 ## Prove the behavior
 
@@ -87,7 +87,16 @@ When production serving or release preparation matters, read [serving and releas
 
 ## Hand over
 
-Trace one representative action from template and handler through payload construction, API invocation and success and failure recovery. Make retained or replaced request IDs and version tokens understandable when retries matter. Report source comprehension separately from behavioral results and owner feedback.
+Before handoff, read the whole affected journey, not only each change on its own, and simplify it:
+
+- What can be removed because it is unused, derived or duplicated, including state kept in step with other state?
+- Which distinctions are real requirements, and which exist only because of how it was built?
+- Does each component, service or helper reduce what a reader must know to follow the journey?
+- Can repeated work have one owner without weakening correctness or recovery?
+
+Trace the actual consumers before removing anything, check the ordinary path and the failure states that justify what stays, and rerun the affected checks. Keep cleanup within scope.
+
+Trace one representative action from template and handler through payload construction, API invocation and success and failure recovery. Make retained or replaced request IDs and version tokens understandable when retries matter. Say in a line or two what became simpler and which necessary complexity remains and why. Report source comprehension separately from behavioral results and owner feedback.
 
 Present the working journey and code first, then compact labeled facts for changed behavior, checks, real or mocked integration and gaps. Use route/state/viewport/result rows when they make coverage easier to compare; link detailed evidence rather than narrating every screenshot or repeating the service contract.
 

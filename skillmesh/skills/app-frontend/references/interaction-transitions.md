@@ -1,6 +1,6 @@
 # Make state transitions explicit
 
-For the affected interaction, identify the current state, triggering event, permitted action, visible result and recovery. Use the project's ordinary state representation; add no state-machine library merely to describe a few transitions. Inspect the cases that can change this journey, rather than adding every state to every component.
+For the affected interaction, identify the current state, triggering event, permitted action, visible result and recovery. Use the project's ordinary state representation; add no state-machine library merely to describe a few transitions. Inspect the cases that can change this journey, rather than adding every state to every component. Making a transition explicit means deciding it; it does not require a separate stored flag or type for each state when the state can be derived.
 
 | Trigger | Decision to make explicit | Useful proof |
 | --- | --- | --- |

@@ -14,7 +14,10 @@ Start with the most direct solution that meets the actual requirement: plain sta
 - Each added file, script part, layer, abstraction, option, table, tool or safety mechanism needs a present reason: a stated requirement, a failure this code can actually cause or meet, or an established project convention. "It might be needed later" and "a larger system would have it" are not reasons.
 - Take safeguards from what the code does. Code that only reads needs no write recovery; a local fix needs no release package.
 - Never simplify away required authorization, data integrity, transaction, idempotency or failure guarantees.
-- Simple means easy to read and run, not shortest. Do not compress logic to save lines or files.
+- Keep one source of truth for each fact. Compute values that can be derived, such as totals, counts and statuses, instead of storing and updating them separately.
+- Separate a case only when the requirement treats it differently. Naming a state in the requirements does not mean it needs its own stored field, type or branch.
+- Reuse alone does not justify a new abstraction; keep one only if it reduces what a reader must know to follow the workflow. Guard against failures the code can meet, not unsupported hypothetical input.
+- Simple means needing less reasoning to understand and safely change, not shortest. Line count, formatting and passing tests are signals, not proof. Do not compress logic to save lines or files.
 - When two correct solutions differ, take the one with less to read, run and maintain. If extra complexity is needed, say why in one line.
 
 ## Match the deliverable to the request
@@ -104,7 +107,16 @@ Report the actual target, candidate and results, or the exact unavailable runner
 
 ## Hand over
 
-Before handoff, read the result in execution order and remove whatever has no present reason. For material code, report the path reviewed and remaining comprehension obstacles separately from test results. Owner readability is unverified until the owner reviews it. Keep cleanup within scope and rerun affected checks.
+Before handoff, read the whole affected workflow in execution order, not only each change on its own, and simplify it:
+
+- What can be removed because it is unused, derived or duplicated?
+- Which distinctions are real requirements, and which exist only because of how it was built?
+- Does each abstraction reduce what a reader must know to follow the workflow?
+- Can repeated work have one owner without weakening correctness or recovery?
+
+Trace the actual consumers before removing anything, check both the ordinary path and the failure conditions that justify what stays, and rerun the affected checks. Keep cleanup within scope.
+
+In the handover, say in a line or two what became simpler and which necessary complexity remains and why. For material code, also report the path reviewed and remaining comprehension obstacles separately from test results. Owner readability is unverified until the owner reviews it.
 
 Keep code and runnable SQL/API checks primary. Finish with compact labeled facts that apply: behavior, consumer impact, checks, and migration or integration limits. Link detailed evidence instead of repeating contracts or successful response bodies, and keep enough explanation to trace important rules and recovery. In projects adopting automatic context maintenance, update authoritative API/data decisions, candidate-bound evidence and this workstream's checkpoint; distinguish proposed from applied migrations.
 
