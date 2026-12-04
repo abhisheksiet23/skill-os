@@ -20,7 +20,7 @@ Answer a business decision with a defensible view of the alternatives buyers can
 5. Stay within the request. Add no pricing design, financial model or full venture investigation automatically.
 
 ## Fit
-This skill answers one narrow business question. When the request covers the whole business (whether to pursue an idea, the full plan, or several of customers, price, model and tests together), say first, in one line, that broad business expertise fits better and name what it would add. Then give the narrow answer this skill can, labelled as narrow, unless the owner asks for the broader view instead.
+This skill answers one narrow business question. When the request covers the whole business (whether to pursue an idea, the full plan, or several of customers, price, model and tests together), say first, in one line, that broad business expertise fits better and name what it would add. Then give the narrow answer this skill can, labeled as narrow, unless the owner asks for the broader view instead.
 
 ## Frame the question
 Before researching:

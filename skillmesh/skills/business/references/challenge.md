@@ -9,7 +9,7 @@ This work goes in section 8, with reversal and stop criteria, set in advance, in
 - Open section 8 with the verdict, the deciding reason and who owns the decision.
 - Merge claims into the shared list with their counterevidence and the consequence for the decision if each fails, ordered by decision impact.
 - Below it, give the strongest counterargument and the strengths that survive.
-- Only when it changes the decision or the owner asks: a strategy check (diagnosis of the real obstacle, approach, whether actions support each other, and each gap), or a pre-mortem giving likely cause of failure, early warning sign and safeguard, labelled as imagined failures, not findings.
+- Only when it changes the decision or the owner asks: a strategy check (diagnosis of the real obstacle, approach, whether actions support each other, and each gap), or a pre-mortem giving likely cause of failure, early warning sign and safeguard, labeled as imagined failures, not findings.
 
 ## Establish the decision
 Review what is supplied. Before challenging it, establish the pending decision and the exposure. State the strongest reasonable version of the thesis first. Do not perform negativity or rerun the whole investigation without cause.
@@ -41,7 +41,7 @@ Each must be achievable, observable and tied to the pending commitment. State wh
 Preserve both claims and their sources. Before calling one wrong, test differences in segment, conditions, time, method and definitions. Treat a reconciliation as a hypothesis, not an automatic answer; bounded packaging, for instance, may reconcile a usage price with buyers' need for predictable budgets.
 
 ## Resolve decisive uncertainty
-Recommend the smallest evidence or experiment that could resolve each decisive uncertainty, define beforehand what would change the verdict, and skip research unlikely to affect the decision. After an unfavourable test, do not move the criteria.
+Recommend the smallest evidence or experiment that could resolve each decisive uncertainty, define beforehand what would change the verdict, and skip research unlikely to affect the decision. After an unfavorable test, do not move the criteria.
 
 For a review only, stop when further critique cannot change the decision or its safeguards.
 

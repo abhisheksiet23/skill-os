@@ -1,6 +1,6 @@
 ---
 name: app-backend
-description: Implement backend business rules, APIs, persistence, migrations, integration and SQL scripts, including read-only reconciliation queries, as the simplest correct code with proof that it behaves. Use for server-side changes, SQL or contract integration in existing or new software; no frontend-first sequence is required.
+description: Implement backend business rules, APIs, persistence, migrations, integration and SQL scripts, including read-only reconciliation queries, as the simplest correct code, with proof that it works. Use for server-side changes, SQL or contract integration in existing or new software; no frontend-first sequence is required.
 ---
 
 # App Backend
@@ -96,7 +96,7 @@ Match proof to the work. Prove coherent increments before expanding unverified w
 - Run the full suite only when the project instructions or the task require it, including as the agreed regression set, or when affected behavior cannot be covered by selecting tests. Say which reason applies. A command listed in documentation does not by itself make the full suite required.
 - Enforce a time limit in the test command, using the project's runner or the host's own limit. Send long output to a log and show the summary and failures.
 - Before a full run, check recorded run times. If there are none, limit it to five minutes unless the task or project allows longer. If it is expected to exceed the available time, do not start it in this session. If it reaches its limit, do not keep retrying with longer limits here.
-- Do not spend further steps checking on a run. Stop a test run at its limit, with the processes it started, and report it as not run to completion. A time limit meant for tests is not applied to database writes or migrations, where stopping part way can leave data inconsistent.
+- Do not spend further steps checking on a run. At its limit, stop the test run and the processes it started, and report it as not run to completion. A time limit meant for tests is not applied to database writes or migrations, where stopping part way can leave data inconsistent.
 - A required test run is still required. Run it somewhere that gives it enough time, within the task's authorization. Until it passes, report it as incomplete or not run, never as passed, and give the command.
 
 Report the actual target, candidate and results, or the exact unavailable runner or environment.

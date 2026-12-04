@@ -19,7 +19,7 @@ Neither a green suite nor source inspection establishes all three, and no assess
 
 ## Define what the evidence must establish
 
-Identify the candidate revision or snapshot, relevant uncommitted changes, requirement sources, environment and requested scope. Accept adequate tickets, specifications, contracts and tests; SkillMesh lifecycle records are not prerequisites. Mark requirement ambiguity that affects the assessment, and investigate observable defects without inventing intent. Missing specifications limit requirement conclusions, but do not prevent finding demonstrable defects.
+Identify the candidate revision or snapshot, relevant uncommitted changes, requirement sources, environment and requested scope. Accept adequate tickets, specifications, contracts and tests; records from other skills are not prerequisites. Mark requirement ambiguity that affects the assessment, and investigate observable defects without inventing intent. Missing specifications limit requirement conclusions, but do not prevent finding demonstrable defects.
 
 Before execution, identify the assets at risk, failure impact, trust boundaries and permitted test side effects. Inspect unfamiliar setup and test commands before running them. A review request does not authorize production mutation or exposing private data.
 

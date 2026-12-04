@@ -35,7 +35,7 @@ Keep these numbers and this order and give each item one home, citing it elsewhe
 | 10 | For app and website work | What can be built on |
 
 Extend an existing risk list rather than starting a second. Choose layouts that fit the content. Place each later-stage warning beside its stage.
-- Section 3, when customer fit decides the answer: link needs, their priority and the current way to the offer, check them by asking about past behaviour, and drop or defer offer parts that serve no need.
+- Section 3, when customer fit decides the answer: link needs, their priority and the current way to the offer, check them by asking about past behavior, and drop or defer offer parts that serve no need.
 - Section 5: mark untried plans assumed.
 - Section 8, for each condition: wording that evidence could show false; Yes, No or Not yet; how known; the step it blocks; what would settle it and what follows. Order by consequence and weakness of evidence across desirability, feasibility, economics and reach, saying what happens if each fails and whether it is manageable. If no test exists, write the next in section 2. An owner's decision to go ahead is recorded as theirs and changes no mark.
 
@@ -54,7 +54,7 @@ Keep **found** data (research, with source and date) apart from **field** data (
 Every document made for a new or broad idea includes it. It cites each item's home and copies no rules. For each item give what is known and how, or "unknown"; group the unknown ones in a line rather than a row each:
 - buyer, user and payer;
 - situation and trigger;
-- the customer's job and journey today with decision, pain and workaround, labelled owner-stated, observed or inferred;
+- the customer's job and journey today with decision, pain and workaround, labeled owner-stated, observed or inferred;
 - customers' own words, from field data only;
 - offer, scope, fit and exclusions;
 - the next action wanted from a visitor or user and who handles it;

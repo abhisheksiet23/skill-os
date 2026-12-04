@@ -21,7 +21,7 @@ Determine whether the proposed business can deliver its offer, earn an adequate 
 5. Keep business economics separate from project commitments, and label simulated cases.
 
 ## Fit
-This skill answers one narrow business question. When the request covers the whole business (whether to pursue an idea, the full plan, or several of customers, price, model and tests together), say first, in one line, that broad business expertise fits better and name what it would add. Then give the narrow answer this skill can, labelled as narrow, unless the owner asks for the broader view instead.
+This skill answers one narrow business question. When the request covers the whole business (whether to pursue an idea, the full plan, or several of customers, price, model and tests together), say first, in one line, that broad business expertise fits better and name what it would add. Then give the narrow answer this skill can, labeled as narrow, unless the owner asks for the broader view instead.
 
 ## Establish the question
 Before modelling:

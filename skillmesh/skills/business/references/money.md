@@ -45,7 +45,7 @@ Read [economics checks](economics.md) when modelling.
 When the offer needs two or more groups to join, treat each as a customer: why it would join and why it would refuse, what winning it costs, which to win first and why, and a test of the groups together.
 
 ## Scenarios, capacity and cash
-Use scenarios where they expose drivers that change the decision, keeping related assumptions consistent; do not combine every favourable estimate into an apparent base case.
+Use scenarios where they expose drivers that change the decision, keeping related assumptions consistent; do not combine every favorable estimate into an apparent base case.
 
 - Show break-even against reachable demand and capacity.
 - Compare billable with available hours, allowing for ramp-up and utilization.

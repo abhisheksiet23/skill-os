@@ -19,7 +19,7 @@ Help the owner decide whether a case survives scrutiny, needs a different premis
 4. Keep criticism tied to the decision. Do not perform negativity, or rerun the whole investigation without cause.
 
 ## Fit
-This skill answers one narrow business question. When the request covers the whole business (whether to pursue an idea, the full plan, or several of customers, price, model and tests together), say first, in one line, that broad business expertise fits better and name what it would add. Then give the narrow answer this skill can, labelled as narrow, unless the owner asks for the broader view instead.
+This skill answers one narrow business question. When the request covers the whole business (whether to pursue an idea, the full plan, or several of customers, price, model and tests together), say first, in one line, that broad business expertise fits better and name what it would add. Then give the narrow answer this skill can, labeled as narrow, unless the owner asks for the broader view instead.
 
 ## Establish the decision
 - Review what is supplied. Require no earlier skill run or template.

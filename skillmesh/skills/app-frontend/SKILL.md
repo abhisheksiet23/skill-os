@@ -68,7 +68,7 @@ When the change can replace durable user state or commit a previewed action, exe
 
 - Start with the tests that cover the change and name them. Run a wider set when shared code or failures reach further, or the project requires it.
 - Enforce a time limit in the test command, using the project's runner or the host's own limit. Send long output to a log and show the summary and failures.
-- Do not spend further steps checking on a run. Stop a test run at its limit, with the processes it started, and report it as not run to completion. A required check that did not finish has not passed; say what is needed to complete it.
+- Do not spend further steps checking on a run. At its limit, stop the test run and the processes it started, and report it as not run to completion. A required check that did not finish has not passed; say what is needed to complete it.
 
 ### Rendered behavior
 

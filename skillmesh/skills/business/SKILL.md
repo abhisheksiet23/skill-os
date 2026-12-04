@@ -118,7 +118,7 @@ Read a guide when the owner asks for that work or the decision turns on getting 
 | For depth in | Read |
 | --- | --- |
 | Pricing, packages, a business model, forecasts, capacity or cash | [Money](references/money.md) |
-| Competitors, buyer behaviour or market size | [Research](references/research.md) |
+| Competitors, buyer behavior or market size | [Research](references/research.md) |
 | Designing a test or reading its results | [Testing demand](references/testing.md) |
 | Reviewing a supplied case or conflicting analyses | [Challenge](references/challenge.md) |
 | A missed question or a choice between next commitments | [Investigation lenses](references/investigation.md) |

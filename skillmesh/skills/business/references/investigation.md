@@ -8,12 +8,12 @@ Use these to find a missed question or choose a bounded commitment. They are not
 | --- | --- |
 | Framing | Customer, problem, solution, differentiating insight and why now |
 | Falsification | What could cheaply defeat the idea: demand, substitutes, technical or regulatory limits, buyer ability, structural economics |
-| Opportunity anatomy | Who experiences, uses, pays and benefits; pain, frequency, current behaviour and spend, switching friction |
+| Opportunity anatomy | Who experiences, uses, pays and benefits; pain, frequency, current behavior and spend, switching friction |
 | Competition | Direct competitors, substitutes, self-service and doing nothing |
 | Market reality | Size and reach |
 | Assumptions | Which matter most and have least support: consequence if false and weakness of evidence, across desirability, feasibility, economics, distribution and execution |
-| Pricing | Payer, value, unit, packaging, reference spend, objections, behavioural tests |
-| Business engine | Delivery effort and capacity, margins, acquisition, sales cycle, cash timing, repeat behaviour, sensitivity |
+| Pricing | Payer, value, unit, packaging, reference spend, objections, behavioral tests |
+| Business engine | Delivery effort and capacity, margins, acquisition, sales cycle, cash timing, repeat behavior, sensitivity |
 | Product-market evidence | Whether use goes beyond what the founder pushes |
 | Venture scale | Expansion, growth mechanics, defensibility, capital needs, founder advantage |
 
