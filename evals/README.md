@@ -40,6 +40,7 @@ Use [equipment reservations, ER-1](equipment-reservations.md) as the owner-selec
 | Broad composition and restraint | [task pack](task-pack.md), [efficiency](efficiency-tasks.md), [business scenarios](scenarios.md) |
 | Artifact usefulness | [deliverable tasks](deliverable-quality-tasks.md), [rubric](deliverable-quality-rubric.md) |
 | Instruction economy | [trimming tasks](trimming-tasks.md); judge outcomes and total effort, not a word budget |
+| Whether output craft improved (UI, backend, website, business), by blind pairwise grading | [craft evaluation](craft/README.md) |
 | Prototype coverage and restraint | [prototype coverage](prototype-coverage-tasks.md) |
 | Interface copy | [microcopy tasks](microcopy-tasks.md), separate [key](microcopy-assessment.md) |
 | Early boundary checks | [automation cases](automation-feedback-tasks.md), [key](automation-feedback-assessment-key.md) |
