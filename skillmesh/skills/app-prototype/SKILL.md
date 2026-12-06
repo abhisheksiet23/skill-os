@@ -52,7 +52,7 @@ Direction:
 - Reference products: study two or three products the audience already uses for the same job. Take the reason behind what works, not the look.
 - New direction: choose a reasoned starting point. Ask about preferences only when they materially change the outcome.
 - Fix concrete typography, spacing, color, surface, shape, icons, layout and interaction choices.
-- No existing design system or tokens, a new direction or a material visual change: read [visual system](references/visual-system.md).
+- No existing design system or tokens, a new direction or a material visual change: read [visual system](references/visual-system.md) and [visual direction](references/visual-direction.md). Derive each token from the audience, the screen's job and its density, and record the reason. A look you did not choose is the default look.
 - Use mature controls where they represent difficult interactions accurately.
 
 ## Map the workflows
@@ -108,6 +108,8 @@ Build more than the happy screen.
 - Sequences: also combine actions where state can carry over. Examples: select then filter; cancel or fail then retry; undo then rerun; change an input after results; fail while earlier work exists. Check what is still selected, shown and claimed.
 - Commit point: before expanding, write what the user must see to make the hardest decision. Check it on the screen where they commit, with the affected items identified.
 - First viewport: on the narrowest relevant layout, inspect how much of the primary content or action is visible before scrolling. Reduce secondary controls that displace it.
+- Overlap: toasts, bars, sheets and prototype controls must not cover content or controls at any width. Inspect with them showing.
+- Default look: when you chose the direction, run the squint, swap and wide-screen tests in [visual direction](references/visual-direction.md) on the rendered output and fix the largest failure.
 - Review loop: inspect the actual output, correct visible defects, then inspect again.
 - Compare: set the output beside the reference products and the job. Name where yours is harder to scan, heavier or less oriented, and fix the largest gap.
 - Measure: check with a script what the environment can measure, such as contrast, tap-target size and focus order. State what you measured and what you did not.
