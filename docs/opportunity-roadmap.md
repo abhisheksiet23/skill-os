@@ -2,6 +2,19 @@
 
 As of 2026-11-23. This is the live backlog for Skill OS. See [product improvement use cases](product-improvement-use-cases.md) for standing behavior, authority and evidence gaps, [lessons learned](lessons-learned.md) for retained decisions and conclusions, and [environmental factors](environmental-factors.md) for conditions that affect execution and proof. Keep tooling work in the [tooling roadmap](tooling-roadmap.md) and application evidence in its owning project. Each proposed increment requires applicable task authorization.
 
+## Accepted shared web app requirements
+
+These are separate mandatory nonfunctional requirements for all owner-managed web apps. The shared specification is pending.
+
+| ID | Requirement |
+| --- | --- |
+| NFR-NOTIF-01 | **Notifications.** Support normal on-screen display, very brief on-screen display, and direct entry into notification history without on-screen interruption. Messages must describe the actual outcome and preserve uncertainty where confirmation is unavailable. |
+| NFR-NOTIF-02 | **Notification history.** Provide a user-accessible history that includes notifications routed there without on-screen display. Define persistence, retention, permissions and delivery behavior during specification. |
+
+**Provenance.** Abhishek's direction in the MedCross Login BA clarification chat, relayed to Skill OS. If local sign-out completes and cross-app revocation remains unconfirmed, the uncertainty can go directly to history. The message must avoid claiming that cross-app sign-out succeeded.
+
+**Scope.** Specify this capability separately through Skill OS. Notification history is outside the current MedCross Login slice. The current authorization covers recording these requirements. Platform implementation, deployment and application retrofits require separate authorization.
+
 ## Recommended next source increment
 
 ### CR-02 · Reassess proof when its subject changes · P0
