@@ -4,7 +4,7 @@ Use this reference when a checkpoint is incomplete, a source changed or two reco
 
 ## Choose the next read by what it can change
 
-Start with the project map and this workstream's current checkpoint. Recover the requested outcome, accepted boundary, candidate, relevant proof and unresolved dependency. Follow a link or inspect implementation only when it can change one of those facts or expose a consequential inconsistency. Installation and file presence do not prove guidance loading or runtime behavior.
+Start with the project map and this workstream's current checkpoint. Recover the requested outcome, accepted boundary, candidate, relevant proof and unresolved dependency. Follow a link or inspect implementation only when it can change one of those facts or expose an inconsistency that matters. Installation and file presence do not prove guidance loading or runtime behavior.
 
 | Observation | Discriminating check | Useful action |
 | --- | --- | --- |

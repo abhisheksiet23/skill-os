@@ -4,7 +4,11 @@ These examples illustrate how scope and constraints change the method. They are 
 
 ## Distinct concepts, then realistic checks
 
-For a product that helps small teams understand cloud spending, `Cost Lens`, `Spend Lens` and `Cloud Lens` are mostly wording variants of one visibility concept. A genuinely different concept might emphasize control, shared accountability or an early warning. Explore the meaning before generating many near synonyms. Do not assume every concept deserves equal shortlist space: reject one that promises prevention when the product only explains past spending.
+For a product that helps small teams understand cloud spending, `Cost Lens`, `Spend Lens` and `Cloud Lens` are mostly wording variants of one visibility concept.
+
+- A genuinely different concept might emphasize control, shared accountability or an early warning.
+- Explore the meaning before generating many near synonyms.
+- Do not assume every concept deserves equal shortlist space: reject one that promises prevention when the product only explains past spending.
 
 | Illustrative direction | Realistic use check | What the check can establish |
 | --- | --- | --- |
@@ -13,9 +17,16 @@ For a product that helps small teams understand cloud spending, `Cost Lens`, `Sp
 | Early warning: `Budget Beacon` | "Budget Beacon alerted us before the limit was reached." | Attractive promise only if timely alerts actually exist. Reject for a retrospective-only product even if the domain is free. |
 | Shared stewardship: `Common Ledger` | "Invite Finance to Common Ledger." | Could imply accounting or a shared source of financial truth the product does not provide. Test that interpretation before endorsement. |
 
-Evaluate **fit**, **comprehension** and **eligibility** separately. Fit is a reasoned match to the brief; comprehension requires observation from the intended audience in context; eligibility requires evidence for the actual hard constraint, such as exact-domain registrability or a preliminary conflict screen. An available domain does not repair a misleading promise, and agent preference does not prove comprehension. A strong creative fit with an unknown required domain remains provisional, not a verified winner.
+Evaluate **fit**, **comprehension** and **eligibility** separately.
 
-Use the context most likely to reveal failure: a menu label for discoverability, a spoken introduction for spelling, an invoice/email address for awkward joins, or parent/sibling names together for architecture. Ask "What would you expect this to do?" before explaining the intended meaning; preference after a sales explanation cannot establish unaided comprehension. Preserve the live-domain default for standalone public names; none of these fictional candidates has been screened.
+- Fit is a reasoned match to the brief; comprehension requires observation from the intended audience in context; eligibility requires evidence for the actual hard constraint, such as exact-domain registrability or a preliminary conflict screen.
+- An available domain does not repair a misleading promise, and agent preference does not prove comprehension.
+- A strong creative fit with an unknown required domain remains provisional, not a verified winner.
+
+Use the context most likely to reveal failure: a menu label for discoverability, a spoken introduction for spelling, an invoice/email address for awkward joins, or parent/sibling names together for architecture.
+
+- Ask "What would you expect this to do?" before explaining the intended meaning; preference after a sales explanation cannot establish unaided comprehension.
+- Preserve the live-domain default for standalone public names; none of these fictional candidates has been screened.
 
 ### Example A: Internal performance-testing session
 Brief: recurring 40-minute team slot to trace API workflows under simulated load; engineers are the audience. Desired: direct and credible, not playful.
@@ -44,4 +55,8 @@ An invoicing product uses the navigation labels Invoices and Customers. A new ac
 A neighborhood newsletter has recognizable readership but its committee wants a fashionable new title. Keep the current title among the options. Determine whether there is an actual audience/confusion problem; weigh any gain against recognition, subscriptions, search and archive continuity. A subtitle or cover refresh may address the problem without a full rename. These are options, not authority to change the publication.
 
 ## Multilingual event
-An event serves speakers of two languages. Compare a descriptive phrase and a locally rooted option without declaring the latter authentic from an unverified translation. Propose testing meaning, pronunciation and comprehension with speakers from the actual audience, and conduct it only with appropriate authorization. A provisional English phrase may be understandable yet less welcoming; state that trade-off rather than assigning an invented cultural-fit score or reporting the proposed test as completed.
+An event serves speakers of two languages.
+
+- Compare a descriptive phrase and a locally rooted option without declaring the latter authentic from an unverified translation.
+- Propose testing meaning, pronunciation and comprehension with speakers from the actual audience, and conduct it only with appropriate authorization.
+- A provisional English phrase may be understandable yet less welcoming; state that trade-off rather than assigning an invented cultural-fit score or reporting the proposed test as completed.

@@ -1,20 +1,32 @@
 ---
 name: code-navigation
-description: Locate definitions, references and implementations or trace code impact across an existing project using available semantic tools and search. Use for unfamiliar code or cross-file navigation; skip simple known-file edits and non-code research.
+description: Find and read the code a task needs in an existing project and trace its impact, using search, source reads and available semantic tools. Use for unfamiliar code, cross-file work or code questions; skip simple known-file edits and non-code research.
 ---
 
 # Code Navigation
 
-Answer the current code question using the smallest useful source slice. Available semantic tools can reduce ambiguous text matches; their presence does not establish complete coverage or replace source verification. Work with existing tools when Serena is unavailable.
+Answer the current code question from the smallest source that answers it correctly. What is read stays in the conversation and is processed again on later steps, so a broad read costs more than its first load. A narrow read that misses the answer costs more still.
 
-Establish the active repository/worktree root from the task, not the plugin path. Before Serena activation, inspect existing `.serena/project.yml` and `project.local.yml` when present for activation commands, language settings and ignored paths. Follow project instructions and task authorization; do not execute an unexpected activation command merely to enable navigation. Activation may create provider configuration/caches in a writable project. Respect review-only/no-write scope: use search if activation would write outside the allowed boundary.
+Establish the active repository or worktree root from the task, not the plugin path. Follow project instructions and task authorization.
 
-Read Serena's initial instructions when exposed, pass its supplied session ID when activating the absolute project root, and confirm the root with `get_current_config`. For each language relevant to the change, validate a known definition and, when the question depends on relationships, a known caller/reference before relying on semantic coverage. One working language does not establish another's readiness; do not probe unrelated languages or repeat valid checks for an unchanged binding/configuration. Activation may return before language-server initialization finishes. Warm a newly installed backend before simultaneous cold activations, which can collide while extracting shared dependencies. Use overviews to locate symbols, fetch relevant bodies, then references/implementations to trace impact. Scope queries by file or subtree where practical. Recheck the root after a project switch; do not share a mutable active-project server between unrelated sessions. Serena's reported line numbers are zero-based; verify/convert them for one-based source citations.
+## Find, then read
 
-Distinguish configured languages from those loaded by the active provider process. After a project-local configuration repair, verify the affected lookup in the active process; a saved file or successful reactivation alone is not proof that settings reloaded. If it retains old settings, use the host-supported refresh or a fresh task-owned provider process within authorization, then recheck binding and the affected definition/relationship. Do not terminate another chat's provider. Dependency installation or application framework changes need their own task authorization; navigation readiness does not supply it. If refresh or repair is unavailable or outside scope, continue with source search and report the specific semantic gap.
+- Search first: file lists and text search for names, routes, messages and configuration. Where results are long, list the matching files before showing matching lines.
+- Read the part you need with enough around it to understand it, such as the whole function and the state it changes. Widen when something is still unclear.
+- For a large document or data file, look at its headings or keys first.
+- Read a whole file when it is small, when its parts cannot be understood separately, when it is an instruction to follow in full, or when the question needs all of it.
+- Make each read small enough to come back complete. Send independent reads together as separate calls, so each has its own output limit; do not join several files into one command. If output is cut off or saved aside, read the missing part more narrowly instead of assuming what it held.
+- Do not read again what is already in context unless it may have changed or has been dropped.
+- Stop when the question is answered and the affected callers, consumers and rules are accounted for.
 
-An empty response is not proof of no usages. Check initialization, language support, dependencies and ignore rules. Use `rg` and file reads for unsupported paths, routes, configuration, reflection, SQL and framework relationships. For Angular, verify template relationships separately; the language server needs resolvable Angular dependencies. For C#, verify backend/runtime compatibility without changing the application's target framework.
+## Trace impact
 
-Keep application facts and navigation findings in the owning project. This bundle exposes navigation, not Serena editing, shell execution or memory management. Continue the authorized task through ordinary tools; tool failure must not block useful work. Report consequential coverage gaps and count fallback/correction effort before claiming savings.
+Follow definitions, callers and consumers along the affected path. Text search and source reading stay necessary for routes, configuration, reflection, SQL, templates and framework wiring. An empty result is not proof that nothing uses the code.
 
-**Wording:** be truthful and growth-minded. Say "not yet" where something can still happen, and keep evidence, warnings and results exact.
+Semantic tools can separate a real reference from a text match. Their presence does not establish complete coverage or replace reading the source, and the work must continue without them. Before using Serena, read [semantic tools](references/semantic-tools.md).
+
+## Report
+
+Give the answer or the located code with its source, and name any coverage gap that affects it. Keep application facts and findings in the owning project. Tool failure must not block useful work. Count fallback and correction effort before claiming any saving.
+
+For guidance a project loads in every session, without this skill, see [project instructions](assets/project-instructions.md). Add it only when asked to adopt or repair project instructions.

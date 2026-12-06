@@ -14,8 +14,8 @@ Choose the lenses below from the requested scope. A useful review connects an ob
 - **Polish:** a localized craft issue without material loss of function or meaning.
 
 ## Scope and severity
-- Identify: the frozen revision, environment and available acceptance evidence.
-- Choose: representative routes, unusual content and interaction patterns, and all business-critical journeys.
+- Identify the frozen revision, environment and available acceptance evidence.
+- Choose representative routes, unusual content and interaction patterns, and all business-critical journeys.
 - Boundary: record the sampling boundary. A large site can be reviewed systematically without claiming every page was visually inspected.
 - Reuse: check whether existing evidence still applies to this candidate.
 - Shared changes: a shared typography, template, navigation or integration change can invalidate proof across routes. Use that dependency to choose rechecks. Do not re-review every page, and do not check only the edited route.
@@ -31,7 +31,7 @@ Severity rules:
 - Priority: a path where failure would lose a suitable buyer, mislead them or block access, plus any distinctive template or state risk.
 - Homepage tour: it alone can miss a visitor who lands directly on a service or case page.
 
-| Plausible entry and task | Follow through | Consequential failure to look for |
+| Plausible entry and task | Follow through | Serious failure to look for |
 | --- | --- | --- |
 | Search visitor lands on a service page to assess fit. | Scope and exclusions → relevant proof → suitable action. | The page assumes homepage context, hides limits or offers no credible reason to proceed. |
 | Referred buyer opens a case study to reduce risk. | Evidence and context → applicable service → enquiry. | Results lack attribution or qualification, or the path never explains applicability to the buyer. |
@@ -70,7 +70,7 @@ Use this when the journey contains forms, validation or confirmations.
 - Flag invented delivery promises, failure causes or recovery times.
 - Inspect visible labels, accessible names and error context together.
 - Localized journeys: check representative expanded text and count and date formats.
-- Report consequential confusion with evidence. Do not treat preferred phrasing as a defect.
+- Report confusion that affects the visitor with evidence. Do not treat preferred phrasing as a defect.
 
 ## Important distinctions
 Use these before stating a conclusion about proof.
@@ -118,7 +118,7 @@ Visual readiness:
 - Do not certify a site as visually stunning solely from instruction compliance or a numeric score. Demonstrate the result and its limits through inspected evidence.
 
 ## Record concise findings
-- Reconstructable: candidate, route and state, environment and viewport, expectation, observation, consequence and severity, evidence, correction, and retest result when available.
+- Make each finding reconstructable: candidate, route and state, environment and viewport, expectation, observation, consequence and severity, evidence, correction, and retest result when available.
 - Grouping: group systemic issues with affected examples. Do not repeat one defect per page.
 - Evidence: link inspected screenshots and logs.
 - Preference: distinguish a design preference from an evidenced loss of meaning, usability or fidelity to the agreed direction.

@@ -8,7 +8,6 @@ description: Design and build an inspectable, high-fidelity software prototype w
 Answer the open UX questions of a software change with a realistic, clickable prototype that the owner can react to and the frontend implementer can build from, before production code exists. Cover every workflow in the agreed scope, starting with the one that carries the biggest UX risk. Inspect the result where it runs and hand over the prototype, its workflow coverage, what you observed and the design direction to keep. It proves the experience, not production behavior.
 
 ## Terms
-- **Consequential:** changes observable behavior, cost, risk or rework.
 - **Hardest decision:** the user decision most likely to be misunderstood or costly to get wrong.
 - **Representative path:** the smallest path through the journey that exposes the hardest decision. It is built first. It is not the finished prototype.
 - **Workflow:** one way an actor starts toward a goal and reaches an outcome, including its alternatives, failures and recovery.
@@ -33,7 +32,7 @@ Inputs:
 - Adequate briefs and existing journeys are enough. A formal specification is not required, and missing records from earlier work are not missing requirements.
 - Use-case specification, when one exists: choose journeys and states from its actor goals, selected flows, alternatives, shared rules and done-checks.
 - Analysis findings: consult for the problem, rationale and open choices.
-- Owner brief, if one exists: link the decisions (D-n) and facts (F-n) the prototype touches. A flow resting on a recommended default the owner has not confirmed is marked "on defaults", and its prototype is provisional.
+- Owner brief, if one exists: link the decisions (D-n) and facts (N-n) the prototype touches. A flow resting on a recommended default the owner has not confirmed is marked "on defaults", and its prototype is provisional.
 - Job and journey: the primary lens for choosing the path. When absent and the UX is material, derive a provisional one from the brief and label each part inferred.
 - Unstated business rules, such as limits, windows and thresholds, are open facts. Mark them simulated and list them in the handoff.
 - Existing evidence: reuse settled behavior and design evidence. Retrieve only the journey, component and state details the open question needs.
@@ -105,9 +104,10 @@ Build more than the happy screen.
 - Content integrity: content that carries authority, such as scripture, law, medicine or prices, comes from a named source or is plainly placeholder. A prototype must not lend credibility to invented material.
 - States: include realistic density and long content. Include permission, loading, empty, success, validation, error and recovery states that affect the journey.
 - Layouts: render narrow, intermediate and wide layouts appropriate to the product.
-- Exercise: run every Shown row, keyboard and focus, and recovery.
+- Exercise: run every Shown row, keyboard and focus, and recovery. When a failed or cancelled action could cost users work, exercise the highest-risk recovery path as an interaction. Show what remains available and what the user can do next.
 - Sequences: also combine actions where state can carry over. Examples: select then filter; cancel or fail then retry; undo then rerun; change an input after results; fail while earlier work exists. Check what is still selected, shown and claimed.
 - Commit point: before expanding, write what the user must see to make the hardest decision. Check it on the screen where they commit, with the affected items identified.
+- First viewport: on the narrowest relevant layout, inspect how much of the primary content or action is visible before scrolling. Reduce secondary controls that displace it.
 - Review loop: inspect the actual output, correct visible defects, then inspect again.
 - Compare: set the output beside the reference products and the job. Name where yours is harder to scan, heavier or less oriented, and fix the largest gap.
 - Measure: check with a script what the environment can measure, such as contrast, tap-target size and focus order. State what you measured and what you did not.
@@ -131,16 +131,14 @@ Keep the inspectable prototype primary. Save the handoff with the project's desi
 - The job the prototype serves, in one line, with its evidence label.
 - Launch.
 - The coverage map. In the reply, lead with its counts by status and name every Blocked and Excluded row.
-- Consequential choices, with the reason for those that affect the journey.
+- Key choices, with the reason for those that affect the journey.
 - Observed states and viewports.
 - Limitations.
 
 Then:
 - Comparing states and viewports: a short state, viewport and result table helps.
-- Detailed evidence: link it. Do not narrate every screen.
+- Detailed evidence: link it with the actual captured viewport and label full-page or cropped images. Mark superseded evidence that could be mistaken for the current design. Do not narrate every screen.
 - Durable direction: save useful tokens, component treatments, icon mapping and direction using project conventions.
 - After a change: reuse review evidence for unchanged states and inspect the affected states again.
 - Lessons: record pattern-selection lessons from review and later development in the project's design artifacts, even when the original choice was settled.
-- Missing consequential behavior: it may need analysis. An established direction may support frontend implementation. Name the gap and why. The agent decides whether more expertise changes the result.
-
-**Wording:** be truthful and growth-minded. Say "not yet" where something can still happen, and keep evidence, warnings and results exact.
+- Missing behavior that matters: it may need analysis. An established direction may support frontend implementation. Name the gap and why. The agent decides whether more expertise changes the result.

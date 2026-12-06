@@ -11,11 +11,23 @@ Maintain project context automatically within authorized local work. At start/re
 - Current task checkpoints: docs/workstreams/ (use only this task's record)
 - Session assessments: docs/session-assessments.md (closeout/resumption only)
 
-Treat explicit owner decisions as accepted, verified facts as source/revision-bound, and assumptions or recommendations as provisional. Preserve replaced decisions as superseded with reasons. Update authoritative records after consequential changes; link evidence instead of copying conversations. Do not replace accepted intent merely because implementation differs.
+Treat explicit owner decisions as accepted, verified facts as source/revision-bound, and assumptions or recommendations as provisional. Preserve replaced decisions as superseded with reasons. Update authoritative records after important changes; link evidence instead of copying conversations. Do not replace accepted intent merely because implementation differs.
 
-After consequential changes and before completion, pause or handoff, refresh this workstream's boundary, candidate, actual checks, unknowns and next action. Re-read before editing and reconcile conflicting changes to the same fact; rereading alone does not guarantee concurrency safety. Preserve unrelated workstreams and mark affected evidence stale when code or environment changes. Local upkeep does not authorize commits, pushes, deployment or external writes. For explicit read-only work, report the pending update instead of editing records.
+After important changes and before completion, pause or handoff, refresh this workstream's boundary, candidate, actual checks, unknowns and next action.
 
-At every project session closeout, append a concise assessment in the mapped record: date/session/workstream, outcome and evidence, next action; score observed continuity, decision fidelity, evidence freshness, retrieval economy, project/workstream separation and review independence as 0=failed, 1=partial, 2=evidenced success. Use unknown when unobserved and N/A when not exercised, with reasons. Continuity in a maintenance-only closeout stays unknown until a separate resumption/recipient recovers the maintained state. Token/time/cost savings stay unknown unless measured. A normal work-period closeout is a session, not each reply; record missed closeouts on resumption without fabricating scores. Keep detailed evidence in project records. If available, the project-context skill supplies the full rubric.
+- Re-read before editing and reconcile conflicting changes to the same fact; rereading alone does not guarantee concurrency safety.
+- Preserve unrelated workstreams and mark affected evidence stale when code or environment changes.
+- Local upkeep does not authorize commits, pushes, deployment or external writes.
+- For explicit read-only work, report the pending update instead of editing records.
+
+At every project session closeout, append a concise assessment in the mapped record: date/session/workstream, outcome and evidence, next action; score observed continuity, decision fidelity, evidence freshness, retrieval economy, project/workstream separation and review independence as 0=failed, 1=partial, 2=evidenced success.
+
+- Use unknown when unobserved and N/A when not exercised, with reasons.
+- Continuity in a maintenance-only closeout stays unknown until a separate resumption/recipient recovers the maintained state.
+- Token/time/cost savings stay unknown unless measured.
+- A normal work-period closeout is a session, not each reply; record missed closeouts on resumption without fabricating scores.
+- Keep detailed evidence in project records.
+- If available, the project-context skill supplies the full rubric.
 
 Fresh reviewers receive only the target and selected evidence/constraints, without authoring history, speculative notes or session assessments. Use a no-history reviewer when available; ordinary rereads are not independent. A fresh conversation still shares filesystem/project instructions unless separately restricted. Skip broad context recovery during an explicitly bounded independent review.
 ```
@@ -23,11 +35,29 @@ Fresh reviewers receive only the target and selected evidence/constraints, witho
 If ongoing project control is also adopted, add its real sources to the map and adapt this instruction within existing authorization:
 
 ```markdown
-Keep the current outcome/acceptance boundary, project position, next milestone/dependency path and available schedule/AI-tool-spend forecasts consistent with authoritative evidence. During ordinary delivery, completing/invalidating a milestone or changing its driving blocker triggers a bounded update without waiting for a status request. At resumption check summary claims against current evidence; show the as-of cutoff and unknowns. Reuse adequate records and avoid full report rewrites or duplicate assessments. Keep required self-assessments in the mapped assessment record or existing work report if no location is mapped, not the owner-facing current view. Make routine choices within delegation and bring the owner only unavailable judgment or decisions outside that authority. Scale controls to consequence; no fixed document set, per-tool report, simulated role hierarchy or automatic new approval step is required. Context continuity preserves this state; estimates and acceptance remain grounded in their actual sources.
+Keep the current outcome/acceptance boundary, project position, next milestone/dependency path and available schedule/AI-tool-spend forecasts consistent with authoritative evidence.
+
+- During ordinary delivery, completing/invalidating a milestone or changing its driving blocker triggers a bounded update without waiting for a status request.
+- At resumption check summary claims against current evidence; show the as-of cutoff and unknowns.
+- Reuse adequate records and avoid full report rewrites or duplicate assessments.
+- Keep required self-assessments in the mapped assessment record or existing work report if no location is mapped, not the owner-facing current view.
+- Make routine choices within delegation and bring the owner only unavailable judgment or decisions outside that authority.
+- Scale controls to consequence; no fixed document set, per-tool report, simulated role hierarchy or automatic new approval step is required.
+- Context continuity preserves this state; estimates and acceptance remain grounded in their actual sources.
+
 ```
 
 If cost-aware model selection is adopted, merge this within the project's actual delegation and spending authority. It does not authorize workers where existing instructions prohibit them, or configure a model/provider:
 
 ```markdown
-For bounded tasks with clear acceptance, prefer an explicitly selected lower-cost available model when native delegation is authorized and useful. Keep tiny work direct; retain capable judgment for consequential uncertainty and visual direction. Give workers selected context, accepted constraints, write scope and required checks; inspect consequential results without repeating all their work. Reassess failed corrections and carry failure evidence into escalation. When controls are unavailable, continue directly within authority. Preserve required verification and billing/provider permissions. Count supervision, retries and integration in cost; account-wide allowance changes or shorter output do not prove per-task savings. Do not impose permanent skill-to-model mappings or mandatory delegation.
+For bounded tasks with clear acceptance, prefer an explicitly selected lower-cost available model when native delegation is authorized and useful.
+
+- Keep tiny work direct; retain capable judgment for high-impact uncertainty and visual direction.
+- Give workers selected context, accepted constraints, write scope and required checks; inspect important results without repeating all their work.
+- Reassess failed corrections and carry failure evidence into escalation.
+- When controls are unavailable, continue directly within authority.
+- Preserve required verification and billing/provider permissions.
+- Count supervision, retries and integration in cost; account-wide allowance changes or shorter output do not prove per-task savings.
+- Do not impose permanent skill-to-model mappings or mandatory delegation.
+
 ```

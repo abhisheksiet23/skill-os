@@ -39,7 +39,7 @@ When a Must flow already at Specified or beyond changes:
 
 ## Decisions and facts table
 Open the specification with a table:
-- Reference (D-n or F-n).
+- Reference (D-n or N-n).
 - One-line gloss.
 - The default or assumed value the flows use.
 - Status.
@@ -91,7 +91,7 @@ This shows a format, not renewal requirements.
 **Failure behavior.** Check once per relevant use case: invalid input, denied access, duplicates, concurrent change, timeout, dependency outage, partial completion.
 - Deviation from a confirmed shared rule: specify it.
 - Shared failure behavior: link it instead of repeating it.
-- Unspecified consequential result: make it a linked gap or labeled proposal, never an implied success or failure.
+- Unspecified result that matters: make it a linked gap or labeled proposal, never an implied success or failure.
 - Use simple references, not include and extend hierarchies.
 
 **Stories.** On request, render flows as user stories with Given/When/Then.
@@ -101,7 +101,7 @@ This shows a format, not renewal requirements.
 - Keep functional (UC), quality (NW), experience (NX), manageability (NM) and compliance (C) items distinguishable when prefixes help. Use existing terminology, not ITIL labels.
 - State target, applicability and observable check.
 - Quantitative property: numeric target. Accessibility and security: categorical criteria are allowed.
-- Missing consequential target: a gap, never an invented number.
+- Missing target that matters: a gap, never an invented number.
 - Constraint: state the obligation and how it is checked. No artificial actor flow. Name the flow it constrains.
 
 ## Coverage frames
@@ -139,7 +139,7 @@ Track `Flow | Priority | Status`:
 Status words:
 - **Identified:** the flow exists, as an outline.
 - **Drafted:** complete behavior and done-checks written on proposed defaults. Not Specified until those decisions are accepted or delegated.
-- **Specified:** complete behavior and done-checks, no consequential unknowns, decisions accepted or delegated. A labeled assumption alone does not settle a consequential policy.
+- **Specified:** complete behavior and done-checks, no unknowns that change behavior, cost, risk or rework, decisions accepted or delegated. A labeled assumption alone does not settle a policy with those effects.
 - **Built** and **Verified:** need candidate-bound implementation and executed evidence. Authoring cannot set them.
 
 Readiness wording:

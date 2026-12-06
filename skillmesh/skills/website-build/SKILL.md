@@ -17,14 +17,14 @@ Deliver a functioning marketing website whose implemented content, responsive co
 
 ## Establish the implementation contract
 Do this before writing code.
-- Inspect: the repository, the existing site and adequate content and design decisions from any author.
+- Inspect the repository, the existing site and adequate content and design decisions from any author.
 - Contained corrections: use the established direction. Create no new documentation tree.
 - Uncertainty: resolve only what would make dependent pages speculative.
-- Preserve: suitable stack, provider, URLs, integrations and editing workflows.
+- Preserve suitable stack, provider, URLs, integrations and editing workflows.
 - Authority: accounts and publicly reachable previews need the owner's authorization. Never buy or register anything, including subscriptions and domains. Ask the user to.
 - Greenfield choices: read [technology selection](references/technology-selection.md).
 - Routes, forms, accessibility or performance: read the relevant sections of [implementation guidance](references/implementation.md).
-- New shared layouts or integrations: use the risky-seam selection in implementation guidance to prove the consequential boundary before repetition.
+- New shared layouts or integrations: use the risky-seam selection in implementation guidance to prove the riskiest boundary before repetition.
 - Acceptance: make it concrete around the actual entry-to-action journeys, including redesign continuity and operational destinations.
 
 ## Implement complete journeys
@@ -53,7 +53,7 @@ Write source for an owner returning to code after six years.
 - Fix and retest: correct observed defects and retest the affected behavior. Keep unrelated valid evidence. Do not rerun everything reflexively.
 
 ## Hand off
-- Lead with the visitor outcome and consequential choices. Follow with actual visual and functional proof and named gaps.
+- Lead with the visitor outcome and important choices. Follow with actual visual and functional proof and named gaps.
 - Labels: use short, meaningful route and state labels. Link evidence. Do not narrate each check.
 - Records: record the candidate, configuration names, important routes, the crawler-policy decision, and real versus simulated integrations in existing records.
 - Publication: a preview or build does not authorize production publishing.

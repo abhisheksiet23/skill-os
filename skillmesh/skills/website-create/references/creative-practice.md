@@ -23,7 +23,7 @@ Write in the buyer's vocabulary.
 - Empty words: do not substitute "innovative", "trusted", "world-class" or "end-to-end" for substance.
 - Rhythm: check the copy for natural phrasing and plausibility. Do not turn every sentence into a slogan.
 - Calls to action: front-load the meaningful outcome or action, and make each understandable on its own. Add expectation-setting copy only when it is operationally true.
-- Tone: stay consistent in voice. Be efficient for routine steps, explanatory for a first visit, calm for errors and explicit for consequential choices.
+- Tone: stay consistent in voice. Be efficient for routine steps, explanatory for a first visit, calm for errors and explicit for high-stakes choices.
 - Source of voice: follow project terminology, house style and approved examples. Derive wording from this audience and offer, not a universal voice.
 - Contrasts: use project-specific contrasts to clarify voice. Do not require a new brand exercise.
 - New voice: use known buyer circumstances and company values where they resolve a writing choice. Keep proposals provisional and surface conflicts.
@@ -49,7 +49,7 @@ Write each page so a visitor, a search engine and an AI assistant can each take 
 State the idea's connection to the business, then show what changes in layout, type, imagery, tone and interaction because of it. A company that makes complexity understandable might use annotations and clear sequencing. That is an example of a consequence, not a reusable house style.
 
 References:
-- Record: what works, why it is relevant, what would misrepresent this company and how the proposed design differs.
+- Record what works, why it is relevant, what would misrepresent this company and how the proposed design differs.
 - Learn principles. Do not copy proprietary text, branded graphics or a distinctive composition wholesale.
 
 Visual system:
@@ -86,8 +86,8 @@ Illustration: a specialist retrofit company compares these directions using the 
 
 ### Difficult-page test
 Run it on the page most likely to break the direction: for example a service page with exclusions, a long case study, a comparison or a mobile enquiry flow.
-- Carry through: one difficult passage, one proof unit with its qualification, one image and crop, and one consequential interaction.
-- Inspect: whether the character survives real content, and whether reading order keeps each qualification beside its claim.
+- Carry through one difficult passage, one proof unit with its qualification, one image and crop, and one important interaction.
+- Inspect whether the character survives real content, and whether reading order keeps each qualification beside its claim.
 - Fix first: if the concept works only with a short hero headline, revise it before multiplying pages.
 
 ## Asset decisions

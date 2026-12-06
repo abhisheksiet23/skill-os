@@ -1,6 +1,6 @@
 ---
 name: venture-investigate
-description: Investigate, challenge and reshape a raw business idea into an evidence-backed pursue, park or reject decision. Use for broad venture or business-opportunity assessment; focused competitor research, validation, pricing and economics requests fit narrower expertise.
+description: Investigate, challenge and reshape a raw business idea into an evidence-backed pursue, park or reject decision. Use for broad venture or business-opportunity assessment; focused competitor research, validation, pricing and economics requests fit narrower expertise. Use it when the owner asks for this method or the business document already uses its nine-section layout; otherwise prefer the `business` skill where installed.
 ---
 
 # Venture Investigate
@@ -30,7 +30,7 @@ Work iteratively with the owner. At the start:
 
 ## Investigate in order of decision value
 - First: investigate the claim most likely to invalidate the next commitment.
-- Evidence: start with the cheapest that could falsify the most consequential claim.
+- Evidence: start with the cheapest that could falsify the claim that matters most.
 - Order follows the case. A costly delivery model may matter before market sizing. An obvious feasibility constraint may matter before interviews.
 - Coverage: do not complete every lens for its own sake.
 - Reassess after each meaningful finding.
@@ -38,7 +38,7 @@ Work iteratively with the owner. At the start:
 To locate important gaps or choose a bounded commitment, read [investigation lenses and commitment contrasts](references/investigation.md). The lenses are not mandatory stages.
 
 ## Keep claims honest
-Give each consequential claim an evidence tag, source, scope and limitations.
+Give each important claim an evidence tag, source, scope and limitations.
 - Demand: commitment, payment and repeat use usually support it more strongly than praise or competitor presence. Strength still depends on relevance and sampling.
 - Public offers: they do not establish competitor profitability.
 - Simulated economics: they are not evidence of sales.
@@ -99,7 +99,7 @@ Write one business document, not a separate report for each question.
 | Why | Up to three reasons |
 | Against | The strongest case against, even when recommending a stop |
 | Would change if | The observation that would change the answer |
-| At risk | Time, money, obligations, and the loss limit with what counts toward it |
+| At risk | Time, money, obligations and the limit on the whole plan |
 | Cost if wrong | What is lost if the answer is wrong, and who bears it |
 | Stop | What ends or pauses the current step |
 | Unknown | Only what could change the answer |
@@ -128,7 +128,7 @@ Use these whoever writes the section. Add no second layout.
 | Bound | Time and cost |
 | Then | Action for each result |
 
-Anything unmet or unchecked that must be true before the owner offers, sells or delivers, including to prevent harm, is a step row at the earliest step it blocks. It is never only a note, risk or open item. Stages and added rules use the same table:
+When the test has stages or added rules, add one table:
 
 | Step | Limit | Pass | Fail | Inconclusive | Then |
 | --- | --- | --- | --- | --- | --- |
@@ -144,10 +144,10 @@ Anything unmet or unchecked that must be true before the owner offers, sells or 
 
 **Section 8, one list:**
 
-| Assumption or claim | Evidence tag, source and limit | If it fails | Resolving check |
-| --- | --- | --- | --- |
+| Assumption or claim | Evidence tag, source and limit | Finding type | If it fails | Resolving check |
+| --- | --- | --- | --- | --- |
 
-Say whether a risk is manageable.
+Finding type: contradiction, unsupported assumption, execution risk or preference, meaning a choice rather than a fault. Say whether a risk is manageable.
 
 ### Evidence tags
 | Tag | Meaning |
@@ -163,23 +163,22 @@ An owner's statement does not show how customers behave. Never present a guess a
 Calculated figures: mark them "calculated" and give them the evidence tag of their weakest input.
 
 ### Length and style
-- Limits: section 1, 250 words. Sections 2 to 8, 400 words each. Tables count.
-- May exceed a limit: warnings, stop conditions, the canvas and required records.
-- Before saving: count each section you changed and cut it to its limit.
+- Length: there is no fixed length. Keep each section as short as it can be while the owner can still act correctly.
+- Never drop a warning, stop condition, the canvas or a required record to make it shorter.
 - Order: main choice first, then only what changes the decision.
 - Calculations: show the deciding inputs and results in a table, each formula once.
 - Detailed calculations and extra examples: add them only when the owner asks.
 - Writing: fragments, lists and tables in plain words. A sentence only for cause, trade-off or warning.
 - Leave out introductions, recaps and method notes.
-- Table cell: one idea, 15 words at most.
+- Table cell: one short idea, with its qualification beside the claim.
 - A later-stage warning sits beside its stage.
 
 ### Chat reply
-After writing the document, reply in five short lines at most, one sentence each:
+After writing the document, reply briefly, normally one sentence for each line:
 - Changed: what is new or different, and where.
 - Answer: the current recommendation.
 - Decide: the one decision the owner must make now.
-- Watch: the most serious warning, only if one applies.
+- Watch: the most serious warning, only if one applies. Add any other warning about harm, law, contract or loss.
 - Not verified: the biggest gap.
 
 No tables, figures lists or reasons. The document holds them. Add the file path.
@@ -197,11 +196,11 @@ No tables, figures lists or reasons. The document holds them. Add the file path.
 | --- | --- | --- |
 | Suitable customer, where to find, list fields, channel, pace, follow-up, effort | | |
 
-Message: if the next step sends one, draft it, unapproved, using only settled or clearly proposed terms. Mark untried plans Assumed.
+Message: state what it must cover. Mark untried plans Assumed.
 
 **Section 3, when customer fit decides the answer:** use the shared needs layout. Drop or defer any offer part that serves no row.
 
-### Always
+### Before you finish
 - Judge the business and its appeal to venture capital separately.
 - Do not copy whole transcripts into records.
 

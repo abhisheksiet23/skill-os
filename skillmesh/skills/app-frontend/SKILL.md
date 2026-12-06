@@ -7,34 +7,90 @@ description: Implement or change production application UI against established b
 
 Implement a usable application journey against established behavior, visual direction and service contracts. Inspect the real application and repository guidance first. Accept adequate designs from any source; no earlier skill invocation is required.
 
-Use the current use-case specification or adequate equivalent as the primary behavioral input for the selected journey, rules, alternatives and done-checks; combine it with the prototype/visual direction and real API contracts. Consult analysis findings for rationale or unresolved choices, rather than deriving behavior again. Keep the prototype's copy, tokens and icon mapping unless a contract forces a change, and record any change. Retain useful flow references in checks, and surface consequential gaps instead of treating proposed behavior as accepted.
+## Establish the inputs
 
-## Settle the consequential interaction
+Use the current use-case specification or adequate equivalent as the primary behavioral input for the selected journey, rules, alternatives and done-checks. Combine it with the prototype or visual direction and the real API contracts.
 
-For material new UX, establish a concrete reviewed direction before expanding production UI. Existing approval or delegated design authority counts. Inspect a representative populated layout at relevant widths in development before repeating the pattern: density, primary actions and long content should expose assumptions early. Contained corrections use the established experience. Resolve behavior or contract ambiguity before dependent implementation and continue independent work.
+- Consult analysis findings for rationale or unresolved choices, rather than deriving behavior again.
+- Keep the prototype's copy, tokens and icon mapping unless a contract forces a change, and record any change.
+- Retain useful flow references in checks, and surface important gaps instead of treating proposed behavior as accepted.
 
-Reuse the project's suitable components, styling, tokens and interaction conventions. Locate the affected route, representative component, service contract and existing tests before deeper retrieval; reuse settled interaction decisions and valid evidence rather than re-surveying the application. Probe uncertain real API/auth/serving boundaries early before repeating dependent UI. Prefer mature controls for genuinely complex grids/interactions, without introducing a framework or speculative abstractions for ordinary UI. Reuse prototype assets/styles where useful and visually verify framework adaptations.
+Locate the affected route, representative component, service contract and existing tests before deeper retrieval. Reuse settled interaction decisions and valid evidence rather than re-surveying the application.
+
+For material new UX, establish a concrete reviewed direction before expanding production UI.
+
+- Existing approval or delegated design authority counts.
+- Contained corrections use the established experience.
+- Inspect a representative populated layout at relevant widths in development before repeating the pattern: density, primary actions and long content should expose assumptions early.
+- Resolve behavior or contract ambiguity before dependent implementation, and continue independent work.
+
+Probe uncertain real API, authentication and serving boundaries early, before repeating dependent UI.
 
 ## Build the journey and its states
 
-Use real domain copy and meaningful loading, empty, error, success and recovery states. Preserve hierarchy, responsive intent, semantic structure, keyboard/focus, accessible errors, security and performance. Consequential strings belong in acceptance checks with their state conditions: action labels must match behavior, pending is not complete, and shortening must preserve validation rules and consequences.
+Reuse the project's suitable components, styling, tokens and interaction conventions, and reuse prototype assets and styles where useful, visually verifying framework adaptations. Prefer mature controls for genuinely complex grids and interactions, without introducing a framework or speculative abstractions for ordinary UI.
 
-For asynchronous or stateful interactions, use the transition diagnostics in [readable implementation](references/readable-implementation.md): decide stale-response ownership, repeated-action identity, navigation and recovery where they can change the outcome. Keep the state representation as simple as the journey permits.
+Use real domain copy and meaningful loading, empty, error, success and recovery states. Preserve hierarchy, responsive intent, semantic structure, keyboard and focus, accessible errors, security and performance. Strings that define state or consequences belong in acceptance checks with their state conditions: action labels must match behavior, pending is not complete, and shortening must preserve validation rules and consequences.
 
-Write for a developer returning after six years. Separate logical handler blocks and UI sections with blank lines; expand branches, error handling, calls, object literals and template nesting. Keep state, payload, API call and recovery easy to trace. Read the relevant sections of [readable implementation](references/readable-implementation.md) when authoring or reviewing source, including small changes. Apply them to the affected code without expanding into an unrelated refactor. A formatter or passing build is not comprehension evidence.
+For asynchronous or stateful interactions, use [interaction transitions](references/interaction-transitions.md): decide stale-response ownership, repeated-action identity, navigation and recovery where they can change the outcome. Keep the state representation as simple as the journey permits.
 
-Use the real API when available. If a dependency is unavailable, put contract-faithful mocks behind the same service boundary, label them and identify the unproved integration. Do not alter API/data/auth rules for UI convenience. Frontend-only scope does not authorize backend changes.
+Use the real API when available. If a dependency is unavailable, put contract-faithful mocks behind the same service boundary, label them and identify the unproved integration. Do not alter API, data or authorization rules for UI convenience. Frontend-only scope does not authorize backend changes.
 
-Consume the backend's current-user and effective action-permission contract, derived from the same authority used by APIs and services. Use stable capability codes such as `expenses.approve`; a role label or visible module does not imply that action. Resource-specific availability also reflects record scope and workflow state, and the server rechecks at mutation. Keep credential/provider details out of UI logic; token role claims cannot grant application access. Hidden buttons are not authorization. Preserve denied-access, expired-session and changed-permission recovery without exposing hashes or secrets; reuse an adequate existing policy contract rather than introduce a second permission store.
+### Permissions
 
-## Inspect actual behavior
+Consume the backend's current-user and effective action-permission contract, derived from the same authority used by APIs and services.
 
-Run relevant development builds and meaningful tests for state transitions and consequential behavior. Render affected routes and states at appropriate widths and compare them with the reviewed direction or established product. Inspect actual screenshots, keyboard/focus and recovery; correct drift and rerun affected checks. Retain unaffected evidence only while its candidate, environment and assumptions remain valid; shared component, auth or serving changes may require broader coverage. Browser evidence remains pending when no browser is available.
+- Use stable capability codes such as `expenses.approve`; a role label or visible module does not imply that action.
+- Resource-specific availability also reflects record scope and workflow state, and the server rechecks at mutation.
+- Hidden buttons are not authorization.
+- Keep credential and provider details out of UI logic; token role claims cannot grant application access.
+- Preserve denied-access, expired-session and changed-permission recovery without exposing hashes or secrets. Reuse an adequate existing policy contract rather than introduce a second permission store.
 
-Trace one representative action from template and handler through payload construction, API invocation and success/failure recovery. Make retained or replaced request IDs and version tokens understandable when retries matter. Report source comprehension separately from behavioral results and owner feedback.
+### Readable source
 
-When production serving or release preparation matters, read [serving and release](references/serving-and-release.md). Exercise a representative real journey against the production bundle and intended security/serving configuration early when an artifact is available or its generation is explicitly authorized. Development rendering may miss asset, CSP and authentication failures. Release builds, bundling, publishing and deployment are owner-initiated by default; prepare settings and commands, and honor an explicit build request within its scope. Missing production artifacts leave that proof pending while independent checks continue.
+Write for a developer returning after six years.
 
-Keep useful assertions in the project's existing tests as implementation grows. Present the working journey and code first, then compact labeled facts for changed behavior, checks, real/mocked integration and gaps. Use route/state/viewport/result rows when they make coverage easier to compare; link detailed evidence rather than narrating every screenshot or repeating the service contract. In projects adopting automatic context maintenance, preserve accepted interaction/API decisions, candidate-bound browser evidence and this workstream's next action in existing records. Recommend prototype, backend or QA expertise only for a concrete gap; the agent decides whether to use it.
+- Read the relevant sections of [readable implementation](references/readable-implementation.md) when authoring or reviewing source, including small changes.
+- Separate logical handler blocks and UI sections with blank lines; expand branches, error handling, calls, object literals and template nesting.
+- Keep state, payload, API call and recovery easy to trace.
+- Apply this to the affected code without expanding into an unrelated refactor.
+- A formatter or passing build is not comprehension evidence.
 
-**Wording:** be truthful and growth-minded. Say "not yet" where something can still happen, and keep evidence, warnings and results exact.
+## Prove the behavior
+
+Run relevant development builds and meaningful tests for state transitions and important behavior. Keep useful assertions in the project's existing tests as implementation grows.
+
+Make repeatable checks one command. Put the state sequences, stored-state readbacks and forced failures in one check script, or in the project's existing tests, and rerun that command after each fix. Do not drive the browser one action at a time for checks a script can assert. Use step-by-step browser work for what only a person or screenshot can judge: layout, focus and how recovery looks.
+
+When the change can replace durable user state or commit a previewed action, exercise the relevant conflicting or failed sequence from [interaction transitions](references/interaction-transitions.md). Check the visible result and the state read back after the action. Report any such sequence that remains untested.
+
+### Running tests
+
+- Start with the tests that cover the change and name them. Run a wider set when shared code or failures reach further, or the project requires it.
+- Enforce a time limit in the test command, using the project's runner or the host's own limit. Send long output to a log and show the summary and failures.
+- Do not spend further steps checking on a run. At its limit, stop the test run and the processes it started, and report it as not run to completion. A required check that did not finish has not passed; say what is needed to complete it.
+
+### Rendered behavior
+
+- Render affected routes and states at appropriate widths and compare them with the reviewed direction or established product.
+- Inspect actual screenshots, keyboard and focus, and recovery; correct drift and rerun affected checks.
+- Browser evidence remains pending when no browser is available.
+- Retain unaffected evidence only while its candidate, environment and assumptions remain valid. Shared component, authentication or serving changes may require broader coverage.
+
+### Production serving
+
+When production serving or release preparation matters, read [serving and release](references/serving-and-release.md).
+
+- Exercise a representative real journey against the production bundle and the intended security and serving configuration early, when an artifact is available or its generation is explicitly authorized. Development rendering may miss asset, content-security-policy and authentication failures.
+- Release builds, bundling, publishing and deployment are owner-initiated by default. Prepare settings and commands, and honor an explicit build request within its scope.
+- Missing production artifacts leave that proof pending while independent checks continue.
+
+## Hand over
+
+Trace one representative action from template and handler through payload construction, API invocation and success and failure recovery. Make retained or replaced request IDs and version tokens understandable when retries matter. Report source comprehension separately from behavioral results and owner feedback.
+
+Present the working journey and code first, then compact labeled facts for changed behavior, checks, real or mocked integration and gaps. Use route/state/viewport/result rows when they make coverage easier to compare; link detailed evidence rather than narrating every screenshot or repeating the service contract.
+
+In projects adopting automatic context maintenance, preserve accepted interaction and API decisions, candidate-bound browser evidence and this workstream's next action in existing records.
+
+Recommend prototype, backend or QA expertise only for a concrete gap; the agent decides whether to use it.

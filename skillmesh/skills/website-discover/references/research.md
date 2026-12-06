@@ -8,7 +8,7 @@ Research only when it can change a website decision. Choose sources that could w
 
 ## Frame the investigation
 - Decision first: name the website decision before searching.
-- Hypotheses: translate it into a few consequential hypotheses about a buyer trigger, objection, alternative, trust requirement, search intent or category convention.
+- Hypotheses: translate it into a few deciding hypotheses about a buyer trigger, objection, alternative, trust requirement, search intent or category convention.
 - Existing evidence: adequate evidence needs no new search. If creative work reveals a gap, investigate that gap and do not reopen the whole brief.
 - Sequencing: resolve uncertainty before building work that depends on it. Independent, honest content can proceed while an unrelated question stays open.
 

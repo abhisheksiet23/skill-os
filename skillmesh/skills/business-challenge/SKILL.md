@@ -1,6 +1,6 @@
 ---
 name: business-challenge
-description: Challenge a business case, strategy or investment thesis by testing its evidence, assumptions, contradictions and failure modes. Use for a skeptical review or conflicting analyses; avoid performative negativity and rerunning the whole investigation without cause.
+description: Challenge a business case, strategy or investment thesis by testing its evidence, assumptions, contradictions and failure modes. Use for a skeptical review or conflicting analyses; avoid performative negativity and rerunning the whole investigation without cause. Use it when the owner asks for this method or the business document already uses its nine-section layout; otherwise prefer the `business` skill where installed.
 ---
 
 # Business Challenge
@@ -18,8 +18,11 @@ Help the owner decide whether a case survives scrutiny, needs a different premis
 3. Missing support for a claim does not by itself show the opposite.
 4. Keep criticism tied to the decision. Do not perform negativity, or rerun the whole investigation without cause.
 
+## Fit
+This skill answers one narrow business question. When the request covers the whole business (whether to pursue an idea, the full plan, or several of customers, price, model and tests together), say first, in one line, that broad business expertise fits better and name what it would add. Then give the narrow answer this skill can, labeled as narrow, unless the owner asks for the broader view instead.
+
 ## Establish the decision
-- Case: review what is supplied. Require no earlier skill run or template.
+- Review what is supplied. Require no earlier skill run or template.
 - Before challenging: establish the pending decision and the exposure.
 
 ## Find the claims that carry the decision
@@ -41,7 +44,7 @@ Check that evidence supports the precise claim: segment, buying situation, geogr
 
 ## Test the strongest case
 Build a countercase, not a list of things that could go wrong.
-- Pair it with: the best defense of the thesis and a fair reversal condition.
+- Pair it with the best defense of the thesis and a fair reversal condition.
 - Upside: do not accept optimistic intent while demanding perfect proof of risk.
 - Downside: do not reject observed sales because every future risk is unresolved.
 - Alternatives: search for decisive counterexamples and other explanations.
@@ -56,18 +59,18 @@ Build a countercase, not a list of things that could go wrong.
 
 ## Set fair reversal conditions
 Each reversal condition must be achievable, observable and tied to the pending commitment.
-- State its effect: it reverses the verdict, reduces exposure or only justifies another test.
+- State whether it reverses the verdict, reduces exposure or only justifies another test.
 - Proportion: for a small reversible experiment, do not demand proof that only a full launch could produce.
 
 ## Reconcile conflicting analyses
 When analyses disagree:
 - Preserve both claims and their sources.
-- Before calling one wrong: test differences in segment, conditions, time, method and definitions.
+- Before calling one wrong, test differences in segment, conditions, time, method and definitions.
 - Reconciliation: treat it as a hypothesis, not an automatic answer. For example, bounded packaging may reconcile a usage metric with buyers' demand for predictable budgets.
 
 ## Resolve decisive uncertainty
-- Recommend: the smallest evidence or experiment that could resolve each decisive uncertainty.
-- In advance: define what would change the verdict.
+- Recommend the smallest evidence or experiment that could resolve each decisive uncertainty.
+- In advance, define what would change the verdict.
 - Skip research whose result is unlikely to affect the decision.
 - After an unfavorable test: do not move the criteria.
 
@@ -125,7 +128,7 @@ Write one business document, not a separate report for each question.
 | Why | Up to three reasons |
 | Against | The strongest case against, even when recommending a stop |
 | Would change if | The observation that would change the answer |
-| At risk | Time, money, obligations, and the loss limit with what counts toward it |
+| At risk | Time, money, obligations and the limit on the whole plan |
 | Cost if wrong | What is lost if the answer is wrong, and who bears it |
 | Stop | What ends or pauses the current step |
 | Unknown | Only what could change the answer |
@@ -154,7 +157,7 @@ Use these whoever writes the section. Add no second layout.
 | Bound | Time and cost |
 | Then | Action for each result |
 
-Anything unmet or unchecked that must be true before the owner offers, sells or delivers, including to prevent harm, is a step row at the earliest step it blocks. It is never only a note, risk or open item. Stages and added rules use the same table:
+When the test has stages or added rules, add one table:
 
 | Step | Limit | Pass | Fail | Inconclusive | Then |
 | --- | --- | --- | --- | --- | --- |
@@ -165,10 +168,10 @@ Anything unmet or unchecked that must be true before the owner offers, sells or 
 
 **Section 8, one list:**
 
-| Assumption or claim | Evidence tag, source and limit | If it fails | Resolving check |
-| --- | --- | --- | --- |
+| Assumption or claim | Evidence tag, source and limit | Finding type | If it fails | Resolving check |
+| --- | --- | --- | --- | --- |
 
-Say whether a risk is manageable.
+Finding type: contradiction, unsupported assumption, execution risk or preference, meaning a choice rather than a fault. Say whether a risk is manageable.
 
 ### Evidence tags
 | Tag | Meaning |
@@ -184,23 +187,22 @@ An owner's statement does not show how customers behave. Never present a guess a
 Calculated figures: mark them "calculated" and give them the evidence tag of their weakest input.
 
 ### Length and style
-- Limits: section 1, 250 words. Sections 2 to 8, 400 words each. Tables count.
-- May exceed a limit: warnings, stop conditions, the canvas and required records.
-- Before saving: count each section you changed and cut it to its limit.
+- Length: there is no fixed length. Keep each section as short as it can be while the owner can still act correctly.
+- Never drop a warning, stop condition, the canvas or a required record to make it shorter.
 - Order: main choice first, then only what changes the decision.
 - Calculations: show the deciding inputs and results in a table, each formula once.
 - Detailed calculations and extra examples: add them only when the owner asks.
 - Writing: fragments, lists and tables in plain words. A sentence only for cause, trade-off or warning.
 - Leave out introductions, recaps and method notes.
-- Table cell: one idea, 15 words at most.
+- Table cell: one short idea, with its qualification beside the claim.
 - A later-stage warning sits beside its stage.
 
 ### Chat reply
-After writing the document, reply in five short lines at most, one sentence each:
+After writing the document, reply briefly, normally one sentence for each line:
 - Changed: what is new or different, and where.
 - Answer: the current recommendation.
 - Decide: the one decision the owner must make now.
-- Watch: the most serious warning, only if one applies.
+- Watch: the most serious warning, only if one applies. Add any other warning about harm, law, contract or loss.
 - Not verified: the biggest gap.
 
 No tables, figures lists or reasons. The document holds them. Add the file path.
@@ -218,7 +220,7 @@ Below it: the strongest counterargument and the strengths that survive.
 - Strategy check: diagnosis of the real obstacle, approach, whether actions support each other, and each gap.
 - Pre-mortem: assume the plan failed. List likely cause, early warning sign and safeguard. Label these imagined failures, not findings.
 
-### Always
+### Before you finish
 Stop when further critique cannot change the decision or its safeguards.
 
 When research, demand-validation, pricing or business-economics expertise may help a decisive gap:

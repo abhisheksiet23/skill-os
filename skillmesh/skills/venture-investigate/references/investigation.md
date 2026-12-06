@@ -1,7 +1,7 @@
 # Investigation lenses, not a lifecycle
 
 Use these lenses to find the next decisive question. They are not twelve required report sections.
-- Start: with the uncertainty that could cheaply invalidate the next commitment.
+- Start with the uncertainty that could cheaply invalidate the next commitment.
 - Revisit: when new evidence changes a lens's premise.
 - Skip: when adequate evidence already settles its question.
 
@@ -58,7 +58,7 @@ Choose the next reversible commitment by both information value and downside.
 | Reject | Decisive contradictions make pursuit unattractive under the owner's constraints |
 | Park | Timing, access or resources prevent useful learning |
 | Reshape | A different segment, offer or delivery model changes the premise |
-| Test | A bounded observation could resolve a consequential uncertainty |
+| Test | A bounded observation could resolve an uncertainty that affects the decision |
 | Build | The evidence and exposure justify the next delivery commitment |
 | Scale | Acquisition, retention, delivery and funding evidence supports repeatability beyond founder-led exceptions |
 
@@ -66,7 +66,7 @@ Choose the next reversible commitment by both information value and downside.
 - Stop or park: name the work that ceases, any unavoidable carrying obligation, and the evidence or event that permits reconsideration.
 - Reshape: carry forward only evidence that remains relevant.
 - Status: these are reasoned recommendations, not numeric gates or promises.
-- Always state: the cost of being wrong and the observation that would change the recommendation.
+- Always state the cost of being wrong and the observation that would change the recommendation.
 
 ## Final business case
 Scale its detail to the decision. It may include segment and offer, evidence, alternatives, differentiation, pricing, distribution, operations, scenarios and learning milestones.

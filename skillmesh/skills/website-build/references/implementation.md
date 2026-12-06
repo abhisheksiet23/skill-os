@@ -9,7 +9,7 @@ Read the sections relevant to the change.
 - **Unverified:** evidence that is unavailable. It is not failed, and it is not passed by inference.
 
 ## Choose the simplest adequate foundation
-- Inspect first: existing architecture and deployment constraints.
+- Inspect existing architecture and deployment constraints first.
 - Rendering: marketing content generally needs readable, crawlable output and reliable navigation. Choose rendering deliberately.
 - CMS: add one when editing needs justify it, not automatically.
 - Existing stack: preserve the user's stack and provider when suitable. Verify changing framework or provider specifics in current official documentation when needed.
@@ -63,7 +63,7 @@ Before wiring a form:
 
 Copy:
 - Follow project terminology and approved copy.
-- Include consequential strings and state conditions in acceptance checks. Labels match actual actions. Shortening preserves validation rules, costs, commitment and supported recovery.
+- Include strings that define state or consequences and state conditions in acceptance checks. Labels match actual actions. Shortening preserves validation rules, costs, commitment and supported recovery.
 
 Security and abuse:
 - Validate at the trust boundary and use appropriate abuse protection.
@@ -100,7 +100,7 @@ Inspection:
 - Do not claim accessibility certification from an automated scan or a few manual checks.
 
 ## Performance and measurement
-- Control: image dimensions and formats, fonts, script weight, third-party embeds and avoidable layout shifts.
+- Control image dimensions and formats, fonts, script weight, third-party embeds and avoidable layout shifts.
 - Measurement: measure a representative candidate under recorded conditions. Explain the limits of synthetic results. Do not promise a universal score or field performance without field evidence.
 - Images: use responsive sources and purposeful crops. Preserve visual quality while controlling transfer size. Do not lazy-load the main above-the-fold image by default.
 - Constraints: check the site with representative mobile network and CPU constraints and reduced motion as tools permit. Record conditions and simulation limits. Visual ambition must work on mobile hardware and connections, not only a powerful desktop.

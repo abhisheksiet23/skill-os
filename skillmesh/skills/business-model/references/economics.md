@@ -33,7 +33,7 @@ When contribution per unit is stable and positive:
 
 ## Locate the binding constraint with a threshold
 Compare demand, profitable delivery capacity and cash-funded throughput in the same period.
-- Bound: the smallest feasible one constrains the plan. An average margin alone does not identify it.
+- The smallest feasible one constrains the plan. An average margin alone does not identify it.
 - Threshold: calculate the one that changes the recommendation, and the intervention that could move it.
 
 When maximum feasible throughput is below the break-even volume:
@@ -56,9 +56,9 @@ Each change below reaches break-even with other inputs fixed. They are alternati
 
 ## Check the decisive result independently
 - Reconcile: reach the result a second way. At capacity, 10,000 revenue - 4,000 delivery - 1,000 acquisition - 6,000 fixed = -1,000. `(10 * 500) - 6,000` should agree.
-- Not independent: a copied formula or a repeated rounded subtotal.
+- A copied formula or a repeated rounded subtotal is not an independent check.
 - Tool: use executable arithmetic when available.
-- Inspect: units and allocations as well as totals.
+- Inspect units and allocations as well as totals.
 - Unchanged model: check its arithmetic without recreating it.
 
 ## Check cash separately from profit
@@ -87,7 +87,7 @@ When offers are mixed:
 
 ## Recurring revenue
 For subscription or usage products:
-- Separate: acquisition, activation, retention, expansion, infrastructure and support.
+- Separate acquisition, activation, retention, expansion, infrastructure and support.
 - Retention: keep customer retention and revenue retention distinct.
 - Cohorts: compare them at comparable ages.
 - Lifetime value: make no long-run claim from an immature cohort or assumed churn.
@@ -99,6 +99,6 @@ For subscription or usage products:
 - Order: calculate the decision-sensitive drivers first.
 - Negative unit contribution: volume cannot fix it without a credible change in economics.
 - Working form: keep a compact input, formula and result table, or an executable model.
-- Beside inputs: units, periods, assumptions and evidence status.
+- Beside each input, show units, periods, assumptions and evidence status.
 - Avoid arbitrary precision, hidden plug values and invented growth.
 - Missing data: show the conditional scenario and the observation that would narrow it.

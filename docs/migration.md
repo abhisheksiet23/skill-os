@@ -1,6 +1,6 @@
 # Install SkillMesh and retire replaced copies
 
-The plugin contains 23 independent skills and a bundled Serena stdio MCP connection. It does not replace TWG, document/media tools, Sites or system skills. [Code navigation setup and limits](serena.md) covers runtime preparation, project activation and fallback.
+The plugin contains the independent skills listed in [SKILLS.md](../SKILLS.md) and a bundled Serena stdio MCP connection. It does not replace TWG, document/media tools, Sites or system skills. [Code navigation setup and limits](serena.md) covers runtime preparation, project activation and fallback.
 
 ## Validate
 
@@ -36,7 +36,7 @@ Installation status is device-specific. If retaining a local record, use ignored
 
 ## What retirement means
 
-The twelve replaced `website*` and `app-*` folders are moved out of both user discovery roots (`~/.codex/skills` and `~/.agents/skills`) when present, using an explicit name list. Local modifications travel with those folders. Unrecognized identities or linked resources stop automatic retirement for manual inspection.
+The twelve earlier website and app folders named in [LegacySkills.psm1](../scripts/LegacySkills.psm1) are moved out of both user discovery roots (`~/.codex/skills` and `~/.agents/skills`) when present, using an explicit name list. Local modifications travel with those folders. Unrecognized identities or linked resources stop automatic retirement for manual inspection.
 
 Backups are kept under `~/.codex/skillmesh-backups/<timestamp-id>/`, including any prior deployment source and marketplace file. The legacy folders are under `legacy/codex/` and `legacy/agents/`. Old source repositories, specialized toolkit tools, `.claude` installations, global instructions and project records are not removed.
 

@@ -3,9 +3,9 @@
 Answer three separate questions about a design:
 - Can a reader understand the proposed change?
 - Do its claims match the available system evidence?
-- Can its consequential guarantees be implemented and checked?
+- Can its important guarantees be implemented and checked?
 
-Use this for consequential technical designs, implementation plans or a requested standalone review.
+Use this for high-impact technical designs, implementation plans or a requested standalone review.
 - Choose the checks that can affect readiness.
 - Require no document template, full-codebase review or extra agent for a contained change.
 - Accept adequate project records from any author.
@@ -16,7 +16,7 @@ From the target and its linked baseline evidence, restate briefly the current sy
 - An explanation that sounds plausible but differs from the accepted intent is a finding.
 - Look for missing relationships and side effects, not only undefined terms.
 - Requirements known elsewhere in project records may reveal an omission. Do not supply them from memory and call the artifact ready.
-- When edits are authorized, put consequential clarification in the authoritative record or a link.
+- When edits are authorized, put any clarification the design depends on in the authoritative record or a link.
 - Ordinary engineering vocabulary needs no glossary.
 - Keep this comprehension check apart from verifying implementation claims. A clear document can still describe a nonexistent component or promise a guarantee the code does not provide.
 
@@ -29,7 +29,7 @@ Existing foundations:
 - Source inspection does not establish deployed behavior.
 
 Proposed proof:
-- For each important guarantee, identify the responsible boundary and an observable acceptance check. Include consequential failure and compatibility behavior.
+- For each important guarantee, identify the responsible boundary and an observable acceptance check. Include important failure and compatibility behavior.
 - Distinguish checks to run from executed proof.
 - Resolve expensive-to-reverse and cross-component decisions before dependent implementation.
 - Leave routine helper names and local code structure to the implementer.
@@ -49,7 +49,7 @@ Report findings:
 - Recheck affected fixes when warranted. Do not repeat full reviews to chase a zero-finding round or reopen settled preferences.
 
 ## Use independent reading when it changes confidence
-Use a fresh reviewer when authoring-context bias or a consequential handoff warrants it, and delegation is available and authorized.
+Use a fresh reviewer when authoring-context bias or a high-impact handoff warrants it, and delegation is available and authorized.
 - Pass absolute paths, the review scope and relevant project constraints. Leave out the authoring transcript, desired answers and suspected defects.
 - Use the native tool's no-history option. A new agent is not isolated by default.
 - A fresh context still shares the filesystem and project instructions. Do not retrieve memory or earlier chat to fill document gaps.

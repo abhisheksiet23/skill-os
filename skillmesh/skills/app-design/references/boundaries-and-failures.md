@@ -1,6 +1,6 @@
 # Assign and test cross-boundary guarantees
 
-Follow one consequential operation across the proposed boundaries and name the component responsible for each guarantee. Use the questions below where they could change the approach. They are not mandatory document sections.
+Follow one important operation across the proposed boundaries and name the component responsible for each guarantee. Use the questions below where they could change the approach. They are not mandatory document sections.
 
 ## Compare the smallest sufficient mechanisms
 - Keep only alternatives that could reasonably win under the actual constraints.
@@ -30,7 +30,7 @@ Contrast pair:
 - A direct synchronous call can suffice when failure may safely abort the operation and no accepted remote effect can be lost or repeated. Verify that premise before adding a worker.
 
 ## Data and external effects
-- Locate the authoritative writer and transaction boundary for each consequential state change.
+- Locate the authoritative writer and transaction boundary for each important state change.
 - Persistence and an external effect cannot commit atomically: explain the durable handoff, retry ownership and reconciliation.
 - A queue alone does not prevent lost work or duplicate effects.
 - Check crashes before and after commits, acknowledgements and remote calls.
@@ -44,7 +44,7 @@ Contrast pair:
 
 ### Concurrent and asynchronous state
 - Concurrent updates: decide which invariant needs locking, version checks, serialization or compensation.
-- Asynchronous flows, where consequential: define accepted versus completed, stale reads, event versioning, ordering needs, poison messages and replay behavior.
+- Asynchronous flows, where they matter: define accepted versus completed, stale reads, event versioning, ordering needs, poison messages and replay behavior.
 - Tie overload controls and retry limits to dependency capacity. Unlimited retries make outages worse.
 
 ## Trust and integration
@@ -54,7 +54,7 @@ Contrast pair:
 - Separate business audit records from diagnostic logs when auditability is required.
 
 External contracts:
-- Confirm the consequential parts: identifiers and stored values, auth, errors, limits, timeout semantics, compatibility.
+- Confirm the parts the design depends on: identifiers and stored values, auth, errors, limits, timeout semantics, compatibility.
 - Separate documented capability, observed behavior and assumptions.
 - Degrade gracefully only where the product permits. Otherwise make failure visible and recoverable.
 

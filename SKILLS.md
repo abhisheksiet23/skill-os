@@ -6,7 +6,8 @@ This is a human review aid, not a routing database. Each skill's description is 
 | --- | --- | --- |
 | [project-context](skillmesh/skills/project-context/SKILL.md) | Automatic project-owned context, continuation and session assessment | Adopted projects and handoffs; no global memory store or mandatory skill chain |
 | [project-manage](skillmesh/skills/project-manage/SKILL.md) | Outcome control, next-path planning, schedule/AI-tool-spend forecasts and corrective decisions | Tailored AI-led delivery or standalone project review; no simulated roles, routine approval loop or mandatory artifacts |
-| [code-navigation](skillmesh/skills/code-navigation/SKILL.md) | Definitions, references, implementations and code impact with semantic tools and search | Explicit current-project binding, source verification and fallback; no required provider or semantic editing |
+| [code-navigation](skillmesh/skills/code-navigation/SKILL.md) | Finding and reading the code a task needs and tracing impact | No required provider or semantic editing; savings are untested |
+| [business](skillmesh/skills/business/SKILL.md) | One view of a business idea or question: harm and money checks, a path to something real, pitfalls, and one document later app and website work can build on | New single skill, still being tried; overlaps the six business and research skills below |
 | [venture-investigate](skillmesh/skills/venture-investigate/SKILL.md) | Evidence-backed pursue, reshape, park or reject decision | Broad investigation; focused questions need less expertise |
 | [market-research](skillmesh/skills/market-research/SKILL.md) | Competitors, substitutes, buyer/market evidence and value curves | Advertised offers do not prove purchases or profitability |
 | [business-validate](skillmesh/skills/business-validate/SKILL.md) | Falsifiable, cheap customer/demand tests | Learning, not implied outreach or implementation |
@@ -25,9 +26,11 @@ This is a human review aid, not a routing database. Each skill's description is 
 | [app-design](skillmesh/skills/app-design/SKILL.md) | Separate technical design from use cases: architecture trade-offs, component ownership and cross-component guarantees | Standalone design/review or unresolved technical approach; no mandatory phase |
 | [app-prototype](skillmesh/skills/app-prototype/SKILL.md) | Inspectable application experience and states | Material UX; contained fixes use existing baseline |
 | [app-frontend](skillmesh/skills/app-frontend/SKILL.md) | Application UI implementation and integration | Real API when present; mocks only where useful |
-| [app-backend](skillmesh/skills/app-backend/SKILL.md) | Domain, API, data, migrations and integration | No frontend-first prerequisite |
+| [app-backend](skillmesh/skills/app-backend/SKILL.md) | Domain, API, data, migrations, integration and SQL scripts | No frontend-first prerequisite |
 | [app-qa](skillmesh/skills/app-qa/SKILL.md) | Behavioral QA, implementation review and operational risk assessment | Existing apps and review-only work supported |
 | [app-deliver](skillmesh/skills/app-deliver/SKILL.md) | Authorized software release and knowledge | Preparation and verified delivery are distinct |
+
+`business` and the six business and research skills below it are alternatives while `business` is being tried. `business` is the default. Use one of the six when the owner asks for its method, or when the business document already uses their nine-section layout. Their rules for `business.md` differ, so use one set for a given business document.
 
 Website expertise emphasizes marketing narrative and conversion; app expertise emphasizes workflows and domain behavior. An application-backed marketing journey may benefit from both for actual gaps. Business validation establishes demand evidence; website discovery establishes a credible site story. Neither automatically reruns the other.
 

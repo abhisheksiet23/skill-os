@@ -1,6 +1,6 @@
 ---
 name: business-pricing
-description: Develop and test pricing metrics, packaging and price hypotheses for products or services. Use for pricing decisions and weak willingness-to-pay evidence; distinguish provisional options from validated prices and avoid expanding into a full venture process.
+description: Develop and test pricing metrics, packaging and price hypotheses for products or services. Use for pricing decisions and weak willingness-to-pay evidence; distinguish provisional options from validated prices and avoid expanding into a full venture process. Use it when the owner asks for this method or the business document already uses its nine-section layout; otherwise prefer the `business` skill where installed.
 ---
 
 # Business Pricing
@@ -20,17 +20,20 @@ Produce a price and package hypothesis the owner can credibly test, or assess an
 3. Designing a test does not authorize outreach, publication, charges or commercial commitments.
 4. Imply no legal or tax certainty without applicable evidence.
 
+## Fit
+This skill answers one narrow business question. When the request covers the whole business (whether to pursue an idea, the full plan, or several of customers, price, model and tests together), say first, in one line, that broad business expertise fits better and name what it would add. Then give the narrow answer this skill can, labeled as narrow, unless the owner asks for the broader view instead.
+
 ## Establish the buying situation
 Before shaping options:
-- Establish: who pays, what valuable outcome they buy, the current alternative and spend, usage variability and delivery cost.
+- Establish who pays, what valuable outcome they buy, the current alternative and spend, usage variability and delivery cost.
 - Evidence: use what the project already has, including the current offer and known cost boundary.
-- Questions: ask only for consequential facts that are unavailable. Label provisional assumptions.
+- Questions: ask only for facts that could change the price or package and that are unavailable. Label provisional assumptions.
 - Investigation: pursue only unknowns that could change the package or its test.
 
 ## Design the options
 Decide five things separately: payer, purchased value, price metric, package and price level.
 - Options: compare only those credible for the buying situation, such as bounded engagements, usage, subscription, seats or outcomes.
-- Compare on: predictability, measurement clarity, incentives, customer risk and supplier capacity.
+- Compare them on predictability, measurement clarity, incentives, customer risk and supplier capacity.
 - Terms of offer: where relevant, define inclusions, exclusions, overages, retest and support, and renewal.
 - Anchor: use observed alternatives, buyer value and cost-to-serve. Neither copying competitor prices nor cost-plus is enough alone.
 - Cost checks: effort variability, onboarding, acquisition, idle capacity and repeat work.
@@ -73,8 +76,8 @@ When designing or assessing a test:
 - Evidence: test with recent spend, package choice and credible offers.
 - Strength: stated willingness to pay and survey techniques can inform hypotheses. Actual purchase and repeat behavior are stronger commercial evidence.
 - Before the test: define success and failure.
-- Include: relevant buyer eligibility, actual commitment and a delivery-cost guardrail.
-- Track: offer exposure and rejection reasons.
+- Include relevant buyer eligibility, actual commitment and a delivery-cost guardrail.
+- Track offer exposure and rejection reasons.
 - Low conversion: consider weak access, poor fit and unclear packaging as well as price.
 
 ## Report and stop
@@ -131,7 +134,7 @@ Write one business document, not a separate report for each question.
 | Why | Up to three reasons |
 | Against | The strongest case against, even when recommending a stop |
 | Would change if | The observation that would change the answer |
-| At risk | Time, money, obligations, and the loss limit with what counts toward it |
+| At risk | Time, money, obligations and the limit on the whole plan |
 | Cost if wrong | What is lost if the answer is wrong, and who bears it |
 | Stop | What ends or pauses the current step |
 | Unknown | Only what could change the answer |
@@ -160,7 +163,7 @@ Use these whoever writes the section. Add no second layout.
 | Bound | Time and cost |
 | Then | Action for each result |
 
-Anything unmet or unchecked that must be true before the owner offers, sells or delivers, including to prevent harm, is a step row at the earliest step it blocks. It is never only a note, risk or open item. Stages and added rules use the same table:
+When the test has stages or added rules, add one table:
 
 | Step | Limit | Pass | Fail | Inconclusive | Then |
 | --- | --- | --- | --- | --- | --- |
@@ -171,10 +174,10 @@ Anything unmet or unchecked that must be true before the owner offers, sells or 
 
 **Section 8, one list:**
 
-| Assumption or claim | Evidence tag, source and limit | If it fails | Resolving check |
-| --- | --- | --- | --- |
+| Assumption or claim | Evidence tag, source and limit | Finding type | If it fails | Resolving check |
+| --- | --- | --- | --- | --- |
 
-Say whether a risk is manageable.
+Finding type: contradiction, unsupported assumption, execution risk or preference, meaning a choice rather than a fault. Say whether a risk is manageable.
 
 ### Evidence tags
 | Tag | Meaning |
@@ -190,23 +193,22 @@ An owner's statement does not show how customers behave. Never present a guess a
 Calculated figures: mark them "calculated" and give them the evidence tag of their weakest input.
 
 ### Length and style
-- Limits: section 1, 250 words. Sections 2 to 8, 400 words each. Tables count.
-- May exceed a limit: warnings, stop conditions, the canvas and required records.
-- Before saving: count each section you changed and cut it to its limit.
+- Length: there is no fixed length. Keep each section as short as it can be while the owner can still act correctly.
+- Never drop a warning, stop condition, the canvas or a required record to make it shorter.
 - Order: main choice first, then only what changes the decision.
 - Calculations: show the deciding inputs and results in a table, each formula once.
 - Detailed calculations and extra examples: add them only when the owner asks.
 - Writing: fragments, lists and tables in plain words. A sentence only for cause, trade-off or warning.
 - Leave out introductions, recaps and method notes.
-- Table cell: one idea, 15 words at most.
+- Table cell: one short idea, with its qualification beside the claim.
 - A later-stage warning sits beside its stage.
 
 ### Chat reply
-After writing the document, reply in five short lines at most, one sentence each:
+After writing the document, reply briefly, normally one sentence for each line:
 - Changed: what is new or different, and where.
 - Answer: the current recommendation.
 - Decide: the one decision the owner must make now.
-- Watch: the most serious warning, only if one applies.
+- Watch: the most serious warning, only if one applies. Add any other warning about harm, law, contract or loss.
 - Not verified: the biggest gap.
 
 No tables, figures lists or reasons. The document holds them. Add the file path.
@@ -247,7 +249,7 @@ Then list the terms that apply from Check the commercial edges.
 - Value against the next best alternative: reference price, what you add or lack, effect, tag.
 - Features: leader drives the purchase, filler is nice to have, deal-killer reduces willingness to buy if bundled.
 
-### Always
+### Before you finish
 Stop at the requested decision.
 
 When demand evidence is missing or the economics are uncertain:

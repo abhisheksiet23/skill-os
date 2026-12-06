@@ -8,11 +8,11 @@ The [opportunity roadmap](opportunity-roadmap.md) owns live work, including the 
 
 ## Shared product baseline
 
-The owner sets direction and scope. Codex selects expertise and carries out authorized work. Application users and their project constraints supply real prototype needs; synthetic ER-1 performers do not stand in for natural use. Opportunities, candidates, decisions and observations are concepts in existing records, not new database entities or required document sets.
+The owner sets direction and scope. The agent selects expertise and carries out authorized work. Application users and their project constraints supply real prototype needs; synthetic ER-1 performers do not stand in for natural use. Opportunities, candidates, decisions and observations are concepts in existing records, not new database entities or required document sets.
 
 ### Shared rules
 
-- **R-01 Authority and ownership:** distinguish accepted decisions, recommendations, assumptions, implementation and proof. Completed historical authorizations are not reusable permission for future work. Record maintenance does not itself authorize skill changes, application changes, installation, publication, spending, commits or pushes; recover the current task's actual authority. Codex owns native orchestration; skills never invoke one another. Application evidence and personal content stay in the owning project; personal content is not disposable test data.
+- **R-01 Authority and ownership:** distinguish accepted decisions, recommendations, assumptions, implementation and proof. Completed historical authorizations are not reusable permission for future work. Record maintenance does not itself authorize skill changes, application changes, installation, publication, spending, commits or pushes; recover the current task's actual authority. The agent owns native orchestration; skills never invoke one another. Application evidence and personal content stay in the owning project; personal content is not disposable test data.
 - **R-02 Proportionate learning:** choose verify-first, direct-build/observe-later, ordinary-use observation or defer/reshape/stop according to the decision-driving uncertainty and investment. No fixed specialist chain or universal experiment gate. New ecosystem mechanisms still meet EVOLUTION's stronger evidence conditions; direct build retains R-05.
 - **R-03 Conditional suggestions:** start with the actual task and adequate accepted design. Consult the optional pattern reference only when it could change an unresolved choice. Suggestions supply conditions, limitations and alternatives, not an allowed-component list or mandatory catalog artifact.
 - **R-04 Task fit and compatibility:** preserve suitable existing components/conventions. For new UI without an adequate system, prefer a fitting established library; this does not authorize installation or framework migration. Reuse, compose, extend or create as needed while preserving accessibility and required behavior. Record consequential decisions in existing application artifacts.
@@ -24,7 +24,7 @@ The owner sets direction and scope. Codex selects expertise and carries out auth
 
 ### UC-01 Handle a product improvement opportunity
 
-**Actor/trigger:** owner or Codex receives an idea, preference, feedback or observed failure. **Precondition:** task authority and relevant accepted decisions are recoverable.
+**Actor/trigger:** owner or the agent receives an idea, preference, feedback or observed failure. **Precondition:** task authority and relevant accepted decisions are recoverable.
 
 1. Retrieve the supported need, adequate existing method and relevant source-bound evidence.
 2. Identify the intended outcome and uncertainty that could change the next investment.
@@ -37,7 +37,7 @@ The owner sets direction and scope. Codex selects expertise and carries out auth
 
 ### UC-02 Select a prototype interaction
 
-**Actor/trigger:** Codex faces a pattern choice in an authorized prototype task. **Precondition:** adequate behavior, task and project design constraints exist; unsupported behavior remains a gap.
+**Actor/trigger:** the agent faces a pattern choice in an authorized prototype task. **Precondition:** adequate behavior, task and project design constraints exist; unsupported behavior remains a gap.
 
 1. Recover the actor goal, realistic content/states, adequate accepted design and suitable existing components.
 2. Retrieve the owning suggestive reference only if an unresolved choice warrants it.

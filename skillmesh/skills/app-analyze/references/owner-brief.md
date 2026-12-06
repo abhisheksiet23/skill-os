@@ -1,6 +1,6 @@
 # Owner brief and decision register
 
-The owner reads this and acts on it. Keep it to about two pages.
+The owner reads this and acts on it. Aim for two pages or less. Never drop a decision, fact or warning to fit.
 - Write for a non-technical owner.
 - Evidence and rationale: findings. Flows and rules: specification.
 - Use the project's own names and any existing record that already holds an item.
@@ -14,7 +14,7 @@ The owner reads this and acts on it. Keep it to about two pages.
 ## Order
 1. **Outcome, measure, why now:** about five lines.
 2. **Decide now** and **Later:** the decision register as one table, sorted by rank.
-3. **Facts we need:** things only someone else can supply. A short table with an ID (F-1, F-2), a one-line gloss, who supplies it and needed-by.
+3. **Facts we need:** things only someone else can supply. A short table with an ID (N-1, N-2), a one-line gloss, who supplies it and needed-by. Keep the IDs a project already uses. When citing an ID from another record, such as `business.md`, name that record.
 4. **Release cut.**
 5. **Non-goals and decision-makers.**
 

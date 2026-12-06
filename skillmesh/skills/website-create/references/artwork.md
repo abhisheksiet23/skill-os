@@ -11,7 +11,7 @@ An image must communicate the intended idea and work in the actual page. Treat f
 ## Plan visual roles before generating assets
 Do this for a new site or material redesign, alongside the narrative.
 - Per slot: decide what the visitor should understand and whether the image is documentary or conceptual.
-- Record: page and section, source, style, mobile and desktop crop or composition, dimensions, accessibility treatment, rights and provenance, and status.
+- Record page and section, source, style, mobile and desktop crop or composition, dimensions, accessibility treatment, rights and provenance, and status.
 - Where: keep this in existing project records. Do not create a separate asset bureaucracy.
 - Effort: estimate unique artwork, reusable variants, production effort and external cost before expanding the family. Five delivery crops of one image are not five creative concepts.
 - Separation: keep source artwork apart from optimized delivery files so later responsive changes do not require recreating the concept.

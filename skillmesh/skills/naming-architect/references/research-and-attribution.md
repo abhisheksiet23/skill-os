@@ -9,7 +9,11 @@ This ledger preserves the recorded GitHub inspection of 2026-11-10; later editor
 | [fcoury/brand-naming-codex-skill](https://github.com/fcoury/brand-naming-codex-skill/blob/main/skills/brand-naming/SKILL.md) | [MIT](https://github.com/fcoury/brand-naming-codex-skill/blob/main/LICENSE) | Adapted a concise feature-to-benefit-to-aspiration prompt for creative directions. Did not adopt mandatory large candidate counts, anti-descriptive defaults or scoring. |
 | [coreyhaines31/makerskills: domain](https://github.com/coreyhaines31/makerskills/blob/main/skills/domain/SKILL.md) | [MIT](https://github.com/coreyhaines31/makerskills/blob/main/LICENSE) | Useful corroboration for budget/availability constraints, reserved-name handling and unknown errors. No text or code imported. Did not adopt its tool/account setup, purchase/negotiation sequence or universal .com preference. |
 
-Important disagreement: dbknv's [platform reference](https://github.com/dbknv/brand-name-generator-skill/blob/main/.claude/skills/name-availability-check/references/platforms.md) maps an RDAP 404 directly to available. This skill retains the stricter distinction between no registration record and confirmed registrability. A reserved, restricted, unsupported or failed lookup must not become an available verdict. The [IANA bootstrap](https://data.iana.org/rdap/dns.json) locates registry services; [ICANN's RDAP overview](https://www.icann.org/rdap) explains registration-data scope.
+Important disagreement: dbknv's [platform reference](https://github.com/dbknv/brand-name-generator-skill/blob/main/.claude/skills/name-availability-check/references/platforms.md) maps an RDAP 404 directly to available.
+
+- This skill retains the stricter distinction between no registration record and confirmed registrability.
+- A reserved, restricted, unsupported or failed lookup must not become an available verdict.
+- The [IANA bootstrap](https://data.iana.org/rdap/dns.json) locates registry services; [ICANN's RDAP overview](https://www.icann.org/rdap) explains registration-data scope.
 
 Public visibility and a catalog's license label alone do not establish reusable permissions. Inspect the actual repository and any file-specific terms before a later import. MIT notices below are retained for adapted contributions; preserve applicable notices with future copied code/text. No third-party executable was installed or vendored for this change.
 

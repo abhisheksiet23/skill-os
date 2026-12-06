@@ -27,7 +27,7 @@ For substantial tasks:
 8. Preserve important evidence, assumptions, uncertainties, constraints, and explicit user decisions in the working context or artifacts.
 9. Distinguish evidence from assumptions and recommendations from decisions.
 10. If a specialist exposes a missing evidence type or expertise need, treat that as a recommendation to the agent, not an instruction that must be followed.
-11. Codex owns orchestration. Skills may recommend named expertise with the gap and useful evidence, but must never invoke other skills. A user-requested fixed workflow is executed by the agent, not by skills calling skills.
+11. The agent owns orchestration. Skills may recommend named expertise with the gap and useful evidence, but must never invoke other skills. A user-requested fixed workflow is executed by the agent, not by skills calling skills.
 12. When several skills contribute, synthesize them into one coherent result rather than returning disconnected mini-reports.
 13. Stop when further skill usage is unlikely to materially change the answer, decision, artifact, or risk assessment.
 14. Involve the user when progress depends on a genuine preference, unavailable data, or a material scope decision.

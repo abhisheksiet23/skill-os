@@ -1,6 +1,6 @@
 ---
 name: business-model
-description: Assess how a business creates, delivers and captures value, including delivery capacity, unit economics, acquisition, cash timing and growth scenarios. Use for viability and operating-model questions; skip claiming demand or investment readiness from spreadsheets alone.
+description: Assess how a business creates, delivers and captures value, including delivery capacity, unit economics, acquisition, cash timing and growth scenarios. Use for viability and operating-model questions; skip claiming demand or investment readiness from spreadsheets alone. Use it when the owner asks for this method or the business document already uses its nine-section layout; otherwise prefer the `business` skill where installed.
 ---
 
 # Business Model
@@ -20,10 +20,13 @@ Determine whether the proposed business can deliver its offer, earn an adequate 
 4. Early paid work does not establish repeatable acquisition, retention or product-market fit.
 5. Keep business economics separate from project commitments, and label simulated cases.
 
+## Fit
+This skill answers one narrow business question. When the request covers the whole business (whether to pursue an idea, the full plan, or several of customers, price, model and tests together), say first, in one line, that broad business expertise fits better and name what it would add. Then give the narrow answer this skill can, labeled as narrow, unless the owner asks for the broader view instead.
+
 ## Establish the question
 Before modelling:
-- Owner's decision: establish it as sustainable income, operating change, growth investment or venture-scale potential.
-- Start from: customer, offer, payer, delivery process, pricing hypothesis and actual constraints.
+- Establish whether the owner's decision concerns sustainable income, operating change, growth investment or venture-scale potential.
+- Start from the customer, offer, payer, delivery process, pricing hypothesis and actual constraints.
 - Evidence: accept what exists. Require no earlier skill run.
 - Unit and period: choose both.
 - Key unknown: identify which one can change viability before building a large model.
@@ -32,7 +35,7 @@ Before modelling:
 - Order: calculate the binding driver first. Expand the model only if another driver can change viability.
 - Reuse: take existing inputs with their units and dates. Do not rebuild a full spreadsheet.
 - Averages: keep realized price, volume and mix separate, so discounts or a changing customer mix stay visible.
-- Trace: acquisition channel and sales effort, conversion, onboarding, delivery, support and rework, repeat purchase or retention, cash collection.
+- Trace acquisition channel and sales effort, conversion, onboarding, delivery, support and rework, repeat purchase or retention, cash collection.
 - Costs: separate variable delivery, acquisition, fixed costs and founder time.
 - Counting: count each cost once.
 - Founder labor: unpaid time still has an economic cost.
@@ -56,7 +59,7 @@ Check operational capacity as well as revenue.
 - Cash cycle: account for the sales cycle and working capital.
 - Dependencies: account for the reliability of suppliers and channels.
 - Growth: if it exceeds delivery capacity or cash, the plan is not executable.
-- Defensibility, distribution and expansion: assess them only as far as they change the requested decision.
+- Assess defensibility, distribution and expansion only as far as they change the requested decision.
 - Ambition: distinguish sustainable small-business economics from venture-scale return potential.
 
 ## Report and stop
@@ -113,7 +116,7 @@ Write one business document, not a separate report for each question.
 | Why | Up to three reasons |
 | Against | The strongest case against, even when recommending a stop |
 | Would change if | The observation that would change the answer |
-| At risk | Time, money, obligations, and the loss limit with what counts toward it |
+| At risk | Time, money, obligations and the limit on the whole plan |
 | Cost if wrong | What is lost if the answer is wrong, and who bears it |
 | Stop | What ends or pauses the current step |
 | Unknown | Only what could change the answer |
@@ -142,7 +145,7 @@ Use these whoever writes the section. Add no second layout.
 | Bound | Time and cost |
 | Then | Action for each result |
 
-Anything unmet or unchecked that must be true before the owner offers, sells or delivers, including to prevent harm, is a step row at the earliest step it blocks. It is never only a note, risk or open item. Stages and added rules use the same table:
+When the test has stages or added rules, add one table:
 
 | Step | Limit | Pass | Fail | Inconclusive | Then |
 | --- | --- | --- | --- | --- | --- |
@@ -153,10 +156,10 @@ Anything unmet or unchecked that must be true before the owner offers, sells or 
 
 **Section 8, one list:**
 
-| Assumption or claim | Evidence tag, source and limit | If it fails | Resolving check |
-| --- | --- | --- | --- |
+| Assumption or claim | Evidence tag, source and limit | Finding type | If it fails | Resolving check |
+| --- | --- | --- | --- | --- |
 
-Say whether a risk is manageable.
+Finding type: contradiction, unsupported assumption, execution risk or preference, meaning a choice rather than a fault. Say whether a risk is manageable.
 
 ### Evidence tags
 | Tag | Meaning |
@@ -172,23 +175,22 @@ An owner's statement does not show how customers behave. Never present a guess a
 Calculated figures: mark them "calculated" and give them the evidence tag of their weakest input.
 
 ### Length and style
-- Limits: section 1, 250 words. Sections 2 to 8, 400 words each. Tables count.
-- May exceed a limit: warnings, stop conditions, the canvas and required records.
-- Before saving: count each section you changed and cut it to its limit.
+- Length: there is no fixed length. Keep each section as short as it can be while the owner can still act correctly.
+- Never drop a warning, stop condition, the canvas or a required record to make it shorter.
 - Order: main choice first, then only what changes the decision.
 - Calculations: show the deciding inputs and results in a table, each formula once.
 - Detailed calculations and extra examples: add them only when the owner asks.
 - Writing: fragments, lists and tables in plain words. A sentence only for cause, trade-off or warning.
 - Leave out introductions, recaps and method notes.
-- Table cell: one idea, 15 words at most.
+- Table cell: one short idea, with its qualification beside the claim.
 - A later-stage warning sits beside its stage.
 
 ### Chat reply
-After writing the document, reply in five short lines at most, one sentence each:
+After writing the document, reply briefly, normally one sentence for each line:
 - Changed: what is new or different, and where.
 - Answer: the current recommendation.
 - Decide: the one decision the owner must make now.
-- Watch: the most serious warning, only if one applies.
+- Watch: the most serious warning, only if one applies. Add any other warning about harm, law, contract or loss.
 - Not verified: the biggest gap.
 
 No tables, figures lists or reasons. The document holds them. Add the file path.
@@ -225,7 +227,7 @@ State shared assumptions once above the table. Link a working model for longer c
 
 **What reverses the verdict:** put the observation in section 1. Put any proposed threshold in section 2.
 
-### Always
+### Before you finish
 Stop at the requested viability boundary.
 
 When a concrete uncertainty needs pricing, demand-validation or skeptical-review expertise:

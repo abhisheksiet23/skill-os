@@ -38,7 +38,7 @@ Order recommendations by consequence.
 3. Inaccurate third-party descriptions, corrected at their source.
 4. Content gaps. Record them as later content work.
 
-Separate reversible changes from consequential ones, and say which need owner authority.
+Separate reversible changes from hard-to-reverse or high-impact ones, and say which need owner authority.
 
 ## Limits
 - Tools unavailable: the check is unverified, not failed.

@@ -1,6 +1,6 @@
 ---
 name: market-research
-description: Research competitors, substitutes, buyer behavior and reachable market evidence for a business decision. Use for competitive landscapes, market questions or value-curve analysis; skip automatic pricing design, financial modelling and full venture investigations.
+description: Research competitors, substitutes, buyer behavior and reachable market evidence for a business decision. Use for competitive landscapes, market questions or value-curve analysis; skip automatic pricing design, financial modelling and full venture investigations. Use it when the owner asks for this method or the business document already uses its nine-section layout; otherwise prefer the `business` skill where installed.
 ---
 
 # Market Research
@@ -19,9 +19,12 @@ Answer a business decision with a defensible view of the alternatives buyers can
 4. Never fabricate findings.
 5. Stay within the request. Add no pricing design, financial model or full venture investigation automatically.
 
+## Fit
+This skill answers one narrow business question. When the request covers the whole business (whether to pursue an idea, the full plan, or several of customers, price, model and tests together), say first, in one line, that broad business expertise fits better and name what it would add. Then give the narrow answer this skill can, labeled as narrow, unless the owner asks for the broader view instead.
+
 ## Frame the question
 Before researching:
-- Define: the decision, segment, geography and relevant time frame.
+- Define the decision, segment, geography and relevant time frame.
 - Supplied evidence: inspect it first. Identify which claims need current verification.
 - Focus: keep a focused competitor request focused, even when other business questions exist.
 
@@ -32,12 +35,12 @@ Before researching:
 - Cover what customers actually use: direct competitors, adjacent offers, in-house work, freelancers, free tools and doing nothing.
 - Compare: use the job and buying situation, not feature counts alone.
 - Buyers: separate user from payer.
-- Also identify: switching costs and channels.
+- Also identify switching costs and channels.
 
 ## Establish what each source can support
 - Sources: use current primary sources where possible.
-- Consequential claims: triangulate them.
-- Record: source and date, offer scope, qualifications and uncertainty.
+- Claims the decision depends on: triangulate them.
+- Record source and date, offer scope, qualifications and uncertainty.
 - Repeats: several sites repeating one estimate are one underlying source, not independent support.
 - Vendor page: it establishes the advertised offer. It does not establish effectiveness, market share, revenue or profitability.
 - Unlike prices: units, service boundaries, regions or commitments may differ. Show the normalization, or leave the offers explicitly incomparable.
@@ -110,7 +113,7 @@ Write one business document, not a separate report for each question.
 | Why | Up to three reasons |
 | Against | The strongest case against, even when recommending a stop |
 | Would change if | The observation that would change the answer |
-| At risk | Time, money, obligations, and the loss limit with what counts toward it |
+| At risk | Time, money, obligations and the limit on the whole plan |
 | Cost if wrong | What is lost if the answer is wrong, and who bears it |
 | Stop | What ends or pauses the current step |
 | Unknown | Only what could change the answer |
@@ -139,7 +142,7 @@ Use these whoever writes the section. Add no second layout.
 | Bound | Time and cost |
 | Then | Action for each result |
 
-Anything unmet or unchecked that must be true before the owner offers, sells or delivers, including to prevent harm, is a step row at the earliest step it blocks. It is never only a note, risk or open item. Stages and added rules use the same table:
+When the test has stages or added rules, add one table:
 
 | Step | Limit | Pass | Fail | Inconclusive | Then |
 | --- | --- | --- | --- | --- | --- |
@@ -155,10 +158,10 @@ Anything unmet or unchecked that must be true before the owner offers, sells or 
 
 **Section 8, one list:**
 
-| Assumption or claim | Evidence tag, source and limit | If it fails | Resolving check |
-| --- | --- | --- | --- |
+| Assumption or claim | Evidence tag, source and limit | Finding type | If it fails | Resolving check |
+| --- | --- | --- | --- | --- |
 
-Say whether a risk is manageable.
+Finding type: contradiction, unsupported assumption, execution risk or preference, meaning a choice rather than a fault. Say whether a risk is manageable.
 
 ### Evidence tags
 | Tag | Meaning |
@@ -174,23 +177,22 @@ An owner's statement does not show how customers behave. Never present a guess a
 Calculated figures: mark them "calculated" and give them the evidence tag of their weakest input.
 
 ### Length and style
-- Limits: section 1, 250 words. Sections 2 to 8, 400 words each. Tables count.
-- May exceed a limit: warnings, stop conditions, the canvas and required records.
-- Before saving: count each section you changed and cut it to its limit.
+- Length: there is no fixed length. Keep each section as short as it can be while the owner can still act correctly.
+- Never drop a warning, stop condition, the canvas or a required record to make it shorter.
 - Order: main choice first, then only what changes the decision.
 - Calculations: show the deciding inputs and results in a table, each formula once.
 - Detailed calculations and extra examples: add them only when the owner asks.
 - Writing: fragments, lists and tables in plain words. A sentence only for cause, trade-off or warning.
 - Leave out introductions, recaps and method notes.
-- Table cell: one idea, 15 words at most.
+- Table cell: one short idea, with its qualification beside the claim.
 - A later-stage warning sits beside its stage.
 
 ### Chat reply
-After writing the document, reply in five short lines at most, one sentence each:
+After writing the document, reply briefly, normally one sentence for each line:
 - Changed: what is new or different, and where.
 - Answer: the current recommendation.
 - Decide: the one decision the owner must make now.
-- Watch: the most serious warning, only if one applies.
+- Watch: the most serious warning, only if one applies. Add any other warning about harm, law, contract or loss.
 - Not verified: the biggest gap.
 
 No tables, figures lists or reasons. The document holds them. Add the file path.
@@ -217,7 +219,7 @@ A difference without proof stays a hypothesis.
 
 **Section 8:** add decisive unknowns to the shared list. The resolving check names the next research step and what it changes.
 
-### Always
+### Before you finish
 Stop when the decision-relevant alternatives and uncertainties are covered.
 
 When sources are unavailable, report the gap and a bounded research plan.

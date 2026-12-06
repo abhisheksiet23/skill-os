@@ -15,7 +15,7 @@ python -m unittest discover -s tests -v
 
 For local plugin installation, follow [migration.md](migration.md). The existing installer targets Windows and requires PowerShell 7, RTK, Codex CLI and the installed system plugin-creator helpers. Cloning alone does not install the plugin. Do not assume that installer works unchanged on macOS or Linux.
 
-Use a branch for changes, push it, and review/merge through GitHub. On other devices, update a clean checkout with `git pull --ff-only`; commit or stash local changes before switching branches. Refresh the locally installed plugin after pulling skill changes.
+Work on `main` only, and commit or push only when the owner asks. On other devices, update a clean checkout with `git pull --ff-only`; commit or stash local changes first. Refresh the locally installed plugin after pulling skill changes.
 
 ## Codex cloud
 
@@ -23,7 +23,7 @@ Use a branch for changes, push it, and review/merge through GitHub. On other dev
 2. Allow access to the private `skill-os` repository and create an environment for it.
 3. Select manual setup and use `python3 scripts/setup_cloud.py` as both the setup and maintenance script. It creates ignored relative links under `.agents/skills/` to the source folders, without copying or overwriting existing skills. Use Python 3.10+ for the two portable checks above. No package installation or secrets are needed for those checks. Do not run the Windows plugin migration installer as a cloud setup script.
 4. Select the environment and request a repository change. Ask Codex to read `AGENTS.md`, inspect `SKILLS.md`, and open only the relevant skill source files.
-5. Review the resulting diff and checks, then open and merge a pull request. Pull the merged changes on your other devices.
+5. Review the resulting diff and checks, then apply the change to `main`. If the cloud tool can deliver only a pull request, merge it into `main` and delete its branch, with the owner's approval. Pull the changes on your other devices.
 
 Example task:
 

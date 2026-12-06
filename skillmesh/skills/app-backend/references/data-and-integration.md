@@ -14,7 +14,13 @@ State the business condition that must remain true, identify every writer capabl
 | A preview cannot commit its proposed business change or trigger that change's external effects | Separate evaluation from the mutation boundary; Apply rechecks current permission, record version and relevant constraints atomically where required. | Compare/revise/cancel leave business records and effect recipients unchanged; change availability or authority after preview and verify Apply cannot silently use stale permission or validity. |
 | A permitted draft can remain incomplete without becoming a finalized action | Distinct draft/finalization contracts with authorized persistence, explicit missing-value semantics, concurrency checks and authoritative final validation. | Save and reload incomplete permitted values, including legitimate zero; deny unauthorized resume, reject conflicting overwrite and block finalization with missing evidence without emitting final-action effects. |
 
-For example, checking “remaining stock > 0” and then decrementing in a separate unguarded write passes sequential tests while two buyers can oversell the final unit. Enforce a conditional atomic update or an equivalent supported transaction/locking scheme, then synchronize competing requests at that boundary. Assert the invariant and the losing caller's contract, not a particular helper call. If a remote charge was already accepted, rolling back local rows is incomplete; retain enough durable identity to reconcile it. Recovery is not atomic rollback: define which intermediate states the product permits and prove reconciliation separately. Do not promise no partial external effects merely because recovery exists.
+For example, checking “remaining stock > 0” and then decrementing in a separate unguarded write passes sequential tests while two buyers can oversell the final unit.
+
+- Enforce a conditional atomic update or an equivalent supported transaction/locking scheme, then synchronize competing requests at that boundary.
+- Assert the invariant and the losing caller's contract, not a particular helper call.
+- If a remote charge was already accepted, rolling back local rows is incomplete; retain enough durable identity to reconcile it.
+- Recovery is not atomic rollback: define which intermediate states the product permits and prove reconciliation separately.
+- Do not promise no partial external effects merely because recovery exists.
 
 ## Define what a successful write means
 
@@ -22,7 +28,11 @@ Locate the authoritative server-side checks for permissions, record scope and ex
 
 For external operations, define the observable result and reconcile an uncertain outcome before retrying. Use idempotency or unique business keys when duplication could cause harm. Local transaction rollback cannot undo an effect another system has already accepted.
 
-Preview and draft support are conditional on the product contract, not default features. Define any allowed draft-specific effects separately from final-action effects; never treat saving incomplete work as approval. On resume or Apply, enforce current authority and relevant data/version constraints. Reuse existing state and persistence mechanisms; do not introduce a workflow engine or relax a genuine finalization invariant to accommodate unfinished input.
+Preview and draft support are conditional on the product contract, not default features.
+
+- Define any allowed draft-specific effects separately from final-action effects; never treat saving incomplete work as approval.
+- On resume or Apply, enforce current authority and relevant data/version constraints.
+- Reuse existing state and persistence mechanisms; do not introduce a workflow engine or relax a genuine finalization invariant to accommodate unfinished input.
 
 ## Evolve stored data and consumer contracts together
 
