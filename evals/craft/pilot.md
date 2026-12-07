@@ -50,4 +50,4 @@ Confirmed gaps: both B2 runs used offset paging and repeated a row after an inse
 
 Not confirmed: a U1-r2 "20 Nov" date discrepancy (the page arithmetic is correct; likely grader input). Two graders could not fully test keyboard paths. Grader and performer share a model family; two claims were spot-checked and held. No time or token totals were recorded.
 
-Response: [query and error contracts](../../skillmesh/skills/app-backend/references/query-and-error-contracts.md) and [visual direction](../../skillmesh/skills/app-prototype/references/visual-direction.md), drafted and not yet tested. Next: run B2, U1 and U2 on baseline and candidate, two runs each, and grade blind with `blind.py`.
+Response: [query and error contracts](../../skillmesh/skills/app-backend/references/query-and-error-contracts.md) and a visual direction reference (since merged into [visual system](../../skillmesh/skills/app-prototype/references/visual-system.md)), drafted and not yet tested. Next: run B2, U1 and U2 on baseline and candidate, two runs each, and grade blind with `blind.py`.
