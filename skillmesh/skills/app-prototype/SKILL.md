@@ -51,6 +51,12 @@ Direction:
 - Existing identity: keep it. Redesign only when authorized.
 - Reference products: study two or three products the audience already uses for the same job. Take the reason behind what works, not the look.
 - New direction: choose a reasoned starting point. Ask about preferences only when they materially change the outcome.
+- Layout or look still open, and the owner will judge it: show two or three real versions of the main screen instead of describing a direction. People choose more surely from what they can see.
+  - Do this on the representative path, before expanding. Give each version the same task and sample data and a clearly different direction.
+  - Check each for faults, then let the owner choose by eye. They may take the layout from one and the look from another.
+  - Restyle a chosen layout directly instead of generating it again.
+  - Build the versions with the cheapest separate calls available that can do them well, otherwise in the session.
+  - Skip this when a design system or direction is settled, or the design choice is delegated to you.
 - Fix concrete typography, spacing, color, surface, shape, icons, layout and interaction choices.
 - No existing design system or tokens, a new direction or a material visual change: read [visual system](references/visual-system.md) and [visual direction](references/visual-direction.md). Derive each token from the audience, the screen's job and its density, and record the reason. A look you did not choose is the default look.
 - Use mature controls where they represent difficult interactions accurately.

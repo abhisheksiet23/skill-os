@@ -47,7 +47,7 @@ These show reasoning. They are not palettes to reuse. A different product with a
 
 | Decision | Choice | Reason |
 | --- | --- | --- |
-| Surface | Warm paper tone, dark ink, large white sheets for each step | Friendly and calm; one step per screen keeps attention on the single decision |
+| Surface | Pale tinted ground, dark ink, large white sheets for each step | Friendly and calm; one step per screen keeps attention on the single decision |
 | Type | 16 px base, 20 and 28 px for step titles, 500 weight for labels | Legible without zoom at arm's length |
 | Accent | One saturated hue for the single primary action per screen | The user should never wonder which button continues |
 | Status | A full-width banner with an icon, a plain-language sentence and the next action | A conflict must say what is booked, that nothing was reserved, and what to do |
