@@ -6,6 +6,8 @@ No prior run scores, outputs or success claims are carried forward. Reusable tas
 
 ## Compare useful outcomes and total execution effort
 
+Start with the [cheap probe](cheap/README.md). The fuller method below is for questions it cannot answer, with the expected token cost agreed first.
+
 - Freeze the current and candidate source separately. Keep model/tools, task and authorized scope comparable; record material differences.
 - Give fresh performers only their variant, raw inputs and task. Exclude peer outputs, author conclusions and assessment keys. Shared host instructions/filesystem still limit isolation.
 - Execute the requested artifact where feasible. A written plan, mocked dependency, inspected screenshot and verified integration establish different things.

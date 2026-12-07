@@ -30,6 +30,12 @@ At every project session closeout, append a concise assessment in the mapped rec
 - If available, the project-context skill supplies the full rubric.
 
 Fresh reviewers receive only the target and selected evidence/constraints, without authoring history, speculative notes or session assessments. Use a no-history reviewer when available; ordinary rereads are not independent. A fresh conversation still shares filesystem/project instructions unless separately restricted. Skip broad context recovery during an explicitly bounded independent review.
+
+**Spend tokens deliberately.** Every step re-reads the whole conversation.
+- At a milestone in a long session, save where you are and suggest a fresh one.
+- Read headings or the relevant section before a whole file.
+- Run related checks as one command.
+- Delegate only when the work saved clearly exceeds the helper's startup cost, and have workers report once.
 ```
 
 If ongoing project control is also adopted, add its real sources to the map and adapt this instruction within existing authorization:

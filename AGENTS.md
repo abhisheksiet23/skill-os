@@ -126,3 +126,9 @@ Adapt to adequate existing project records. Company facts, decisions and impleme
 Run application work in the application's own directory. Keep its prototypes, scripts, reference extractions and temporary build/review artifacts there as well; do not stage them inside skill-os. Only reusable skill authoring and isolated skill evaluations belong in this repository.
 
 For substantive changes use representative before/after evals. Metadata checks and simulated test artifacts are not live behavioral passes. Report unavailable metrics as unknown.
+
+**Test cheap first** (owner decision, 2026-12-07: full agent tests used up a five-hour allowance in about 45 minutes).
+- Start with [the cheap probe](evals/cheap/README.md): one bare model call per build, script checks for facts, the owner's eyes for looks.
+- Use full agent builds or model graders only when the question needs multi-step work, tool use or skill selection and the answer would change a decision. State the expected token cost and get the owner's yes first.
+- Before any run, show that the current version can fail the case. If it cannot, make the case harder instead of running it.
+- Report consumption from run logs: new input, cached re-reads and output. A worker's final context size is not its consumption.
