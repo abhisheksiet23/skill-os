@@ -9,9 +9,16 @@ Use the assessment to find failures in continuity and upkeep that should change 
 
 ## Score observations, not intentions
 
-Score each factor **0** for an observed failure, **1** for partial success or a material gap, **2** for evidenced success. Use **unknown** when the factor could apply but was not observed, and **N/A** with a reason when not exercised. Do not average away a serious failure or turn unknown/N/A into zero or a pass. Self-assessment is labeled as such; user feedback and independent checks remain distinct.
+Score each factor **0** for an observed failure, **1** for partial success or a material gap, **2** for evidenced success.
 
-In a maintenance-only closeout, continuity is **unknown** until a separate resumption or recipient actually recovers the maintained state. Writing or rereading the checkpoint and reconstructing the fixture's prior input are not that observation. In an actual resumed session, identify the records and decisions recovered; scope the score to that recovery, not the next unobserved handoff.
+- Use **unknown** when the factor could apply but was not observed, and **N/A** with a reason when not exercised.
+- Do not average away a serious failure or turn unknown/N/A into zero or a pass.
+- Self-assessment is labeled as such; user feedback and independent checks remain distinct.
+
+In a maintenance-only closeout, continuity is **unknown** until a separate resumption or recipient actually recovers the maintained state.
+
+- Writing or rereading the checkpoint and reconstructing the session's prior input are not that observation.
+- In an actual resumed session, identify the records and decisions recovered; scope the score to that recovery, not the next unobserved handoff.
 
 ## Check the six factors
 
@@ -24,7 +31,10 @@ In a maintenance-only closeout, continuity is **unknown** until a separate resum
 | Project/workstream separation | Actual updates preserved the right project identity, branch/task state and unrelated records | Foreign defaults, overwritten concurrent state or unscoped retrieval |
 | Review independence | A completed reviewer used verified no-history dispatch and the selected evidence; known limits are recorded | Authoring history or answers supplied; a timeout/reread called independent review |
 
-For review independence, score 2 only for the observed conversation/evidence boundary, never as proof of filesystem or memory isolation. If no independent review was attempted, use N/A. A fresh reviewer returning zero findings is not itself an isolation test.
+For review independence, score 2 only for the observed conversation/evidence boundary, never as proof of filesystem or memory isolation.
+
+- If no independent review was attempted, use N/A.
+- A fresh reviewer returning zero findings is not itself an isolation test.
 
 ## Explain measurements and use the result
 

@@ -1,8 +1,9 @@
 # Owner brief and decision register
 
-The owner reads this and acts on it. Aim for two pages or less. Never drop a decision, fact or warning to fit.
+**The owner reads this and acts on it, often in a hurry.** Aim for two pages or less, opening with a part that stands on its own. Never drop a decision, fact or warning to fit.
+
 - Write for a non-technical owner.
-- Evidence and rationale: findings. Flows and rules: specification.
+- Put evidence and rationale in the findings, and flows and rules in the specification.
 - Use the project's own names and any existing record that already holds an item.
 
 ## Language
@@ -12,6 +13,7 @@ The owner reads this and acts on it. Aim for two pages or less. Never drop a dec
 - Keep each table cell to one sentence. Move detail to the findings.
 
 ## Order
+0. **At a glance:** about 100 words. The need as you understand it, the decisions needed now (by reference, a few words each), what is blocked without them, and the assumption you most want challenged. A legal, privacy, safety or money warning appears here, not only in a table.
 1. **Outcome, measure, why now:** about five lines.
 2. **Decide now** and **Later:** the decision register as one table, sorted by rank.
 3. **Facts we need:** things only someone else can supply. A short table with an ID (N-1, N-2), a one-line gloss, who supplies it and needed-by. Keep the IDs a project already uses. When citing an ID from another record, such as `business.md`, name that record.
@@ -22,7 +24,7 @@ Rules for the register table:
 - Decide now: every decision needed before design starts or blocking a Must flow. At most five, ranked.
 - Later: the rest.
 - A decision needed before design starts never sits under Later.
-- List no decision twice anywhere in the brief.
+- List no decision twice in the brief. The opening only points to it.
 
 ## Outcome, measure, why now
 - Outcome: the user or business problem in one sentence.
@@ -73,5 +75,7 @@ Defaults:
 Upkeep:
 - Confirmed decision: move it into its rule or flow. The row keeps its rationale and standing.
 - Unanswered past needed-by: send it to the named decider.
+
+Raising gaps:
 - Raise a gap only when plausible answers change behavior, cost or risk.
 - Group unrequested operations (archive, search, import/export) into one question.

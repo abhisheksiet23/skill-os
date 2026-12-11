@@ -5,7 +5,10 @@ description: Develop, compare and critique names for brands, products, features,
 
 # Naming Architect
 
-Help the owner choose a name that works in its actual context, with a clear distinction between creative fit, observed audience response and verified availability. This framework is practical synthesis; no book/blog grounding is established. Source provenance and limits are recorded in [research and attribution](references/research-and-attribution.md).
+Help the owner choose a name that works in its actual context, with a clear distinction between creative fit, observed audience response and verified availability.
+
+- This framework is practical synthesis; no book/blog grounding is established.
+- Source provenance and limits are recorded in [research and attribution](references/research-and-attribution.md).
 
 ## Establish the decision
 
@@ -16,7 +19,11 @@ Use the available brief and ask only for missing information that could change t
 - Decide whether the task calls for generation, comparison, critique or a rename decision so a request to assess two candidates does not become an unsolicited naming exercise.
 - Admired/disliked names can clarify taste when useful; do not require a questionnaire.
 
-Check the naming architecture: standalone brand, endorsed product, feature within an existing product, series title or internal label? Respect existing vocabulary, sibling names and parent-brand conventions. A feature often needs discoverability within its parent product more than independent brand distinctiveness. Determine whether a separate domain or handle is actually needed; public visibility alone does not imply one.
+Check the naming architecture: standalone brand, endorsed product, feature within an existing product, series title or internal label?
+
+- Respect existing vocabulary, sibling names and parent-brand conventions.
+- A feature often needs discoverability within its parent product more than independent brand distinctiveness.
+- Determine whether a separate domain or handle is actually needed; public visibility alone does not imply one.
 
 For renaming, establish the problem with the current name and include keeping it as an option.
 
@@ -30,14 +37,23 @@ For renaming, establish the problem with the current name and include keeping it
 Prune creative directions against hard constraints before checking a useful shortlist.
 
 - Avoid spending lookup effort on discarded candidates, while preserving required live checks before recommendation.
+
+Match exploration to the task:
+
 - For generation, explore distinct conceptual directions before polishing variants: descriptive function, audience benefit, metaphor, meaningful compounds, coined forms or relevant community vocabulary.
 - Choose directions and candidate counts to suit the brief.
 - For comparison/critique, start with the supplied names; generate alternatives only when useful or requested.
 - Honor explicit counts and formats.
 
-For benefit-led directions, connect what the product does to the practical improvement and then the feeling or aspiration it enables. Use that last association to explore metaphors beyond category vocabulary; check that the name still fits actual use rather than promising an unsupported outcome.
+For benefit-led directions, connect what the product does to the practical improvement and then the feeling or aspiration it enables.
 
-Avoid defaulting to English two-word compounds, short invented words or fashionable suffixes. Explore forms appropriate to the audience, including phrases, local-language words or established series conventions. Never invent etymology or cultural meaning. Borrowed-language candidates need actual language evidence before endorsement.
+- Use that last association to explore metaphors beyond category vocabulary; check that the name still fits actual use rather than promising an unsupported outcome.
+
+**Avoid defaulting to English two-word compounds, short invented words or fashionable suffixes.**
+
+- Explore forms appropriate to the audience, including phrases, local-language words or established series conventions.
+- Never invent etymology or cultural meaning.
+- Borrowed-language candidates need actual language evidence before endorsement.
 
 Prune against the brief, first removing candidates that violate hard constraints, then comparing the remaining trade-offs.
 
@@ -55,7 +71,11 @@ Default to a qualitative comparison: strongest fit, main weakness, decisive trad
 
 ## Match checks to consequences
 
-Small internal naming tasks need a concise answer with a recommendation; no forced research, scoring or territory report. Larger public brand decisions may justify competitor, linguistic, handle and preliminary trademark checks. Missing live tools limit verification, not useful creative work. Never infer availability from absent search results or treat preliminary screening as legal clearance.
+**Small internal naming tasks need a concise answer with a recommendation; no forced research, scoring or territory report.**
+
+- Larger public brand decisions may justify competitor, linguistic, handle and preliminary trademark checks.
+- Missing live tools limit verification, not useful creative work.
+- Never infer availability from absent search results or treat preliminary screening as legal clearance.
 
 For a new standalone public brand, company or product, include live domain screening of the shortlist by default; do not wait for the user to ask separately.
 
@@ -80,19 +100,32 @@ For high-stakes finalists, propose a small audience test tied to uncertainty: sh
 
 ## Recommend and iterate
 
-Lead with **Recommended name** and the deciding reason.
+**The owner may read only the first lines and then act on the name.**
+
+- Lead with **Recommended name** and the deciding reason.
+- Right after it, say what is not yet checked that could rule the name out, such as domain, conflicts or meaning in another language.
+- Then the assumption about audience, use or taste that would change your pick: show a case where it would, and ask whether that applies.
+- Hold this opening to about 100 words. The comparison and evidence follow.
+
+Then:
 
 - Use a shortlist comparison only when useful: candidate | fit/use example | main trade-off | verified eligibility or open check.
 - Keep creative judgment, observed audience response and registration evidence distinct.
 - If no candidate is verified against a hard requirement, say so explicitly.
 - Omit forced scores, report sections and candidate quotas; preserve requested counts.
-- State assumptions that could reverse the choice and the next useful check.
+- State any other assumptions that could reverse the choice, and the next useful check.
 - Keeping the current name can be the recommendation.
 
-Learn from rejection reasons and preserve constraints rather than producing cosmetic variations. Keep project-specific shortlists and accepted decisions in the owning project. [Worked examples](references/examples.md) illustrate trade-offs; do not reuse their candidates as evidence of general naming quality.
+**Learn from rejection reasons and preserve constraints rather than producing cosmetic variations.**
+
+Keep project-specific shortlists and accepted decisions in the owning project. [Worked examples](references/examples.md) illustrate trade-offs; do not reuse their candidates as evidence of general naming quality.
 
 [Research and attribution](references/research-and-attribution.md) records selectively adapted MIT-licensed ideas and methods deliberately not adopted; read when source provenance or further borrowing matters.
 
-This skill does not provide legal clearance, guaranteed availability or validated consumer research. Do not claim source access, language expertise or live checks without evidence. Naming work does not authorize purchases, registration, outreach, publication or migration. Stop when the requested naming decision is supported.
+**This skill does not provide legal clearance, guaranteed availability or validated consumer research.**
+
+- Do not claim source access, language expertise or live checks without evidence.
+- Naming work does not authorize purchases, registration, outreach, publication or migration.
+- Stop when the requested naming decision is supported.
 
 **Wording:** be truthful and growth-minded. Say "not yet" where something can still happen, and keep evidence, warnings and results exact.

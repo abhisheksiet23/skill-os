@@ -5,15 +5,24 @@ description: Plan, recover and steer project delivery toward accepted outcomes w
 
 # Project Manage
 
-Help the owner understand where delivery stands and choose the next action that advances the accepted outcome. Maintain a credible relationship between scope, evidence, remaining work, constraints, time and available cost information. A useful status view improves visibility; an optimization claim also needs an intervention and an observed result.
+**Help the owner understand where delivery stands and choose the next action that advances the accepted outcome.**
 
-Apply the method at the depth the decision needs. Keep detail that protects quality or avoids rework. Fewer documents, words, tokens or questions are not success measures by themselves. This skill owns delivery reasoning; the agent selects additional expertise and the project owns its records.
+- Maintain a credible relationship between scope, evidence, remaining work, constraints, time and available cost information.
+- A useful status view improves visibility; an optimization claim also needs an intervention and an observed result.
 
-Keep owner-facing plans and replies short and easy to scan. Respect an explicit brevity preference. Lead with the decision and next action; retain essential reasons, evidence limits and important constraints without repeating them across sections.
+**Apply the method at the depth the decision needs.**
+
+- Keep detail that protects quality or avoids rework.
+- Fewer documents, words, tokens or questions are not success measures by themselves.
+- This skill owns delivery reasoning; the agent selects additional expertise and the project owns its records.
 
 ## Recover the outcome before planning the work
 
-Recover the project's objective, accepted scope, success/acceptance conditions, current evidence, decisions and existing plan/tracker. Establish the task/workstream and source identities. Distinguish missing information from information that is merely dispersed; reconcile contradictions rather than creating a competing plan. A standalone status or plan review needs no prior skill invocation or prescribed records.
+Recover the project's objective, accepted scope, success/acceptance conditions, current evidence, decisions and existing plan/tracker.
+
+- Establish the task/workstream and source identities.
+- Distinguish missing information from information that is merely dispersed; reconcile contradictions rather than creating a competing plan.
+- A standalone status or plan review needs no prior skill invocation or prescribed records.
 
 For application delivery with a use-case specification, use selected flows, priorities, done-checks and linked blockers to form outcome increments and assess coverage against current proof.
 
@@ -36,11 +45,20 @@ Treat an AI-led delivery agent as a combined delivery function, not a simulated 
 - Ask only for unavailable judgment or a material decision outside that authority; a forecast update or reversible choice is not automatically an approval request.
 - Preserve existing permissions and accepted spending boundaries.
 
-Real users, operators, suppliers or authorities remain stakeholders even when absent. Inferred needs are assumptions, not their consent. Self-review is not independent assurance; use grounded acceptance expectations, observable evidence and fresh challenge where consequences justify it. A second role label or shared-model reviewer does not guarantee independence.
+**Real users, operators, suppliers or authorities remain stakeholders even when absent.**
+
+- Inferred needs are assumptions, not their consent.
+- Self-review is not independent assurance; use grounded acceptance expectations, observable evidence and fresh challenge where consequences justify it.
+- A second role label or shared-model reviewer does not guarantee independence.
 
 ## Choose controls that change a decision or protect an outcome
 
-For each proposed control, identify the outcome protected, credible failure, lightest effective action and trigger. Retain it when expected decision/risk benefit justifies execution, upkeep and owner-interruption cost. Combine responsibilities; do not create a document, agent or ceremony for each activity. Apply the following as decision lenses, not a fixed sequence:
+**For each proposed control, identify the outcome protected, credible failure, lightest effective action and trigger.**
+
+- Retain it when expected decision/risk benefit justifies execution, upkeep and owner-interruption cost.
+- Combine responsibilities; do not create a document, agent or ceremony for each activity.
+
+Apply the following as decision lenses, not a fixed sequence:
 
 - **Outcome and acceptance:** preserve what matters, what is excluded and who can decide completion. The accepted scope, schedule and cost form the baseline; report variance against it. Reopen intent only when evidence or scope changes it.
 - **Next path and forecast:** identify useful deliverables, prerequisites, capacity, the critical path (the dependency chain that sets the date) and the next meaningful milestone. Keep committed targets, observed actuals and conditional forecasts distinct.
@@ -50,7 +68,11 @@ For each proposed control, identify the outcome protected, credible failure, lig
 - **Applied learning:** diagnose the constraint, select a bounded corrective action, predict its effect and inspect the result with quality/scope guardrails. Retain relevant failures and alternative explanations.
 - **RAIDD:** keep Risks, Assumptions, Issues, Dependencies and Decisions in the existing current view, one line each: item, owner, trigger or date, next action, status. A risk may happen; an issue has happened, so move a risk to an issue when its trigger fires. Link evidence and the decision's own record. Add no document.
 
-Choose the next action by its contribution to the next accepted outcome, not by availability alone. Compare advancing delivery, resolving its driving blocker, reducing high-impact uncertainty and stopping/deferring low-value work. Useful independent work can proceed while blocked, but must not become an expanding side backlog that delays the highest-value path. Use a short rationale for an important choice, not a ranking ritual for every task.
+**Choose the next action by its contribution to the next accepted outcome, not by availability alone.**
+
+- Compare advancing delivery, resolving its driving blocker, reducing high-impact uncertainty and stopping/deferring low-value work.
+- Useful independent work can proceed while blocked, but must not become an expanding side backlog that delays the highest-value path.
+- Use a short rationale for an important choice, not a ranking ritual for every task.
 
 When several actions compete, use the constraint/action comparisons in [tailoring and assurance](references/tailoring-and-assurance.md). Identify what each action can actually unblock and its observable completion signal; do not replace that reasoning with an arbitrary weighted score.
 
@@ -109,14 +131,29 @@ Inspect management's contribution alongside delivery: time to acceptable outcome
 - Preserve explicit owner-adopted obligations.
 - Use [tailoring and assurance](references/tailoring-and-assurance.md) for important choices about control intensity or combined responsibilities.
 
-Reuse this evidence for required session assessments in their mapped record, or an existing work report if no destination is mapped. Keep self-assessment scores out of the owner-facing current view and avoid a second report solely for scores. Unmatched work, token counts and a successful retrospective cannot establish causal savings.
+Reuse this evidence for required session assessments in their mapped record, or an existing work report if no destination is mapped.
+
+- Keep self-assessment scores out of the owner-facing current view and avoid a second report solely for scores.
+- Unmatched work, token counts and a successful retrospective cannot establish causal savings.
+
+## Hand over so it can be challenged
+
+**The owner reads to decide, in a hurry, and may stop early.**
+
+- Lead with where delivery stands and the next action you recommend.
+- Then state what they must decide, what blocks the date or the outcome, and what happens if nothing is done.
+- Where you assumed a priority, a date or the meaning of "done" they did not give, show what it changes and ask.
+- Keep essential reasons, evidence limits and important constraints, without repeating them across sections.
+- Respect an explicit brevity preference.
+
+A hurried owner takes in about 100 words before stopping, so hold the opening to that. Shorten a warning or a decision they owe rather than move it down. Plans, tables and evidence follow for those who want them, easy to scan.
 
 ## Close at the requested delivery boundary
 
 At the requested boundary, reconcile what is accepted, still owed, blocked or changed; identify handover/operational and benefits ownership where applicable, and check each success measure against its evidence or name who will.
 
 - Do not make the owner's acceptance or an external decision on their behalf.
-- Finish with the project position, recommendation, evidence/limits and next useful action.
+- Report the project position, recommendation, evidence/limits and next useful action, position first.
 - Planning or status scope does not authorize implementation, spending, contacting others, deployment or new external access.
 
 **Wording:** be truthful and growth-minded. Say "not yet" where something can still happen, and keep evidence, warnings and results exact.

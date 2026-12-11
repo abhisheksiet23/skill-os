@@ -1,6 +1,9 @@
 # Review the candidate, not the intention
 
-Choose the lenses below from the requested scope. A useful review connects an observed page or journey state to a buyer consequence and a correction. It does not infer quality from a technology choice, checklist completion or the author's description.
+**Choose the lenses below from the requested scope.**
+
+- A useful review connects an observed page or journey state to a buyer consequence and a correction.
+- It does not infer quality from a technology choice, checklist completion or the author's description.
 
 ## Terms
 - **Frozen revision:** the exact, unchanging version that was reviewed.
@@ -18,7 +21,9 @@ Choose the lenses below from the requested scope. A useful review connects an ob
 - Choose representative routes, unusual content and interaction patterns, and all business-critical journeys.
 - Boundary: record the sampling boundary. A large site can be reviewed systematically without claiming every page was visually inspected.
 - Reuse: check whether existing evidence still applies to this candidate.
-- Shared changes: a shared typography, template, navigation or integration change can invalidate proof across routes. Use that dependency to choose rechecks. Do not re-review every page, and do not check only the edited route.
+- Shared changes: a shared typography, template, navigation or integration change can invalidate proof across routes.
+  - Use that dependency to choose rechecks.
+  - Do not re-review every page, and do not check only the edited route.
 
 Severity rules:
 - Explain consequence and scope.
@@ -28,8 +33,8 @@ Severity rules:
 
 ## Select entry pages by the task they must support
 - Sources: choose routes from known acquisition paths, supplied search and campaign data, and realistic buyer tasks. Without those, label plausible entry scenarios as assumptions.
-- Priority: a path where failure would lose a suitable buyer, mislead them or block access, plus any distinctive template or state risk.
-- Homepage tour: it alone can miss a visitor who lands directly on a service or case page.
+- Priority: prioritize a path where failure would lose a suitable buyer, mislead them or block access, plus any distinctive template or state risk.
+- Homepage tour: a homepage tour alone can miss a visitor who lands directly on a service or case page.
 
 | Plausible entry and task | Follow through | Serious failure to look for |
 | --- | --- | --- |
@@ -42,7 +47,9 @@ Using the table:
 - Use actual source evidence to choose among these examples. Do not manufacture every scenario.
 - Note which templates, routes and states the sample covers and what remains uninspected.
 - Extend when a shared issue or a different buying task exposes a new risk.
-- Prioritize findings by buyer consequence and reach. A misleading offer across a campaign journey can outweigh several isolated spacing defects. An inaccessible primary control can outweigh an otherwise polished mobile layout.
+- Prioritize findings by buyer consequence and reach.
+  - A misleading offer across a campaign journey can outweigh several isolated spacing defects.
+  - An inaccessible primary control can outweigh an otherwise polished mobile layout.
 - Keep visual and functional evidence separate even when both affect the same task.
 
 ## Review lenses

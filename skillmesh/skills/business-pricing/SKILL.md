@@ -21,7 +21,10 @@ Produce a price and package hypothesis the owner can credibly test, or assess an
 4. Imply no legal or tax certainty without applicable evidence.
 
 ## Fit
-This skill answers one narrow business question. When the request covers the whole business (whether to pursue an idea, the full plan, or several of customers, price, model and tests together), say first, in one line, that broad business expertise fits better and name what it would add. Then give the narrow answer this skill can, labeled as narrow, unless the owner asks for the broader view instead.
+**This skill answers one narrow business question.**
+
+- When the request covers the whole business (whether to pursue an idea, the full plan, or several of customers, price, model and tests together), say first, in one line, that broad business expertise fits better and name what it would add.
+- Then give the narrow answer this skill can, labeled as narrow, unless the owner asks for the broader view instead.
 
 ## Establish the buying situation
 Before shaping options:
@@ -53,7 +56,10 @@ Before recommending a package:
 - Reconcile: make the package table, invoice example, economics, table totals and narrative agree.
 - Basis: state one basis for shared costs, units, currency and tax treatment. Put exceptions beside the affected option.
 
-Worked example. These values are invented. Never reuse them as a recommended price.
+**Worked example.**
+
+These values are invented. Never reuse them as a recommended price.
+
 - Offer: 200 currency units a month includes 100 jobs, then 3 per extra job.
 - Costs: 0.8 variable cost per job and 30 account support cost.
 - At 80 jobs: bill 200. Contribution before acquisition and fixed costs is 106.
@@ -64,7 +70,7 @@ Worked example. These values are invented. Never reuse them as a recommended pri
 Check any edge that could break the option:
 - Units and limits: what counts as billable, resets or rollovers, usage limits and overage approval.
 - Scope: included support and rework, and exclusions.
-- Heavy usage matters: compare an explicit cap, paid overage and a larger package.
+- Where heavy usage matters: compare an explicit cap, paid overage and a larger package.
 - Nominally unlimited plan: it needs a defensible cost boundary.
 - Discounts: state basis, duration, renewal price and who may negotiate.
 - Discount effect: test against contribution and capacity. Include concessions such as extra scope or payment delay.
@@ -76,7 +82,7 @@ When designing or assessing a test:
 - Evidence: test with recent spend, package choice and credible offers.
 - Strength: stated willingness to pay and survey techniques can inform hypotheses. Actual purchase and repeat behavior are stronger commercial evidence.
 - Before the test: define success and failure.
-- Include relevant buyer eligibility, actual commitment and a delivery-cost guardrail.
+  - Include relevant buyer eligibility, actual commitment and a delivery-cost guardrail.
 - Track offer exposure and rejection reasons.
 - Low conversion: consider weak access, poor fit and unclear packaging as well as price.
 
@@ -204,14 +210,18 @@ Calculated figures: mark them "calculated" and give them the evidence tag of the
 - A later-stage warning sits beside its stage.
 
 ### Chat reply
-After writing the document, reply briefly, normally one sentence for each line:
-- Changed: what is new or different, and where.
+**The owner reads this in a hurry and may stop early.** Open every reply, with or without a document, with these lines: about 100 words, normally one sentence for each.
 - Answer: the current recommendation.
+- Check: the assumption, or your reading of their words, that would most change the answer, as a concrete case and a question.
 - Decide: the one decision the owner must make now.
 - Watch: the most serious warning, only if one applies. Add any other warning about harm, law, contract or loss.
 - Not verified: the biggest gap.
+- Changed: what is new or different, and where. Only when a document was written or revised.
 
-No tables, figures lists or reasons. The document holds them. Add the file path.
+Never drop a warning to meet the length.
+
+- After writing the document: add the file path and stop there. No tables, lists of figures or reasons; the document holds them.
+- Without a document (a short question, read-only or no write access): put the figures, test and reasons below those lines, each part starting with its answer.
 
 ### Your content
 **Section 6.** First line: **Recommended test**, the price and package to test and why. Mark each price approved or draft.

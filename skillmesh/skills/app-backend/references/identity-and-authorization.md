@@ -9,7 +9,9 @@ Use the same small permission structure for new account-based applications, incl
 
 ## Schema and responsibilities
 
-Settle the access structure before dependent implementation and keep design, database, backend, UI capability contracts and QA aligned. Use these logical relations in new applications; map equivalent framework entities rather than adding duplicate stores:
+Settle the access structure before dependent implementation and keep design, database, backend, UI capability contracts and QA aligned.
+
+Use these logical relations in new applications; map equivalent framework entities rather than adding duplicate stores:
 
 | Table | Responsibility and constraints |
 | --- | --- |
@@ -64,7 +66,9 @@ Define local login normalization and uniqueness separately from password/subject
 
 ## Local authentication now
 
-This section applies only when local passwords are offered, regardless of where authorization is enforced. An authorization-model exception does not waive credential security; an SSO-only app skips local password implementation and its checks.
+**This section applies only when local passwords are offered, regardless of where authorization is enforced.**
+
+- An authorization-model exception does not waive credential security; an SSO-only app skips local password implementation and its checks.
 
 Keep credential verification behind a small coherent boundary that returns the stable local user identity.
 
@@ -101,7 +105,12 @@ Keep business foreign keys and audit actors bound to `Users.Id`.
 
 ### Validate identity, then resolve local access
 
-Use standard OIDC/OAuth integration and maintained token-validation middleware. Validate signature/key trust, allowed algorithm, issuer, audience, token type and time claims for the appropriate token profile. An ID token is not a general-purpose API access token. Never accept one application's token at another merely because the signature is valid. Do not build the central authentication service speculatively now.
+**Use standard OIDC/OAuth integration and maintained token-validation middleware.**
+
+- Validate signature/key trust, allowed algorithm, issuer, audience, token type and time claims for the appropriate token profile.
+- An ID token is not a general-purpose API access token.
+- Never accept one application's token at another merely because the signature is valid.
+- Do not build the central authentication service speculatively now.
 
 After successful validation, resolve the trusted issuer/subject to the active user and run the same accepted authorization path as local login.
 
@@ -134,4 +143,6 @@ For external identity, prove valid linking, same subject under another issuer, w
 - A schema, synthetic policy example or token stub does not establish real issuer, cryptographic, database or application integration behavior.
 - Prepare migrations, required SQL and operator instructions where applicable; authoring does not authorize release compilation, packaging or applying schema.
 
-Primary guidance: [NIST core RBAC](https://csrc.nist.gov/projects/role-based-access-control/faqs), [OWASP authorization](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html), [password storage](https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html), [OpenID Connect stable identity](https://openid.net/specs/openid-connect-core-1_0.html), and [OWASP REST security](https://cheatsheetseries.owasp.org/cheatsheets/REST_Security_Cheat_Sheet.html). The chosen schema is an owner convention, not a universal standard; verify current guidance and selected libraries when implementing.
+Primary guidance: [NIST core RBAC](https://csrc.nist.gov/projects/role-based-access-control/faqs), [OWASP authorization](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html), [password storage](https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html), [OpenID Connect stable identity](https://openid.net/specs/openid-connect-core-1_0.html), and [OWASP REST security](https://cheatsheetseries.owasp.org/cheatsheets/REST_Security_Cheat_Sheet.html).
+
+- The chosen schema is an owner convention, not a universal standard; verify current guidance and selected libraries when implementing.

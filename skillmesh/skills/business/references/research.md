@@ -7,7 +7,9 @@ Answer a business decision with a defensible view of the alternatives buyers can
 ## What it writes
 This work goes in sections 3 and 4. It informs the section 8 conditions on what customers do instead and what shows they would switch.
 
-- **Section 3.** Open with the implication: what the findings mean for the decision. Then buyer, job and trigger. For each need, as a job, pain or gain, give its priority and why, the current way, the offer part that serves it, how it is known and how to check it by asking about past behavior.
+- **Section 3.** Open with the implication: what the findings mean for the decision.
+  - Then buyer, job and trigger.
+  - For each need, as a job, pain or gain, give its priority and why, the current way, the offer part that serves it, how it is known and how to check it by asking about past behavior.
 - **Section 4, alternatives.** For each, including doing nothing: price and unit, why buyers choose it, why not, and how that is known with source and date.
 - **Section 4, positioning.** The competing alternative, what is done differently, the value to the buyer, who cares most and the proof. A difference without proof stays a hypothesis.
 - **Section 8.** Add decisive unknowns, with the next research step and what it would change.

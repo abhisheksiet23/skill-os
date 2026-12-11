@@ -47,8 +47,8 @@ Choose the next reversible commitment by both information value and downside.
 
 ## When a hypothesis fails
 - Test or idea: use evidence to tell a bad test from an invalidated idea. Did qualified buyers encounter the offer? Could the method detect the intended behavior?
-- No excuse: another test possibly succeeding does not excuse an unfavorable result.
-- Premise: changing several assumptions at once does not repair a failed one.
+- No excuse: the possibility that another test would succeed does not excuse an unfavorable result.
+- Failed premise: changing several assumptions at once does not repair it.
 - Reshaped premise: state it separately and keep only evidence that still applies.
 
 ## Choose the recommendation
@@ -62,7 +62,6 @@ Choose the next reversible commitment by both information value and downside.
 | Build | The evidence and exposure justify the next delivery commitment |
 | Scale | Acquisition, retention, delivery and funding evidence supports repeatability beyond founder-led exceptions |
 
-- Park: state the condition for reopening.
 - Stop or park: name the work that ceases, any unavoidable carrying obligation, and the evidence or event that permits reconsideration.
 - Reshape: carry forward only evidence that remains relevant.
 - Status: these are reasoned recommendations, not numeric gates or promises.

@@ -5,7 +5,9 @@ description: Implement responsive marketing websites, content, forms and integra
 
 # Website Build
 
-Deliver a functioning marketing website whose implemented content, responsive composition and conversion behavior preserve the established direction. A successful build is one piece of evidence, not the delivered visitor outcome.
+Deliver a functioning marketing website whose implemented content, responsive composition and conversion behavior preserve the established direction.
+
+- A successful build is one piece of evidence, not the delivered visitor outcome.
 
 ## Terms
 - **Candidate:** the specific version of the site that is being built, reviewed or released.
@@ -52,8 +54,17 @@ Write source for an owner returning to code after six years.
 - Rendering: inspect affected pages at sizes that exercise actual breakpoints. Complete the important journeys, including failure and recovery.
 - Fix and retest: correct observed defects and retest the affected behavior. Keep unrelated valid evidence. Do not rerun everything reflexively.
 
-## Hand off
-- Lead with the visitor outcome and important choices. Follow with actual visual and functional proof and named gaps.
+## Hand over so it can be challenged
+
+**The reader is about to approve what visitors will see.** They will read in a hurry and may stop early.
+
+- Lead with the visitor outcome, the important choices and what is not yet proven or only simulated.
+- Where another reading of their words would change what visitors are told or can do, show it in a concrete case and ask.
+- Follow with actual visual and functional proof and named gaps.
+
+A hurried reader takes in about 100 words before stopping, so hold the opening to that. Shorten a warning or a decision they owe rather than move it down.
+
+## Record and close
 - Labels: use short, meaningful route and state labels. Link evidence. Do not narrate each check.
 - Records: record the candidate, configuration names, important routes, the crawler-policy decision, and real versus simulated integrations in existing records.
 - Publication: a preview or build does not authorize production publishing.

@@ -5,7 +5,10 @@ description: Develop real marketing copy, page narrative, art direction and a re
 
 # Website Create
 
-Create an inspectable design in which copy, imagery, composition and interaction tell the same company-specific story. The deliverable is a responsive prototype and a usable direction for implementation. It does not claim live delivery.
+**Create an inspectable design in which copy, imagery, composition and interaction tell the same company-specific story.**
+
+- The deliverable is a responsive prototype and a usable direction for implementation.
+- It does not claim live delivery.
 
 ## Terms
 - **Creative argument:** the company-specific story the site must make credible, plus the creative idea that expresses it.
@@ -21,7 +24,9 @@ Start here for any material design or redesign.
 - Identity: when no usable brand exists, or the owner authorizes change, read [identity](references/identity.md).
 - Uncertainty: resolve what would make the central story misleading. Missing testimonials alone do not block an honest design.
 - Pages: give each page a visitor question, message, proof and next step. Add its target queries, where known.
-- Claim sources: take promises, proof and prices from owner-confirmed facts, approved decisions and adequate evidence, including business findings. Provisional findings, such as price hypotheses and packaging, are not the firm's practice, so keep them out of page copy until approved. When a page lacks support for a claim, leave the claim out and record the gap. Do not invent it.
+- Claim sources: take promises, proof and prices from owner-confirmed facts, approved decisions and adequate evidence, including business findings.
+  - Provisional findings, such as price hypotheses and packaging, are not the firm's practice, so keep them out of page copy until approved.
+  - When a page lacks support for a claim, leave the claim out and record the gap. Do not invent it.
 - Order: draft the substantive argument and a creative idea before committing to layouts.
 - Method: use [creative practice](references/creative-practice.md) so narrative, visual expression and microcopy develop together through critique.
 - Comparison: the direction comparison and difficult-page test in creative practice resolve a material creative choice without building alternate whole sites.
@@ -51,8 +56,17 @@ Inspect the rendered result before presenting it.
 - Correction: fix generic expression, weak composition and interaction defects, then re-render the affected views.
 - Missing browser access: visual proof stays pending. A numerical self-score cannot replace inspection.
 
-## Present and hand off
-- Present the concrete revision, why its key choices support the buyer story, the actual review evidence and any important unresolved choices.
+## Hand over so it can be challenged
+
+**The reader is judging a direction their business will be seen through.** They will read in a hurry and may stop early.
+
+- Show the concrete revision first, with why its key choices support the buyer story.
+- Then the important unresolved choices, and any claim, audience or offer you assumed: show it on the page and ask.
+- Follow with the actual review evidence.
+
+A hurried reader takes in about 100 words before stopping, so hold the opening to that. Shorten a warning or a decision they owe rather than move it down.
+
+## Record and close
 - Form: keep explanatory artifacts scannable, with specific labels, short lists or a focused direction-comparison table. The rendered design and substantive copy remain the main result.
 - Reuse: reuse unchanged accepted direction and applicable review evidence. Check the views and journeys a revision can affect.
 - Save: store copy and assets, page titles and descriptions, target queries, tokens, responsive intent and prototype launch instructions using project conventions.

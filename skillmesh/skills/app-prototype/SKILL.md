@@ -5,14 +5,19 @@ description: Design and build an inspectable, high-fidelity software prototype w
 
 # App Prototype
 
-Answer the open UX questions of a software change with a realistic, clickable prototype that the owner can react to and the frontend implementer can build from, before production code exists. Cover every workflow in the agreed scope, starting with the one that carries the biggest UX risk. Inspect the result where it runs and hand over the prototype, its workflow coverage, what you observed and the design direction to keep. It proves the experience, not production behavior.
+Answer the open UX questions of a software change with a realistic, clickable prototype that the owner can react to and the frontend implementer can build from, before production code exists.
+
+- Cover every workflow in the agreed scope, starting with the one that carries the biggest UX risk.
+- Inspect the result where it runs and hand over the prototype, its workflow coverage, what you observed and the design direction to keep.
+- The prototype proves the experience, not production behavior.
 
 ## Terms
 - **Hardest decision:** the user decision most likely to be misunderstood or costly to get wrong.
 - **Representative path:** the smallest path through the journey that exposes the hardest decision. It is built first. It is not the finished prototype.
 - **Workflow:** one way an actor starts toward a goal and reaches an outcome, including its alternatives, failures and recovery.
 - **Coverage map:** the list of every in-scope workflow and branch, with what the prototype shows for each.
-- **Inspected:** run where the prototype runs (a browser for web, otherwise the simulator, emulator or device its format targets), exercised, and the actual output examined. A saved screenshot nobody examined, or source reading, is not inspection.
+- **Inspected:** run where the prototype runs (a browser for web, otherwise the simulator, emulator or device its format targets), exercised, and the actual output examined.
+  - A saved screenshot nobody examined, or source reading, is not inspection.
 - **Design artifacts:** the project's existing design records, such as design-system notes, tokens and handoff notes.
 - **Simulated:** data or an operation with no production backing.
 - **Job and journey:** what the user is trying to get done, and the stages they pass through to do it. Each carries an evidence label: owner-stated, observed or inferred.
@@ -58,7 +63,8 @@ Direction:
   - Build the versions with the cheapest separate calls available that can do them well, otherwise in the session.
   - Skip this when a design system or direction is settled, or the design choice is delegated to you.
 - Fix concrete typography, spacing, color, surface, shape, icons, layout and interaction choices.
-- No existing design system or tokens, a new direction or a material visual change: read [visual system](references/visual-system.md). Find the direction from the person, the moment and the shape of the work before choosing color and type.
+- No existing design system or tokens, a new direction or a material visual change: read [visual system](references/visual-system.md).
+  - Find the direction from the person, the moment and the shape of the work before choosing color and type.
 - Use mature controls where they represent difficult interactions accurately.
 
 ## Map the workflows
@@ -96,7 +102,7 @@ Inspect the project's component catalog, design-system guidance, tokens and repr
 - Review scope: build no review around component states that do not exist.
 - Data controls: sorting, filtering and paging need real behavior within the component's documented limits. A static table needs no grid dependency.
 - Uncertain pattern: when guidance could change an interaction-pattern choice, read [component selection](references/component-selection.md).
-- Its suggestions are hypotheses. They are not an allowed-component list and not a reason to reopen settled choices.
+- Component-selection suggestions are hypotheses. They are not an allowed-component list and not a reason to reopen settled choices.
 - No approval and no separate catalog artifact is required to reuse, compose, extend or create a component for task fit. Keep required behavior and accessibility.
 - A component catalog must not dictate a poor journey.
 - Reference unreadable: report the broken link and continue from the task and design evidence. Do not claim to have consulted it.
@@ -110,8 +116,12 @@ Build more than the happy screen.
 - Content integrity: content that carries authority, such as scripture, law, medicine or prices, comes from a named source or is plainly placeholder. A prototype must not lend credibility to invented material.
 - States: include realistic density and long content. Include permission, loading, empty, success, validation, error and recovery states that affect the journey.
 - Layouts: render narrow, intermediate and wide layouts appropriate to the product.
-- Exercise: run every Shown row, keyboard and focus, and recovery. When a failed or cancelled action could cost users work, exercise the highest-risk recovery path as an interaction. Show what remains available and what the user can do next.
-- Sequences: also combine actions where state can carry over. Examples: select then filter; cancel or fail then retry; undo then rerun; change an input after results; fail while earlier work exists. Check what is still selected, shown and claimed.
+- Exercise: run every Shown row, keyboard and focus, and recovery.
+  - When a failed or cancelled action could cost users work, exercise the highest-risk recovery path as an interaction.
+  - Show what remains available and what the user can do next.
+- Sequences: also combine actions where state can carry over.
+  - Examples: select then filter; cancel or fail then retry; undo then rerun; change an input after results; fail while earlier work exists.
+  - Check what is still selected, shown and claimed.
 - Commit point: before expanding, write what the user must see to make the hardest decision. Check it on the screen where they commit, with the affected items identified.
 - First viewport: on the narrowest relevant layout, inspect how much of the primary content or action is visible before scrolling. Reduce secondary controls that displace it.
 - Overlap: toasts, bars, sheets and prototype controls must not cover content or controls at any width. Inspect with them showing.
@@ -134,11 +144,26 @@ Before presenting, compare the finished prototype with the sources again, not on
 - Each screen and action traces to accepted behavior or is marked as a proposal.
 - Any row without a valid status makes the prototype incomplete. Finish it, or say "incomplete" first and list what remains.
 
-## Present the revision
-Keep the inspectable prototype primary. Save the handoff with the project's design artifacts, not only in the reply. Add compact labeled facts:
+## Hand over so it can be challenged
+
+**The reader is about to approve how people will work.** They will try the prototype in a hurry and may stop reading early.
+
+- Keep the inspectable prototype primary: how to open it comes first, with the one thing to try.
+- In that same opening, say whether it is complete, and name every Blocked and Excluded row.
+- Put your interpretation up for challenge. Where you assumed a rule, limit or reading of their words that changes what a user can do, say where to see it in the prototype and ask.
+- Say what is simulated or unseen where it affects their approval.
+
+A hurried reader takes in about 100 words before stopping, so hold the opening to that. Shorten a warning or a decision they owe rather than move it down.
+
+## Record the revision
+
+- Save the handoff with the project's design artifacts, not only in the reply.
+
+Add compact labeled facts below the opening:
+
 - The job the prototype serves, in one line, with its evidence label.
 - Launch.
-- The coverage map. In the reply, lead with its counts by status and name every Blocked and Excluded row.
+- The coverage map. In the reply, begin the map with its counts by status; the opening already names every Blocked and Excluded row.
 - Key choices, with the reason for those that affect the journey.
 - Observed states and viewports.
 - Limitations.
@@ -149,4 +174,4 @@ Then:
 - Durable direction: save useful tokens, component treatments, icon mapping and direction using project conventions.
 - After a change: reuse review evidence for unchanged states and inspect the affected states again.
 - Lessons: record pattern-selection lessons from review and later development in the project's design artifacts, even when the original choice was settled.
-- Missing behavior that matters: it may need analysis. An established direction may support frontend implementation. Name the gap and why. The agent decides whether more expertise changes the result.
+- Next step: missing behavior that matters may need analysis, while an established direction may support frontend implementation. Name the gap and why. The agent decides whether more expertise changes the result.

@@ -5,9 +5,15 @@ description: Maintain project-owned context across chats, workstreams, agents an
 
 # Project Context
 
-Make the next session able to continue the right work without rediscovering decisions or trusting stale evidence. Maintain authoritative project knowledge within existing authorization. Success is accurate recovery and useful continuation; producing more records does not establish it.
+**Make the next session able to continue the right work without rediscovering decisions or trusting stale evidence.**
 
-The agent owns maintenance and synthesis; this skill never invokes another skill. Facts, decisions and assessments belong in the project, while reusable lessons belong in skills. Use adequate existing records without requiring a database, memory service, fixed folder tree or earlier invocation.
+- Maintain authoritative project knowledge within existing authorization.
+- Success is accurate recovery and useful continuation; producing more records does not establish it.
+
+**The agent owns maintenance and synthesis; this skill never invokes another skill.**
+
+- Facts, decisions and assessments belong in the project, while reusable lessons belong in skills.
+- Use adequate existing records without requiring a database, memory service, fixed folder tree or earlier invocation.
 
 ## Recover the current workstream
 
@@ -18,7 +24,9 @@ Establish the project root/identity and current task, branch or workstream.
 - Use relative links within the project; machine-specific absolute paths and another project's defaults are not portable facts.
 - Native memory is a lead to verify against current project evidence, not authority over it.
 
-When resumption leaves competing claims, stale proof or an unclear next action, use [focused recovery and conflict diagnosis](references/context-recovery.md). Resolve the discrepancy that could change the next action before expanding retrieval; a checkpoint update is not a reason to rediscover the whole project.
+When resumption leaves competing claims, stale proof or an unclear next action, use [focused recovery and conflict diagnosis](references/context-recovery.md).
+
+- Resolve the discrepancy that could change the next action before expanding retrieval; a checkpoint update is not a reason to rediscover the whole project.
 
 For an adopted project, follow its existing map and update responsibilities.
 
@@ -30,7 +38,11 @@ For an adopted project, follow its existing map and update responsibilities.
 
 ## Preserve intent and evidence at their sources
 
-Record explicit owner decisions as accepted, observations as verified only within their source/revision/environment, and recommendations or assumptions as provisional. Supersede replaced decisions with the replacement and reason; do not erase their rationale. If implementation contradicts accepted intent, record the discrepancy rather than silently rewriting the requirement to match the code. Preserve unknowns and accepted trade-offs.
+Record explicit owner decisions as accepted, observations as verified only within their source/revision/environment, and recommendations or assumptions as provisional.
+
+- Supersede replaced decisions with the replacement and reason; do not erase their rationale.
+- If implementation contradicts accepted intent, record the discrepancy rather than silently rewriting the requirement to match the code.
+- Preserve unknowns and accepted trade-offs.
 
 For a useful open opportunity, retain its source-bound observation, question and possible future relevance beside existing product or workstream records, distinct from committed work and blocking dependencies.
 
@@ -49,7 +61,11 @@ Update the authoritative record after important changes and before closeout or h
 - Existing search is the default.
 - Introduce indexes only for measured retrieval problems, keeping them rebuildable from project sources.
 
-Keep a compact workstream checkpoint: objective/boundary; candidate; accepted decisions or links; current proof and gaps; next action/dependency. Use labeled facts or a short table, not a chronological tool diary. Reuse the current record and update only changed facts, preserving important rationale and unrelated workstreams. Links carry supporting detail; a small correction needs no full record rewrite.
+Keep a compact workstream checkpoint: objective/boundary; candidate; accepted decisions or links; current proof and gaps; next action/dependency.
+
+- Use labeled facts or a short table, not a chronological tool diary.
+- Reuse the current record and update only changed facts, preserving important rationale and unrelated workstreams.
+- Links carry supporting detail; a small correction needs no full record rewrite.
 
 Long sessions are costly because each model call resends the full context.
 
@@ -86,6 +102,9 @@ Creating or rereading a checkpoint does not establish successful continuity. In 
 If the session ends abruptly, no background closeout is promised.
 
 - On resumption, reconcile changed evidence and record the missed assessment as a gap; never reconstruct an unobserved pass.
+
+For any closeout:
+
 - Explicit no-write instructions override housekeeping: give a proposed update or pending assessment in the response instead.
 - Routine authorized maintenance needs no repeated approval.
 - Keep project assessments local to that project; only sanitized, generalized lessons belong in the toolkit and only when its source is available and edits are authorized.
@@ -102,4 +121,8 @@ For a fresh review, supply only the target, selected source evidence and legitim
 - Record actual reviewer completion and limitations; missing evidence or a failed reviewer is incomplete review.
 - Keep assessment notes out of automatic reviewer bootstrap and assess isolation only when exercised.
 
-Finish when the relevant sources and checkpoint agree, important unknowns remain visible, and the required assessment is recorded or explicitly pending under a no-write constraint. Return the current position and next useful action. Future recovery remains unproved until observed.
+Finish when the relevant sources and checkpoint agree, important unknowns remain visible, and the required assessment is recorded or explicitly pending under a no-write constraint.
+
+- Return the current position and next useful action.
+- The person may read only the first lines of your response. Keep them to about 100 words: where the work stands, what is not proven, what they must decide, and any point where you recorded your own reading of their words as intent, so they can correct it. Details stay in the records.
+- Future recovery remains unproved until observed.

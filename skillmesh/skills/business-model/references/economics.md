@@ -1,6 +1,9 @@
 # Transparent economics
 
-Use this reference to expose the constraints behind a viability recommendation. Select the calculations the decision needs. A complete finance model is not a prerequisite.
+**Use this reference to expose the constraints behind a viability recommendation.**
+
+- Select the calculations the decision needs.
+- A complete finance model is not a prerequisite.
 
 ## Unit contribution and break-even
 Before calculating, define units and time periods.
@@ -43,7 +46,13 @@ When maximum feasible throughput is below the break-even volume:
 - Do not present loss reduction as a viable steady-state business.
 
 ### Illustrative service
-Inputs: realized revenue 1,000 per engagement, variable delivery 400, acquisition 100, monthly fixed cash cost 6,000. Each engagement takes 10 delivery hours. The relevant role has 100 productive hours.
+**Inputs: realized revenue 1,000 per engagement, variable delivery 400, acquisition 100, monthly fixed cash cost 6,000.**
+
+- Each engagement takes 10 delivery hours.
+- The relevant role has 100 productive hours.
+
+Results:
+
 - Contribution after acquisition is 500, so operating break-even is 12 engagements.
 - Capacity is 10 engagements. Operating loss at capacity is 1,000.
 - Moving from six to ten engagements cuts the loss from 3,000 to 1,000 under the same assumptions.
@@ -64,7 +73,14 @@ Each change below reaches break-even with other inputs fixed. They are alternati
 ## Check cash separately from profit
 Profitability and cash can give different answers.
 
-Cash illustration. It uses the ten-engagement alternative at a realized price of 1,100, assuming buyers accept it. Productive hours stay 100 and other listed costs are unchanged. No added capacity or unpriced staffing is assumed.
+**Cash illustration.**
+
+- It uses the ten-engagement alternative at a realized price of 1,100, assuming buyers accept it.
+- Productive hours stay 100 and other listed costs are unchanged.
+- No added capacity or unpriced staffing is assumed.
+
+Results:
+
 - Revenue is 11,000. Delivery, acquisition and fixed costs total 11,000. It breaks even economically.
 - If delivery and payments occur in month one and collection in month two, month-one funding need is 11,000 before deposits or starting cash.
 - The new price remains a scenario, not demonstrated willingness to pay.

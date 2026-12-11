@@ -16,7 +16,10 @@ Do this for a new site or material redesign, alongside the narrative.
 - Effort: estimate unique artwork, reusable variants, production effort and external cost before expanding the family. Five delivery crops of one image are not five creative concepts.
 - Separation: keep source artwork apart from optimized delivery files so later responsive changes do not require recreating the concept.
 - Quantity: let communication needs decide it. There is no mandatory image per section, image-to-text ratio or quota of generated artwork.
-- Examples: a small service site might use one signature illustration, a few supporting visuals and a handful of genuine proof and team images. A portfolio may need many project photographs. A typographic consultancy may need very few.
+- Examples:
+  - A small service site might use one signature illustration, a few supporting visuals and a handful of genuine proof and team images.
+  - A portfolio may need many project photographs.
+  - A typographic consultancy may need very few.
 - Count: count the actual slots before committing effort.
 - Never invent documentary images to reach a visual-density target.
 
@@ -39,7 +42,7 @@ Rules:
 Start with one representative asset.
 - Art brief: page role, subject or idea, palette, lighting and materials or illustration language, focal point, composition, negative space, and misleading implications to avoid.
 - Test: place it beside real copy on mobile and desktop before multiplying it. If crop, contrast or content competition fails, revise the brief or composition first.
-- Extend: once the direction works, extend the family using approved references and style consistently where tools support them.
+- Extend: once the direction works, extend the family, applying the approved references and style consistently where tools support them.
 - Scope: produce only the meaningful remaining visuals and necessary variants. Unrelated generation prompts must not decide the site's visual identity.
 - Inspect each selected final asset for artifacts, inaccurate details, unintended text, style drift, low resolution and misleading representations.
 - Inspect each asset in its rendered placement. Standalone beauty does not establish useful meaning, acceptable download cost or a successful crop.

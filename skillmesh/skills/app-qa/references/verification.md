@@ -1,12 +1,21 @@
 # Choose evidence for the guarantee being assessed
 
-Begin by naming the guarantee or user outcome under assessment, its requirement source and the candidate revision/snapshot, including relevant uncommitted changes. A past pass belongs to the candidate and environment actually tested. Later changes invalidate affected evidence; do not rerun unrelated checks without reason.
+Begin by naming the guarantee or user outcome under assessment, its requirement source and the candidate revision/snapshot, including relevant uncommitted changes.
 
-Keep requirement-source identity distinct from the implementation candidate and tested environment. Reconcile affected assertions when source intent changes; do not silently rewrite historical results. Link existing contracts, tests and reports rather than introduce a new verification template.
+- A past pass belongs to the candidate and environment actually tested.
+- Later changes invalidate affected evidence; do not rerun unrelated checks without reason.
+
+**Keep requirement-source identity distinct from the implementation candidate and tested environment.**
+
+- Reconcile affected assertions when source intent changes; do not silently rewrite historical results.
+- Link existing contracts, tests and reports rather than introduce a new verification template.
 
 ## Exercise the affected behavior and consumers
 
-Turn the uncertainty with the highest impact into a test that distinguishes correct behavior from a plausible faulty implementation. Choose the cheapest layer that can observe the guarantee; use real integration when the uncertainty is at that boundary. Avoid expanding into unrelated risk categories merely because they appear below.
+Turn the uncertainty with the highest impact into a test that distinguishes correct behavior from a plausible faulty implementation.
+
+- Choose the cheapest layer that can observe the guarantee; use real integration when the uncertainty is at that boundary.
+- Avoid expanding into unrelated risk categories merely because they appear below.
 
 | Risk | Distinguishing setup and assertion | Insufficient evidence |
 | --- | --- | --- |
@@ -24,11 +33,20 @@ For a defect regression, establish that the assertion detects the reported failu
 - Never mutate shared/live state to prove test sensitivity.
 - A test that passed before the fix may cover a neighboring path rather than the defect; investigate before accepting it as regression proof.
 
-For example, a test for stale search results must delay the earlier response until after the newer response and assert the visible result belongs to the newer query. Checking that both calls complete cannot detect the overwrite. Keep the failure artifact and the corrected result tied to their respective candidates rather than presenting only the final green run.
+For example, a test for stale search results must delay the earlier response until after the newer response and assert the visible result belongs to the newer query.
 
-Choose checks from the changed behavior and its consumers: builds/static checks; rule/state/calculation tests; API/data integration; access and data-scope boundaries; migrations/backfills; performance where it matters; observable failure handling. For coexistence include retained consumers and behavior after new writes.
+- Checking that both calls complete cannot detect the overwrite.
+- Keep the failure artifact and the corrected result tied to their respective candidates rather than presenting only the final green run.
 
-For browser work, prefer existing automation and user-observable selectors. Test high-value journeys and recovery with deterministic fixtures. Examine actual screenshots at recorded viewports, routes and states, including long/dense content and empty/error cases. No browser means browser evidence is unavailable, not a source-inspection pass.
+Choose checks from the changed behavior and its consumers: builds/static checks; rule/state/calculation tests; API/data integration; access and data-scope boundaries; migrations/backfills; performance where it matters; observable failure handling.
+
+- For coexistence include retained consumers and behavior after new writes.
+
+**For browser work, prefer existing automation and user-observable selectors.**
+
+- Test high-value journeys and recovery with deterministic fixtures.
+- Examine actual screenshots at recorded viewports, routes and states, including long/dense content and empty/error cases.
+- No browser means browser evidence is unavailable, not a source-inspection pass.
 
 For changed interface copy, compare messages with actual rules, operation outcomes and available recovery actions.
 
@@ -40,9 +58,15 @@ For changed interface copy, compare messages with actual rules, operation outcom
 
 ## Diagnose before claiming a fix
 
-For uncertain defects, establish expected behavior and a repeatable failure, minimize it, test competing explanations, fix the cause and rerun both the reduced and original scenario. Add a meaningful regression test when feasible. Performance comparisons need equivalent workloads; intermittent failures need enough observations to justify the conclusion.
+For uncertain defects, establish expected behavior and a repeatable failure, minimize it, test competing explanations, fix the cause and rerun both the reduced and original scenario.
 
-Review requirements and engineering separately in the same concise report if useful. Cite the requirement and affected implementation for gaps. Scope fixes to approved behavior; optional refactors should not become blockers.
+- Add a meaningful regression test when feasible.
+- Performance comparisons need equivalent workloads; intermittent failures need enough observations to justify the conclusion.
+
+**Review requirements and engineering separately in the same concise report if useful.**
+
+- Cite the requirement and affected implementation for gaps.
+- Scope fixes to approved behavior; optional refactors should not become blockers.
 
 ## Verify account and authorization boundaries
 
@@ -63,6 +87,11 @@ Recover the accepted identity and policy authority first.
 
 ## State what the evidence supports
 
-Keep proof factual: command or interaction, environment, result and limitations. Test-file existence does not prove execution; coverage percentage does not prove adequacy; a mocked result does not prove external integration. Sanitized outputs are enough; private records and credentials do not belong in evidence.
+**Keep proof factual: command or interaction, environment, result and limitations.**
 
-Before a release recommendation, verify the combined candidate, unresolved defects, migration/configuration implications and affected acceptance. A ready local candidate and an authorized, validated deployment are different outcomes.
+- Test-file existence does not prove execution; coverage percentage does not prove adequacy; a mocked result does not prove external integration.
+- Sanitized outputs are enough; private records and credentials do not belong in evidence.
+
+Before a release recommendation, verify the combined candidate, unresolved defects, migration/configuration implications and affected acceptance.
+
+- A ready local candidate and an authorized, validated deployment are different outcomes.

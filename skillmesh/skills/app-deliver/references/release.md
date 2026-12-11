@@ -1,38 +1,62 @@
-# Establish release readiness from the actual candidate
+# Release readiness and operator steps
 
-Bind proof to the exact candidate, environment and intended scope. A partial release needs a coherent authorized subset; one passing increment does not prove the combined change. Candidate changes invalidate affected evidence.
+**Proof belongs to one candidate, one environment and one scope.**
+
+- A partial release must be a coherent, authorized subset.
+- One passing piece does not prove the combined change.
+- When the candidate changes, the affected evidence no longer counts.
 
 ## Write steps an operator can execute
 
-Use the actual project's commands, paths and authorized mechanism.
+**Every step that changes something or can fail answers four questions:** what must be true first, exactly what to do, what should be seen, and when to stop or recover.
 
-- For each step that changes something or can fail give the prerequisite, exact action, expected observation and stop/recovery condition.
-- Share common prerequisites once; trivial steps need no ceremonial row.
-- Unresolved values must be named inputs with a way to obtain them, not plausible invented defaults.
-- Preparation-only scope authors the procedure without executing restricted actions.
+- Use this project's real commands, paths and authorized mechanism.
+- State shared prerequisites once. Trivial steps need no row.
+- An unknown value is a named input with a way to get it, never a plausible invented default.
+- In preparation-only work, write the procedure and run nothing restricted.
 
-| Stage | Prerequisite and action to make concrete | Expected observation | Stop/recovery boundary |
+| Stage | Prerequisite and action to make concrete | Expected observation | Stop or recover |
 | --- | --- | --- | --- |
-| Preflight | Verify destination identity, baseline/schema, artifact checksum and available backup/recovery. | All identities match the supported upgrade path. | Mismatch: stop before mutation and reconcile the actual target. |
-| Quiesce and migrate | Name every writer to drain/stop and the exact reviewed script/client settings. | Writers are stopped; target schema and verification queries match. | Error/partial application: preserve output and inspect history/data before any rerun. |
-| Cut over | Name staged release path, configuration source and host switch/start action. | Destination reports the intended candidate and starts without compatibility errors. | Startup failure: use prior release only if current schema/data remain compatible. |
-| Smoke and close | Name test identity, concrete read/write journey, expected results and cleanup. | User behavior and affected workers succeed under destination configuration. | Failed effect or unknown outcome: reconcile before retry; follow the assessed recovery route. |
+| Preflight | Verify destination identity, live baseline and schema, artifact checksum and available backup or recovery | Everything matches the supported upgrade path | Mismatch: stop before changing anything and reconcile the real target |
+| Quiesce and migrate | Name every writer to drain or stop, and the exact reviewed script and client settings | Writers are stopped; target schema and verification queries match | Error or partial run: keep the output, inspect history and data before any rerun |
+| Cut over | Name the staged release path, configuration source and the switch or start action | Destination reports the intended candidate and starts without compatibility errors | Startup failure: return to the prior release only if current schema and data still work with it |
+| Smoke and close | Name the test identity, a concrete read and write journey, expected results and cleanup | User behavior and affected workers succeed with destination configuration | Failed or unknown outcome: reconcile before retrying; follow the assessed recovery route |
 
-“Deploy and check logs; roll back if needed” is not executable.
+**"Deploy and check logs; roll back if needed" cannot be executed.**
 
-- A useful instruction identifies the site's old/new physical paths, exact stop/start method, expected version endpoint value and a smoke action with its expected result.
-- It also says when switching back is unsafe, such as after a schema contraction.
-- Recovery may require forward repair or coordinated data/file restoration; name that dependency rather than implying a folder switch reverses everything.
-- Validate the procedure against available tooling and artifacts within authority, and label unexecuted host/database steps as pending.
+- Give the old and new physical paths, the exact stop and start method, the expected version endpoint value and a smoke action with its expected result.
+- Say when switching back is unsafe, for example after a schema contraction (removing or narrowing what the old version needs).
+- Recovery may need a forward fix or a coordinated restore of data and files. Name that; a folder switch does not reverse everything.
+- Validate the procedure with available tools and artifacts, within authority. Mark host or database steps not yet run as pending.
 
-## Check compatibility before execution
+## Check compatibility before running
 
-For migration, establish affected data, supported application/schema versions, expected duration, backup/restore or forward recovery and representative existing-data checks. A destructive migration does not become reversible because application code can be reverted.
+**Reverting code does not reverse a destructive migration.**
 
-For coexistence, verify routing/auth boundaries, retained consumers and authoritative writers. Demonstrate old readers remain compatible after new writes or use compatible expansion and tested reconciliation. Routing rollback cannot undo data or external effects.
+For a migration, establish:
+
+- affected data;
+- supported application and schema versions;
+- expected duration;
+- backup and restore, or forward recovery;
+- checks on representative existing data.
+
+For old and new running together:
+
+- Verify routing and authentication and authorization boundaries, consumers that remain and which side owns each write.
+- Show old readers still work after new writes, or expand compatibly and test reconciliation.
+- Rolling back routing does not undo data or external effects.
 
 ## Verify the result and recover deliberately
 
-Define critical smoke checks and observable failure signals against the destination's actual configuration. Build success, command success and verified live behavior are distinct. After interruption or an uncertain remote response, inspect the result before retrying. Bound recovery by observations instead of repeatedly deploying or migrating into unknown state.
+**Build success, command success and working live behavior are three different things.**
 
-Record only verified shipped behavior as current product knowledge. Preserve decisions/evidence in existing change history, link substantial artifacts and leave a precise next action for pending scope. Keep sanitized commands and configuration locations only where they aid continuation; never store secret values.
+- Define critical smoke checks and visible failure signals for the destination's actual configuration.
+- After an interruption or unclear remote response, inspect before retrying.
+- Let observations limit recovery. Do not keep deploying or migrating into an unknown state.
+
+**Record what actually shipped.**
+
+- Only verified shipped behavior becomes current product knowledge.
+- Keep decisions and evidence in the existing change history, link large artifacts and leave an exact next action for pending work.
+- Keep sanitized commands and configuration locations only where they help the next person. Never store secret values.

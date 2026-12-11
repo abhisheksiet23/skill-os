@@ -2,7 +2,11 @@
 
 Part of the business skill; read this before creating or changing a business document. The main file's rules on truth, safety and permission apply.
 
-Keep one document, not a report per question: the project's existing one or equivalent records, otherwise `business.md` there. Without write access, or when asked only to read, give the changes in chat. Keep company facts in the project's records, and do not copy whole transcripts. Read the whole document before changing it.
+**Keep one document, not a report per question: the project's existing one or equivalent records, otherwise `business.md` there.**
+
+- Without write access, or when asked only to read, give the changes in chat.
+- Keep company facts in the project's records, and do not copy whole transcripts.
+- Read the whole document before changing it.
 
 For a new idea, broad assessment or continuing business, the document holds section 1, section 7 with the canvas, section 10 and whatever other sections have something useful.
 
@@ -34,10 +38,16 @@ Keep these numbers and this order and give each item one home, citing it elsewhe
 | 9 | Records | Owner words and facts, decisions, open items, evidence, conflicts, changes and replaced items |
 | 10 | For app and website work | What can be built on |
 
-Extend an existing risk list rather than starting a second. Choose layouts that fit the content. Place each later-stage warning beside its stage.
+- Extend an existing risk list rather than starting a second.
+- Choose layouts that fit the content.
+- Place each later-stage warning beside its stage.
+
 - Section 3, when customer fit decides the answer: link needs, their priority and the current way to the offer, check them by asking about past behavior, and drop or defer offer parts that serve no need.
 - Section 5: mark untried plans assumed.
-- Section 8, for each condition: wording that evidence could show false; Yes, No or Not yet; how known; the step it blocks; what would settle it and what follows. Order by consequence and weakness of evidence across desirability, feasibility, economics and reach, saying what happens if each fails and whether it is manageable. If no test exists, write the next in section 2. An owner's decision to go ahead is recorded as theirs and changes no mark.
+- Section 8, for each condition: wording that evidence could show false; Yes, No or Not yet; how known; the step it blocks; what would settle it and what follows.
+  - Order by consequence and weakness of evidence across desirability, feasibility, economics and reach, saying what happens if each fails and whether it is manageable.
+  - If no test exists, write the next in section 2.
+  - An owner's decision to go ahead is recorded as theirs and changes no mark.
 
 ## Canvas
 Every document made for a new or broad idea, and any work writing section 7, includes the Business Model Canvas there: customer segments, value propositions, channels, customer relationships, revenue streams, key resources, key activities, key partnerships and cost structure, today and proposed when there is a proposal.
@@ -48,10 +58,18 @@ Every document made for a new or broad idea, and any work writing section 7, inc
 - From Strategyzer (CC BY-SA 3.0) and Business Model Generation (Osterwalder and Pigneur).
 
 ## Real data
-Keep **found** data (research, with source and date) apart from **field** data (what people say, do and pay, gathered by the owner or business). For field data give the questions and a simple tally; when results return, record them and update marks and the current view. Never fill field data with guesses.
+Keep **found** data (research, with source and date) apart from **field** data (what people say, do and pay, gathered by the owner or business).
+
+- For field data give the questions and a simple tally; when results return, record them and update marks and the current view.
+- Never fill field data with guesses.
 
 ## Section 10, for app and website work
-Every document made for a new or broad idea includes it. It cites each item's home and copies no rules. For each item give what is known and how, or "unknown"; group the unknown ones in a line rather than a row each:
+**Every document made for a new or broad idea includes it.**
+
+- It cites each item's home and copies no rules.
+
+For each item give what is known and how, or "unknown"; group the unknown ones in a line rather than a row each:
+
 - buyer, user and payer;
 - situation and trigger;
 - the customer's job and journey today with decision, pain and workaround, labeled owner-stated, observed or inferred;
@@ -66,8 +84,14 @@ Every document made for a new or broad idea includes it. It cites each item's ho
 - what is decided, by whom and when, what is only recommended or assumed, and who can supply open facts;
 - how success would be measured.
 
-Where software or a website is part of the idea, include its proposed smallest first version: what a user can do in it; rules, safety and data requirements it must respect; what it leaves out; and what must be true before building. Mark it proposed and keep undecided items open, so a builder has a start without treating it as settled.
-End with whether building is warranted now, what manual way comes first, and what must be collected before building or publishing. Exploring may start with unknowns marked. A guess, draft price or unproven claim never becomes published copy or a settled requirement.
+Where software or a website is part of the idea, include its proposed smallest first version: what a user can do in it; rules, safety and data requirements it must respect; what it leaves out; and what must be true before building.
+
+- Mark it proposed and keep undecided items open, so a builder has a start without treating it as settled.
+
+End with whether building is warranted now, what manual way comes first, and what must be collected before building or publishing.
+
+- Exploring may start with unknowns marked.
+- A guess, draft price or unproven claim never becomes published copy or a settled requirement.
 
 ## Whose content it is
 A document you create says near the top that this skill maintains its current view.
@@ -79,7 +103,11 @@ A document you create says near the top that this skill maintains its current vi
 - An unmarked edit inside a section you maintain may not be detectable: ask the owner to mark their notes or tell you.
 
 ## When and how to rewrite
-A narrow question rewrites only the affected parts, cleanly. Continuing or maturing the business, new facts or results that change the call, premise or a mark, or a current view not in this shape: rewrite the whole current view you maintain, even when the call stays the same. Unchanged evidence keeps its mark and any wording that still serves. In chat, say in a few lines what changed and why, then give the whole current answer.
+**A narrow question rewrites only the affected parts, cleanly.**
+
+- Continuing or maturing the business, new facts or results that change the call, premise or a mark, or a current view not in this shape: rewrite the whole current view you maintain, even when the call stays the same.
+- Unchanged evidence keeps its mark and any wording that still serves.
+- In chat, say in a few lines what changed and why, then give the whole current answer.
 
 Before replacing anything, list what the old current view holds and decide each item: kept; changed, with why; moved to history; or dropped as a duplicate.
 
@@ -91,10 +119,21 @@ Before replacing anything, list what the old current view holds and decide each 
 - One prefix has one meaning: conditions, pitfalls, tests and participant codes never share one. Keep an existing scheme unless it collides, and record any renumbering.
 
 ## History and protection
-History keeps in full the owner's words and decisions, approved terms, every test with its pass marks and results, field data, conflicts and sources. For replaced advice or figures keep a short entry with old, new, why and date, not the old prose. Delete nothing from history, and let nothing leave the current view silently.
-- Records carry source and date, with each important claim's scope and limits and how it is known: directly observed or owner-stated about their own business (say which), supported within limits, assumed, unknown or contradicted. Keep a document's evidence tags. Add IDs only where something must be cited; a new document may use F fact, D owner decision, O open item, E evidence and X conflict.
-- A judgment, assumption or method differing from the owner's or another author's is a conflict in section 9, not written over them, shown in section 1 while unresolved. Revising your own judgment is a change, recorded with why. When evidence conflicts, compare segment, buying conditions, period and method.
-- An error is checked when you have recomputed it from recorded inputs or confirmed it against its cited source. Correct a checked calculation or factual error where it appears, mark it "Corrected" with the date, update what depends on it, and record old value, new value and basis in section 9. Until checked, keep the value, flag it and record a conflict. In content you do not maintain, correct only checked calculation or factual errors.
+History keeps in full the owner's words and decisions, approved terms, every test with its pass marks and results, field data, conflicts and sources.
+
+- For replaced advice or figures keep a short entry with old, new, why and date, not the old prose.
+- Delete nothing from history, and let nothing leave the current view silently.
+
+- Records carry source and date, with each important claim's scope and limits and how it is known: directly observed or owner-stated about their own business (say which), supported within limits, assumed, unknown or contradicted.
+  - Keep a document's evidence tags.
+  - Add IDs only where something must be cited; a new document may use F fact, D owner decision, O open item, E evidence and X conflict.
+- A judgment, assumption or method differing from the owner's or another author's is a conflict in section 9, not written over them, shown in section 1 while unresolved.
+  - Revising your own judgment is a change, recorded with why.
+  - When evidence conflicts, compare segment, buying conditions, period and method.
+- An error is checked when you have recomputed it from recorded inputs or confirmed it against its cited source.
+  - Correct a checked calculation or factual error where it appears, mark it "Corrected" with the date, update what depends on it, and record old value, new value and basis in section 9.
+  - Until checked, keep the value, flag it and record a conflict.
+  - In content you do not maintain, correct only checked calculation or factual errors.
 - Correction and rewriting never change owner statements, owner decisions, approved terms, pass marks or recorded results. Flag those and ask the owner.
 - Change pass marks only in section 2 and only before results. A changed hypothesis is a new test. Move the old test, with any result, unchanged to past tests.
 - Move a replaced item to the replaced list with the reason.

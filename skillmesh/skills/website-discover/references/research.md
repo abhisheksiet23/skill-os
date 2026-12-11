@@ -16,21 +16,26 @@ Source reliability:
 - Official company sources: what an organization says it offers.
 - Direct buyer evidence: specific experiences.
 - Credible independent sources: broader context.
-- Competitor marketing claims: evidence of its messaging, not of its performance.
+- Competitor marketing claims: evidence of the competitor's messaging, not of its performance.
 - Reviews: selective observations, not a representative survey.
 
 ## Investigate
 - Company: current site, supplied materials, service boundaries, inconsistencies, actual differentiators, missing proof.
 - Market: a purposeful sample of direct competitors and alternative solutions, including doing nothing or handling the work internally.
 - Buyers: public questions and reviews, plus authorized private evidence. Capture language, evaluation criteria, objections and information gaps. Protect private identities.
-- Search: intents and observed result types for relevant services and buying situations. Record query, region and language when known, date and source. Never invent search volume, rankings or traffic. Observed results are snapshots.
+- Search: intents and observed result types for relevant services and buying situations.
+  - Record query, region and language when known, date and source.
+  - Never invent search volume, rankings or traffic.
+  - Observed results are snapshots.
 - AI answers: for a few representative buyer questions, record the assistant, the exact question, the date, what the answer says about the category and whether it names the company or competitors.
 - AI answers unavailable: If no AI assistant can be queried, report the result as unknown. Never record an answer you did not observe. Your own reply is not an observation.
 - AI answer limits: answers vary between runs. They show how the category is described, not how many people see it.
 - Authority sources: the third-party sources buyers and assistants rely on, such as directories, reviews, publications and associations. Note where the company is missing or described inaccurately.
 - Category expectations: the information visitors need to assess fit and trust. Explain when following a convention helps and when it creates sameness.
 - Creative references: inspect actual pages and images when judging design, including relevant adjacent industries. Search snippets cannot prove visual quality. Name the principle to learn, not a layout to clone.
-- Redesign: known landing pages, content inventory, navigation, conversion friction, integration behavior and URLs to preserve. Use available analytics and search data with authorization. Lack of access is not evidence of zero value.
+- Redesign: known landing pages, content inventory, navigation, conversion friction, integration behavior and URLs to preserve.
+  - Use available analytics and search data with authorization.
+  - Lack of access is not evidence of zero value.
 
 How much:
 - Scale source count to uncertainty and source quality.

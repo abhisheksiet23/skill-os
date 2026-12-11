@@ -51,7 +51,7 @@ Write one business document, not a separate report for each question.
 
 ### One document
 - Find first: use the project's business document or equivalent records. Otherwise create `business.md` in the project's records.
-- Short question: answer it and its limit in chat. Create no document for it.
+- Short question: answer it in chat and state the answer's limit. Create no document for it.
 - No write access, or a read-only request: give the changed sections in chat.
 - Read the whole document before changing it. Keep its IDs, history and wording that still holds.
 - Add only sections that hold something useful. Number and order them as below.
@@ -174,14 +174,18 @@ Calculated figures: mark them "calculated" and give them the evidence tag of the
 - A later-stage warning sits beside its stage.
 
 ### Chat reply
-After writing the document, reply briefly, normally one sentence for each line:
-- Changed: what is new or different, and where.
+**The owner reads this in a hurry and may stop early.** Open every reply, with or without a document, with these lines: about 100 words, normally one sentence for each.
 - Answer: the current recommendation.
+- Check: the assumption, or your reading of their words, that would most change the answer, as a concrete case and a question.
 - Decide: the one decision the owner must make now.
 - Watch: the most serious warning, only if one applies. Add any other warning about harm, law, contract or loss.
 - Not verified: the biggest gap.
+- Changed: what is new or different, and where. Only when a document was written or revised.
 
-No tables, figures lists or reasons. The document holds them. Add the file path.
+Never drop a warning to meet the length.
+
+- After writing the document: add the file path and stop there. No tables, lists of figures or reasons; the document holds them.
+- Without a document (a short question, read-only or no write access): put the figures, test and reasons below those lines, each part starting with its answer.
 
 ### Your content
 **Section 1.** Start the Recommendation with reject, park, reshape, test, build or scale, and the next commitment it warrants.

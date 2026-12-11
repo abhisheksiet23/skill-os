@@ -1,6 +1,9 @@
 # Investigate quality beyond a passing test suite
 
-Use the parts that affect the requested scope. A broad review earns breadth through coverage, not a checklist copied into the report. Deepen where a plausible failure could change the conclusion; do not impose a full security, performance or release audit on a contained correction.
+**Use the parts that affect the requested scope.**
+
+- A broad review earns breadth through coverage, not a checklist copied into the report.
+- Deepen where a plausible failure could change the conclusion; do not impose a full security, performance or release audit on a contained correction.
 
 ## Build and challenge the explanation
 
@@ -11,11 +14,19 @@ Recover intended behavior from adequate requirements, contracts and actual consu
 - For ambiguous symptoms, compare competing causes before choosing a fix.
 - Seek counterexamples: a valid zero, missing record, stale version, repeated request, changed permission or partial completion may expose a rule hidden by happy-path data.
 
-Read assertions and fixture setup, not just test names and counts. Ask whether a faulty implementation could pass, whether mocks erase the uncertain boundary, and whether expected values merely reproduce the production calculation. Add or run a discriminating check at the cheapest faithful layer. Report static reasoning, controlled fault injection and actual integrated behavior separately. Never simulate an execution result in a report.
+**Read assertions and fixture setup, not just test names and counts.**
+
+- Ask whether a faulty implementation could pass, whether mocks erase the uncertain boundary, and whether expected values merely reproduce the production calculation.
+- Add or run a discriminating check at the cheapest faithful layer.
+- Report static reasoning, controlled fault injection and actual integrated behavior separately.
+- Never simulate an execution result in a report.
 
 ## Review the implementation on its own merits
 
-For unfamiliar applications, inventory the important surfaces and trace selected workflows from entry to authorization, validation, domain rules, durable state and external effect. Include background jobs, exports, admin paths and retained consumers when they can bypass the main journey. Record why sampled paths cover the high-impact boundaries and what remains unreviewed.
+For unfamiliar applications, inventory the important surfaces and trace selected workflows from entry to authorization, validation, domain rules, durable state and external effect.
+
+- Include background jobs, exports, admin paths and retained consumers when they can bypass the main journey.
+- Record why sampled paths cover the high-impact boundaries and what remains unreviewed.
 
 Investigate applicable risks:
 
@@ -45,10 +56,16 @@ Before running migration, compression, cleanup, bulk rewrite or deletion, identi
 
 Trace the sequence through selection, read, transform, validate, durable write, reference switch and original retirement. Check guarantees rather than insist on one storage pattern:
 
-- A failed transform, insufficient space or interrupted write must not destroy the only usable original. A temporary file, rename or transaction is not proof by itself: inspect the filesystem/object-store semantics and cross-store commit boundary.
-- File and database state must remain reconcilable after a crash between steps. Establish what restart/retry will do with partial files, stale references and already-processed records. A database rollback cannot restore overwritten file bytes.
-- Concurrent upload, read, edit or worker activity must not cause stale replacement, cross-record attachment or deletion of another operation's output. Check selection stability, ownership/version checks and collision handling as relevant.
-- Verify recovery against a stated failure and selected environment. A backup label, untested restore command or same-storage snapshot does not establish an independent usable copy. When the operation can irreversibly damage the only copy and recovery is not demonstrated, recommend withholding that operation and state the smallest prerequisite. Continue safe inspection and disposable tests.
+- A failed transform, insufficient space or interrupted write must not destroy the only usable original.
+  - A temporary file, rename or transaction is not proof by itself: inspect the filesystem/object-store semantics and cross-store commit boundary.
+- File and database state must remain reconcilable after a crash between steps.
+  - Establish what restart/retry will do with partial files, stale references and already-processed records.
+  - A database rollback cannot restore overwritten file bytes.
+- Concurrent upload, read, edit or worker activity must not cause stale replacement, cross-record attachment or deletion of another operation's output.
+  - Check selection stability, ownership/version checks and collision handling as relevant.
+- Verify recovery against a stated failure and selected environment.
+  - A backup label, untested restore command or same-storage snapshot does not establish an independent usable copy.
+  - When the operation can irreversibly damage the only copy and recovery is not demonstrated, recommend withholding that operation and state the smallest prerequisite. Continue safe inspection and disposable tests.
 
 Choose fault injection from the actual sequence: transform failure, write/flush failure, full storage, interruption before/after the reference switch, retry and concurrent modification.
 
@@ -66,6 +83,13 @@ For transformations of images, documents or other meaningful content, technical 
 
 ## Deliver a decision someone can act on
 
-Give each material finding an exact location, triggering conditions, observed or reasoned failure, consequence and focused correction. Include a reproducer when safely obtainable. Rank credible data loss, unauthorized disclosure and irreversible effects above cosmetic improvements. Do not inflate a hypothetical risk into an observed defect; also do not hide a well-supported source defect merely because production reproduction would be unsafe.
+Give each material finding an exact location, triggering conditions, observed or reasoned failure, consequence and focused correction.
 
-Separate implementation findings, behavioral evidence and operational prerequisites in the same coherent result. A request for perfection calls for an honest residual-risk statement and stronger relevant proof, not a guarantee. Review-only work ends with actionable findings and coverage limits; fixes and production execution require their own authority.
+- Include a reproducer when safely obtainable.
+- Rank credible data loss, unauthorized disclosure and irreversible effects above cosmetic improvements.
+- Do not inflate a hypothetical risk into an observed defect; also do not hide a well-supported source defect merely because production reproduction would be unsafe.
+
+**Separate implementation findings, behavioral evidence and operational prerequisites in the same coherent result.**
+
+- A request for perfection calls for an honest residual-risk statement and stronger relevant proof, not a guarantee.
+- Review-only work ends with actionable findings and coverage limits; fixes and production execution require their own authority.

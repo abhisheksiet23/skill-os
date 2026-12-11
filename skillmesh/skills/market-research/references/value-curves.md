@@ -1,6 +1,9 @@
 # Value curves and market bounds
 
-Use a canvas to inspect trade-offs in buyer value, or sizing to bound an opportunity. Both are optional. A concise, evidence-backed alternatives table may answer the decision better.
+**Use a canvas to inspect trade-offs in buyer value, or sizing to bound an opportunity.**
+
+- Both are optional.
+- A concise, evidence-backed alternatives table may answer the decision better.
 
 ## Compare experienced value
 When comparing alternatives:

@@ -1,6 +1,9 @@
 # Worked naming decisions
 
-These examples illustrate how scope and constraints change the method. They are fictional exercises, not audience tests, live domain checks or reusable winning names. Use only the example relevant to the task.
+**These examples illustrate how scope and constraints change the method.**
+
+- They are fictional exercises, not audience tests, live domain checks or reusable winning names.
+- Use only the example relevant to the task.
 
 ## Distinct concepts, then realistic checks
 
@@ -45,14 +48,25 @@ Brief: product that helps developers understand distributed request failures. Wa
 - Territories: visibility (`Trace Lens`), navigation (`Signal Path`), discovery (`Fault Atlas`).
 - Shortlist: **Fault Atlas**, **Trace Lens**, **Signal Path**.
 - Tentative recommendation: **Fault Atlas**, because it suggests mapping and understanding failures without binding the product to one protocol.
-- Risks: 'fault' may sound negative. Because this is a standalone public product, live shortlist domain screening belongs in the naming task unless the brief excludes it or supplies an existing-domain home. The names here remain illustrative; no availability is implied. Competitor, preliminary trademark, pronunciation and audience checks may also affect the recommendation.
-
+- Risks: 'fault' may sound negative.
+- Because this is a standalone public product, live shortlist domain screening belongs in the naming task unless the brief excludes it or supplies an existing-domain home.
+- The names here remain illustrative; no availability is implied.
+- Competitor, preliminary trademark, pronunciation and audience checks may also affect the recommendation.
 
 ## Existing product feature
-An invoicing product uses the navigation labels Invoices and Customers. A new action saves a reusable invoice layout. Start with a discoverable label such as Save as template, tested in the actual menu, rather than inventing a separate brand and searching for a domain. The right wording depends on whether users save a layout or duplicate invoice contents.
+**An invoicing product uses the navigation labels Invoices and Customers.**
+
+- A new action saves a reusable invoice layout.
+- Start with a discoverable label such as Save as template, tested in the actual menu, rather than inventing a separate brand and searching for a domain.
+- The right wording depends on whether users save a layout or duplicate invoice contents.
 
 ## Established publication rename
-A neighborhood newsletter has recognizable readership but its committee wants a fashionable new title. Keep the current title among the options. Determine whether there is an actual audience/confusion problem; weigh any gain against recognition, subscriptions, search and archive continuity. A subtitle or cover refresh may address the problem without a full rename. These are options, not authority to change the publication.
+**A neighborhood newsletter has recognizable readership but its committee wants a fashionable new title.**
+
+- Keep the current title among the options.
+- Determine whether there is an actual audience/confusion problem; weigh any gain against recognition, subscriptions, search and archive continuity.
+- A subtitle or cover refresh may address the problem without a full rename.
+- These are options, not authority to change the publication.
 
 ## Multilingual event
 An event serves speakers of two languages.

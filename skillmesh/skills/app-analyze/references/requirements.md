@@ -1,6 +1,7 @@
 # Requirements lenses
 
-Use these to find gaps that change the contract in the affected behavior. They are not an outline or a questionnaire.
+**Use these to find gaps that change the contract in the affected behavior.** They are not an outline or a questionnaire.
+
 - Small correction: cover only its changed contract.
 - Broad work: start with a shallow capability map.
 - Record a finding once, even when several lenses reveal it.
@@ -17,12 +18,22 @@ Use these to find gaps that change the contract in the affected behavior. They a
 | Domain risk | Who else can be the subject of or act in the transaction (proxies, minors, delegates, third parties); consent or regulatory regime for the data and messages involved; misuse and fraud paths; safety or eligibility limits on who may receive an outcome. These raise questions for the owner, never compliance claims |
 | Quality | Performance and load, recovery and reliability, security, compatibility, observability, auditability. Ground targets in applicable evidence or mark them assumptions; a compliance claim needs actual evidence |
 
-Scope quality targets to the subsystem and actual usage. Business audit history identifies important actions and who took them; diagnostic logs do not replace it.
+- Scope quality targets to the subsystem and actual usage.
+- Business audit history identifies important actions and who took them; diagnostic logs do not replace it.
 
-When changing a journey with saved state, specify how precisely work resumes, who can replace saved work, what survives a failed or cancelled action, whether the user can cancel while it is still running and, where relevant, what happens to older or unreadable data. For example, reopening the same item and reopening the same position within it need different done-checks.
+**Changing a journey with saved state? Specify:**
+
+- how precisely work resumes;
+- who can replace saved work;
+- what survives a failed or cancelled action;
+- whether the user can cancel while it is still running;
+- where relevant, what happens to older or unreadable data.
+
+For example, reopening the same item and reopening the same position within it need different done-checks.
 
 ## Resolve ambiguity with contrasting behavior
-When settled rules do not answer it, ask a question only if plausible answers produce different observable behavior.
+**When settled rules do not resolve an ambiguity, ask only if plausible answers produce different observable behavior.**
+
 - State the accepted outcome and the nearest rejected or alternate outcome, using only the starting state, actor and input, result and side effect that distinguish them. Mark them proposed until supported.
 - Example: before dispatch, cancellation confirms and requests one refund; after dispatch, the order is unchanged and the return route is explained.
 - A refund-call timeout leaves an uncertain external outcome; it does not prove the cancellation failed.
@@ -40,7 +51,7 @@ When accounts are required, start from the owner's convention:
 - A future central identity must preserve local users, permissions and business history.
 - A public site needs no accounts without a use case.
 
-Treat this as an owner constraint, not a request to design account infrastructure. Specify actors, permissions, record scope and preservation obligations; leave mechanisms and justified exceptions to design.
+**This is an owner constraint, not a request to design account infrastructure.** Specify actors, permissions, record scope and preservation obligations; leave mechanisms and justified exceptions to design.
 
 ## Representation and depth
 - Deferred work: a brief actor and goal description. Active workflows: an outline.

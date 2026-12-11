@@ -2,7 +2,10 @@
 
 Use this when the project has no design system or tokens, or for a new direction or material visual change. An existing identity and design system win: extend them and skip the direction work below.
 
-The aim is a screen that feels made for these people doing this job. Judge every choice by its effect on them, not by how novel it is. A fancier font or an unusual palette adds nothing on its own.
+**The aim is a screen that feels made for these people doing this job.**
+
+- Judge every choice by its effect on them, not by how novel it is.
+- A fancier font or an unusual palette adds nothing on its own.
 
 ## Find the direction
 Decide these in order, because each one narrows the next. Record each answer with its reason.
@@ -12,7 +15,11 @@ Decide these in order, because each one narrows the next. Record each answer wit
 3. **Weight.** Pick the one or two things that need attention or a decision. Make them unmistakable and everything else quieter.
 4. **Color and type.** Choose color for what it will mean to this audience and subject, and type for how it reads at this density. Then set the rest of the tokens.
 
-Watch for the look that arrives without being chosen. It changes with fashion: a cream page with a green or teal accent and serif headings, or a white page with a blue accent, uniform rounded cards and pill labels. Any of these can be right. Keep one only if you can say what it does for this person that another choice would not.
+**Watch for the look that arrives without being chosen.**
+
+- It changes with fashion: a cream page with a green or teal accent and serif headings, or a white page with a blue accent, uniform rounded cards and pill labels.
+- Any of these can be right.
+- Keep one only if you can say what it does for this person that another choice would not.
 
 ## Tokens
 Choose roles and reasons, not default values.
@@ -26,7 +33,10 @@ Choose roles and reasons, not default values.
 | Motion | Purpose of each motion | Reduced-motion setting is honored |
 
 ## Theme
-- Light is the default theme, in a tinted off-white, not pure white. Take the tint from the palette's own hue, chosen for the product and its users: off-white does not mean cream or beige. Start light even when the system is set to dark. Following the system setting is the owner's call.
+- Light is the default theme, in a tinted off-white, not pure white.
+  - Take the tint from the palette's own hue, chosen for the product and its users: off-white does not mean cream or beige.
+  - Start light even when the system is set to dark.
+  - Following the system setting is the owner's call.
 - Offer dark only when asked or when the use conditions call for it. The user can switch, and the choice is remembered.
 - Keep dark soft. Derive it from the palette's hue as a deep tinted tone, not near-black, with off-white text.
 - Measure text and control contrast in both themes. Contrast decides how dark is too dark.

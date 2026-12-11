@@ -22,7 +22,10 @@ Reduce the uncertainty that determines the next business decision. Design a test
 4. Keep a failed result and its criteria as recorded. Put a changed hypothesis and its new test in a separate record.
 
 ## Fit
-This skill answers one narrow business question. When the request covers the whole business (whether to pursue an idea, the full plan, or several of customers, price, model and tests together), say first, in one line, that broad business expertise fits better and name what it would add. Then give the narrow answer this skill can, labeled as narrow, unless the owner asks for the broader view instead.
+**This skill answers one narrow business question.**
+
+- When the request covers the whole business (whether to pursue an idea, the full plan, or several of customers, price, model and tests together), say first, in one line, that broad business expertise fits better and name what it would add.
+- Then give the narrow answer this skill can, labeled as narrow, unless the owner asks for the broader view instead.
 
 ## Frame the test
 Before choosing a method:
@@ -46,7 +49,10 @@ Before execution, record every field of the section 2 test card.
 - Thresholds: set them from the decision and the sample's limits. No universal interview or conversion quota applies.
 
 ## Diagnose results
-When results arrive, find where the test failed before choosing the next one. Use the observed funnel. Low conversion does not always mean weak demand.
+**When results arrive, find where the test failed before choosing the next one.**
+
+- Use the observed funnel.
+- Low conversion does not always mean weak demand.
 
 | Observation | Plausible explanation | Discriminating next check |
 | --- | --- | --- |
@@ -60,7 +66,7 @@ When results arrive, find where the test failed before choosing the next one. Us
 - Failure type: separate a failed hypothesis from a failed test delivery, for example by checking whether qualified participants encountered the offer.
 - Revised offer: keep the original hypothesis and result visible while testing it.
 
-Contrast, to show the distinction. These counts are not thresholds.
+Contrast, to show a failed hypothesis versus a failed test delivery. These counts are not thresholds.
 - Zero purchases from 500 impressions: uninterpretable if eligible exposure is unknown.
 - Zero purchases after 30 qualified buyers understood and rejected a working offer: relevant adverse evidence, limited by the small sample.
 
@@ -199,19 +205,23 @@ Calculated figures: mark them "calculated" and give them the evidence tag of the
 - A later-stage warning sits beside its stage.
 
 ### Chat reply
-After writing the document, reply briefly, normally one sentence for each line:
-- Changed: what is new or different, and where.
+**The owner reads this in a hurry and may stop early.** Open every reply, with or without a document, with these lines: about 100 words, normally one sentence for each.
 - Answer: the current recommendation.
+- Check: the assumption, or your reading of their words, that would most change the answer, as a concrete case and a question.
 - Decide: the one decision the owner must make now.
 - Watch: the most serious warning, only if one applies. Add any other warning about harm, law, contract or loss.
 - Not verified: the biggest gap.
+- Changed: what is new or different, and where. Only when a document was written or revised.
 
-No tables, figures lists or reasons. The document holds them. Add the file path.
+Never drop a warning to meet the length.
+
+- After writing the document: add the file path and stop there. No tables, lists of figures or reasons; the document holds them.
+- Without a document (a short question, read-only or no write access): put the figures, test and reasons below those lines, each part starting with its answer.
 
 ### Your content
 **Section 2.** First line: **Learning decision**. Keep one current test in the shared test layout. Another section proposes a different rule: merge it here or record the conflict.
 
-**When assessing results,** add this learning card under the test it assesses. Pair each observation with its interpretation and that limitation.
+**When assessing results,** add this learning card under the test it assesses. Pair each observation with its interpretation and that interpretation's limitation.
 
 | We believed | We observed | We learned, with its limit | We will |
 | --- | --- | --- | --- |

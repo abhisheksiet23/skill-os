@@ -13,7 +13,8 @@ Reduce the uncertainty that determines the next business decision. Design a test
 ## What it writes
 This work goes in section 2, the one home for tests, including tests of the outreach plan. It informs the section 8 conditions on whether customers will act.
 - Open section 2 with the learning decision, and keep one current test. When another section proposes a different rule, merge it or record the conflict.
-- When assessing results, add under the test: what we believed, what we observed, what we learned with its limit, and what we will do, pairing each observation with its interpretation and limit. Treat differing signals separately.
+- When assessing results, add under the test: what we believed, what we observed, what we learned with its limit, and what we will do, pairing each observation with its interpretation and limit.
+  - Treat differing signals separately.
 - Beside the test, state the limits found when weighing the evidence and what a pass would not prove.
 - When interviews help, put the questions in section 3. Ask about past behavior and specifics. Do not pitch first or ask whether they would buy.
 - Section 8, when asked to rank assumptions: order the shared list, naming each risk type and why to test it first.
@@ -34,9 +35,17 @@ Fix: the claim that could prove false; who is eligible, how many, how they are r
 - Say what each way of approaching people must not do or record.
 
 ## Choose the evidence
-Prefer an available observation or record that tests the same uncertainty. Otherwise choose the cheapest credible evidence that could change the decision: usage, support or sales records, interviews about recent behavior, observation, offer tests, concierge delivery, prototype tests or payments. Match the test to the uncertainty: visual preference cannot validate willingness to pay, and polite interest is not a sale.
+**Prefer an available observation or record that tests the same uncertainty.**
 
-Record the whole test before it runs. Where conversion matters, define the eligible population and the exposure denominator, and count people reached, offers seen, qualified buyers and commitments separately. Set thresholds from the decision and the sample's limits; no universal interview or conversion quota applies. When one decisive test suffices, add no brand exercise or expanded report.
+- Otherwise choose the cheapest credible evidence that could change the decision: usage, support or sales records, interviews about recent behavior, observation, offer tests, concierge delivery, prototype tests or payments.
+- Match the test to the uncertainty: visual preference cannot validate willingness to pay, and polite interest is not a sale.
+
+**Record the whole test before it runs.**
+
+- Where conversion matters, define the eligible population and the exposure denominator, and count people reached, offers seen, qualified buyers and commitments separately.
+- Set thresholds from the decision and the sample's limits; no universal interview or conversion quota applies.
+
+When one decisive test suffices, add no brand exercise or expanded report.
 
 ## Diagnose results
 Find where the test failed before choosing the next one, using the observed funnel. Low conversion does not always mean weak demand.
@@ -49,10 +58,16 @@ Find where the test failed before choosing the next one, using the observed funn
 | Claimed commitments exceed logged purchases, or checkout or events fail | Measurement or transaction failure | Reconcile records and complete the intended path. Call the original result inconclusive until the behavior is observable |
 | Buyers pay once but need exceptional founder help or do not return | First demand only; repeatability not shown | Observe the next natural use or purchase cycle and the cost of normal delivery. Do not extrapolate pilot conversion to retention |
 
-Choose the explanation from evidence, never because it rescues the idea. Keep the original hypothesis and result visible while testing a revised offer. As a contrast, not a threshold: no purchases from 500 impressions cannot be read if eligible exposure is unknown, while no purchases after 30 qualified buyers understood and rejected a working offer is relevant adverse evidence, limited by the small sample.
+**Choose the explanation from evidence, never because it rescues the idea.**
+
+- Keep the original hypothesis and result visible while testing a revised offer.
+- As a contrast, not a threshold: no purchases from 500 impressions cannot be read if eligible exposure is unknown, while no purchases after 30 qualified buyers understood and rejected a working offer is relevant adverse evidence, limited by the small sample.
 
 ## Weigh the evidence
-Report source, sample bias, observed against stated behavior, commitments and limitations. Check whether founder relationships, incentives or heavy manual help explain the result. For some demand questions payment is stronger than praise; alone it proves neither repeatability nor profitable delivery.
+**Report source, sample bias, observed against stated behavior, commitments and limitations.**
+
+- Check whether founder relationships, incentives or heavy manual help explain the result.
+- For some demand questions payment is stronger than praise; alone it proves neither repeatability nor profitable delivery.
 
 For a question only about testing, stop at the learning decision.
 

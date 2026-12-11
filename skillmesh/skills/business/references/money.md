@@ -1,6 +1,10 @@
 # Money: price, model and cash
 
-Part of the business skill; its rules on evidence, permission, safety and the shared document apply. Use it for any money figure: from one price to whether the business can deliver, earn an adequate return and fund the path there. This work goes in sections 6 and 7, with any price test in section 2. It informs the section 8 conditions on whether the price works for buyer and seller, the money meets the goal and capacity can deliver.
+**Part of the business skill; its rules on evidence, permission, safety and the shared document apply.**
+
+- Use it for any money figure: from one price to whether the business can deliver, earn an adequate return and fund the path there.
+- This work goes in sections 6 and 7, with any price test in section 2.
+- It informs the section 8 conditions on whether the price works for buyer and seller, the money meets the goal and capacity can deliver.
 
 For a question only about price, stop at the requested pricing decision. For a question only about viability, stop at that boundary.
 
@@ -30,15 +34,29 @@ Establish the decision: sustainable income, an operating change, growth investme
 - Label provisional assumptions.
 
 ## Start from one unit
-Before any total: what one sale or unit brings in, how it is collected, what it costs directly and what it leaves. If the buyer can pay around you, or you have no way to collect, say so; revenue that cannot be collected is not revenue.
+**Before any total: what one sale or unit brings in, how it is collected, what it costs directly and what it leaves.**
 
-Then calculate the binding driver, and expand only if another can change viability. With no owner goal, show what the units must cover and what volume that needs, and ask for the goal; do not build the answer on a target you made up. If a conclusion rests on a doubtful or possibly unlawful income, show the result without it first.
+- If the buyer can pay around you, or you have no way to collect, say so; revenue that cannot be collected is not revenue.
+
+**Then calculate the binding driver, and expand only if another can change viability.**
+
+- With no owner goal, show what the units must cover and what volume that needs, and ask for the goal; do not build the answer on a target you made up.
+- If a conclusion rests on a doubtful or possibly unlawful income, show the result without it first.
 
 ## Test the shape against reach and capacity
-Compare the volume needed with what this market, route, site or channel can plausibly supply and what the owner and team can deliver. Convert it to a rate someone can picture, such as per day or per person, with the assumptions. Where two or more groups must join, check each side's volume and matching. If the recommended shape cannot supply the need, or nothing shows it can, say so.
+Compare the volume needed with what this market, route, site or channel can plausibly supply and what the owner and team can deliver.
+
+- Convert it to a rate someone can picture, such as per day or per person, with the assumptions.
+- Where two or more groups must join, check each side's volume and matching.
+- If the recommended shape cannot supply the need, or nothing shows it can, say so.
 
 ## Build the smallest useful engine
-Reuse existing inputs with units and dates. Keep realized price, volume and mix separate, so discounts and a changing mix stay visible. Trace acquisition channel and sales effort, conversion, onboarding, delivery, support and rework, repeat purchase or retention, and cash collection. Separate variable delivery, acquisition, fixed costs and founder time, and count each cost once. Unpaid founder time still has an economic cost.
+**Reuse existing inputs with units and dates.**
+
+- Keep realized price, volume and mix separate, so discounts and a changing mix stay visible.
+- Trace acquisition channel and sales effort, conversion, onboarding, delivery, support and rework, repeat purchase or retention, and cash collection.
+- Separate variable delivery, acquisition, fixed costs and founder time, and count each cost once.
+- Unpaid founder time still has an economic cost.
 
 Read [economics checks](economics.md) when modelling.
 
@@ -54,7 +72,11 @@ Use scenarios where they expose drivers that change the decision, keeping relate
 - Assess defensibility, distribution and expansion only as far as they change the decision.
 - Distinguish sustainable small-business economics from venture-scale return potential.
 
-For scenarios show the drivers changed, break-even or capacity, and lowest cash and when, stating shared assumptions once. Link a working model for long calculations. When it changes the decision show contribution, break-even and capacity, adding acquisition cost and payback only with a basis. Put the observation that would reverse the verdict in section 1 and any threshold in section 2.
+**For scenarios show the drivers changed, break-even or capacity, and lowest cash and when, stating shared assumptions once.**
+
+- Link a working model for long calculations.
+- When it changes the decision show contribution, break-even and capacity, adding acquisition cost and payback only with a basis.
+- Put the observation that would reverse the verdict in section 1 and any threshold in section 2.
 
 ## Design price options
 Decide five things separately: payer, purchased value, price metric, package and price level.

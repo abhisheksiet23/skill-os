@@ -73,6 +73,8 @@ Use short lists for actions/findings and tables for genuine alternatives, scenar
 
 Avoid tool diaries, duplicate summaries and prescribed report sizes. A small question can need one labeled result; a substantial artifact can need linked supporting detail. Finish with the useful next action only when one remains.
 
+One size is prescribed, by owner decision (2026-12-08): the part of a handover or assessment that a person must check comes first and is short enough for a hurried reader, about 100 words. Detail follows it, and no warning or consequential judgment is dropped to meet the size. The maintained skills carry the rule for their own output.
+
 ## Context discipline
 
 Use progressive disclosure:

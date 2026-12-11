@@ -1,6 +1,9 @@
 # Release the reviewed candidate and hand over operation
 
-Use this for a meaningful launch or migration. Reuse adequate project release records and provider workflows. The purpose is a recoverable, verified publication, not a new fixed document set.
+**Use this for a meaningful launch or migration.**
+
+- Reuse adequate project release records and provider workflows.
+- The purpose is a recoverable, verified publication, not a new fixed document set.
 
 ## Terms
 - **Frozen revision:** the exact, unchanging version that was reviewed.
@@ -13,7 +16,9 @@ Use this for a meaningful launch or migration. Reuse adequate project release re
 - Candidate changed after review: determine which evidence is invalidated before relying on it for launch.
 - Checks: identify which were performed locally, in preview and against real integrations.
 - Unresolved items: state the impact and an actionable owner or dependency.
-- Conversion: a primary form, booking or payment step that only pretends to work is not a functioning conversion path. If the owner chooses a simpler contact route, implement and verify that honest alternative before launch. A simulated primary conversion never ships.
+- Conversion: a primary form, booking or payment step that only pretends to work is not a functioning conversion path.
+  - If the owner chooses a simpler contact route, implement and verify that honest alternative before launch.
+  - A simulated primary conversion never ships.
 
 Recovery:
 - Record how to restore the prior version or provider deployment, who can perform it, and what data or configuration changes complicate reversal.
@@ -23,7 +28,8 @@ Recovery:
 ## Live smoke checks
 After publication, inspect the actual deployed candidate.
 - Domain: correct domain, TLS, intended pages and assets, important redirects.
-- Search: production robots.txt does not block intended pages, preview noindex rules are gone, canonical and hreflang point to production, the sitemap lists intended URLs, and structured data renders. Metadata and social previews work where applicable.
+- Search: production robots.txt does not block intended pages, preview noindex rules are gone, canonical and hreflang point to production, the sitemap lists intended URLs, and structured data renders.
+  - Metadata and social previews work where applicable.
 - Crawler policy: the live policy matches the owner's recorded decision. If none is recorded, report the gap and leave crawler rules unchanged.
 - Identity: the favicon, logo and share image render as supplied.
 - Search ownership: verify search-console ownership with an authorized account. Sitemap submission and any DNS verification need their own authorization.
@@ -64,8 +70,9 @@ Exercise and report:
 
 ## Measurement
 - Outcome: agree what a useful business outcome means.
-- Launch baseline: before launch, record what exists: source and date range, indexed pages, impressions and clicks, the query list with positions, and technical state. Without a baseline, later change cannot be attributed.
-- AI answers: capture the set at launch where access exists. Record each question, assistant and date. Reuse an existing set.
+- Launch baseline: before launch, record what exists: source and date range, indexed pages, impressions and clicks, the query list with positions, and technical state.
+  - Without a baseline, later change cannot be attributed.
+- AI answers: capture the set of AI questions and answers at launch where access exists. Record each question, assistant and date. Reuse an existing set.
 - AI answers unavailable: If no AI assistant can be queried, report the result as unknown. Never record an answer you did not observe. Your own reply is not an observation.
 - Events: map each observable event to what it establishes: traffic, call-to-action engagement, attempted submission, accepted submission, received enquiry or qualified opportunity.
 - Follow-up: identify the outcomes needing business follow-up. Do not call a call-to-action click a lead. Do not treat a thank-you view as receipt.

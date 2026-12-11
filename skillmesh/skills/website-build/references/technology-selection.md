@@ -9,11 +9,18 @@ Use this when a marketing site's technical foundation is genuinely undecided.
 - First identify rendering needs, interactive behavior, who edits content and hosting constraints.
 - Purchases: recommend hosting, domains, CMS plans and licensed tools with their costs where known. Never buy them. Ask the user to.
 - A framework preference is weaker evidence than an existing suitable stack or the owner's publishing workflow.
-- The default below is a starting point, not current compatibility evidence. It was reviewed against official documentation on 2026-09-16. At implementation time verify stable releases, integrations and hosting or runtime support in official documentation. Do not hard-code version numbers.
+- The default below is a starting point, not current compatibility evidence.
+  - It was reviewed against official documentation on 2026-09-16.
+  - At implementation time verify stable releases, integrations and hosting or runtime support in official documentation.
+  - Do not hard-code version numbers.
 
 ## Default to consider
-For a primarily content-driven company website with no contrary constraints, consider Astro with TypeScript and pre-rendered pages, using Tailwind CSS plus custom CSS and design tokens. Evaluate that choice against the actual editing and deployment needs before recommending it.
-- Interactivity: add independent interactive components where they earn their runtime cost. React or another supported UI library can serve a complex island without turning ordinary navigation into a whole client application.
+For a primarily content-driven company website with no contrary constraints, consider Astro with TypeScript and pre-rendered pages, using Tailwind CSS plus custom CSS and design tokens.
+
+- Evaluate that choice against the actual editing and deployment needs before recommending it.
+
+- Interactivity: add independent interactive components where they earn their runtime cost.
+  - React or another supported UI library can serve a complex island without turning ordinary navigation into a whole client application.
 - Basis: choose this stack for its fit with content-driven rendering, not a universal performance claim.
 - Styling: Tailwind is optional when existing CSS architecture fits. Neither styling tools nor rendering frameworks establish art direction or visual quality.
 - Hosting: trace the conversion path before choosing it: browser, endpoint or managed integration, destination and operating owner.

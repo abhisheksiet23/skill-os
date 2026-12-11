@@ -19,7 +19,10 @@ Help the owner decide whether a case survives scrutiny, needs a different premis
 4. Keep criticism tied to the decision. Do not perform negativity, or rerun the whole investigation without cause.
 
 ## Fit
-This skill answers one narrow business question. When the request covers the whole business (whether to pursue an idea, the full plan, or several of customers, price, model and tests together), say first, in one line, that broad business expertise fits better and name what it would add. Then give the narrow answer this skill can, labeled as narrow, unless the owner asks for the broader view instead.
+**This skill answers one narrow business question.**
+
+- When the request covers the whole business (whether to pursue an idea, the full plan, or several of customers, price, model and tests together), say first, in one line, that broad business expertise fits better and name what it would add.
+- Then give the narrow answer this skill can, labeled as narrow, unless the owner asks for the broader view instead.
 
 ## Establish the decision
 - Review what is supplied. Require no earlier skill run or template.
@@ -198,21 +201,28 @@ Calculated figures: mark them "calculated" and give them the evidence tag of the
 - A later-stage warning sits beside its stage.
 
 ### Chat reply
-After writing the document, reply briefly, normally one sentence for each line:
-- Changed: what is new or different, and where.
+**The owner reads this in a hurry and may stop early.** Open every reply, with or without a document, with these lines: about 100 words, normally one sentence for each.
 - Answer: the current recommendation.
+- Check: the assumption, or your reading of their words, that would most change the answer, as a concrete case and a question.
 - Decide: the one decision the owner must make now.
 - Watch: the most serious warning, only if one applies. Add any other warning about harm, law, contract or loss.
 - Not verified: the biggest gap.
+- Changed: what is new or different, and where. Only when a document was written or revised.
 
-No tables, figures lists or reasons. The document holds them. Add the file path.
+Never drop a warning to meet the length.
+
+- After writing the document: add the file path and stop there. No tables, lists of figures or reasons; the document holds them.
+- Without a document (a short question, read-only or no write access): put the figures, test and reasons below those lines, each part starting with its answer.
 
 ### Your content
 **Section 8.** First line: **Verdict**, the deciding reason and who owns the decision.
 
-Merge claims into the shared list. Include counterevidence, and state the decision consequence under If it fails. Order by decision impact.
+**Merge claims into the shared list.**
 
-Below it: the strongest counterargument and the strengths that survive.
+- Include counterevidence, and state the decision consequence under If it fails.
+- Order by decision impact.
+
+Below the shared list: the strongest counterargument and the strengths that survive.
 
 **Section 2:** add reversal and kill criteria that meet Set fair reversal conditions, set in advance, as rows in the shared test table.
 
@@ -223,7 +233,7 @@ Below it: the strongest counterargument and the strengths that survive.
 ### Before you finish
 Stop when further critique cannot change the decision or its safeguards.
 
-When research, demand-validation, pricing or business-economics expertise may help a decisive gap:
+When research, demand-validation, pricing or business-economics expertise may help close a decisive gap:
 - Recommend it with the question and the useful evidence. The agent decides.
 - Invoke no other skill. Do not request reviews recursively.
 

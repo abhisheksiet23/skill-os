@@ -29,8 +29,9 @@ Select the risky seam, then implement one representative path across it using th
 | The enquiry UI depends on a provider. | Exercise available acceptance, failure and unknown states across the real boundary. Test authorized receipt separately. | Accurate state wording, retry behavior and supported operator destination. |
 | A redesign changes route structure. | Follow one valuable old deep link through its proposed redirect to relevant content and action. | Search and referral intent, useful detail and destination query parameters where required. |
 
-After the proof:
 - Choose the row that addresses the actual uncertainty. Do not perform all of them by default.
+
+After the proof:
 - Record the invariant, then reuse its component and content pattern.
 - Expand proof only for a genuinely different page purpose or boundary.
 - If real content forces an approved design change, explain its buyer consequence and preserve existing design authority. Do not silently replace the visual direction with framework defaults.
@@ -39,7 +40,10 @@ After the proof:
 - Rendering: put each page's important text, headings and links in the HTML a crawler receives. Do not leave them only in client-side script. Check the raw and the rendered output.
 - Metadata: use the titles and descriptions supplied with the copy. If none exist, write unique ones from each page's target queries.
 - Page structure: one heading hierarchy, descriptive internal links and social previews. Place the supplied favicon set and share image.
-- URLs: give each page one canonical URL. Handle URL variants such as trailing slash, case and parameters. Use correct status codes: 301 for moved, a real 404 for gone. Add hreflang only for real language or region variants.
+- URLs: give each page one canonical URL.
+  - Handle URL variants such as trailing slash, case and parameters.
+  - Use correct status codes: 301 for moved, a real 404 for gone.
+  - Add hreflang only for real language or region variants.
 - Sitemap and robots: list intended URLs only. robots.txt controls crawling, not indexing, and noindex works only on a crawlable page. A preview's indexing and blocking rules must not ship as production settings.
 - Structured data: use it only for facts visible on the page and types the page qualifies for. Validate it with available tools.
 - Markup limits: do not mark up reviews, FAQs or prices the page does not show. Valid markup does not guarantee display or ranking.
@@ -63,7 +67,7 @@ Before wiring a form:
 
 Copy:
 - Follow project terminology and approved copy.
-- Include strings that define state or consequences and state conditions in acceptance checks. Labels match actual actions. Shortening preserves validation rules, costs, commitment and supported recovery.
+- In acceptance checks, include state conditions and the strings that define state or consequences. Labels match actual actions. Shortening preserves validation rules, costs, commitment and supported recovery.
 
 Security and abuse:
 - Validate at the trust boundary and use appropriate abuse protection.
@@ -103,8 +107,12 @@ Inspection:
 - Control image dimensions and formats, fonts, script weight, third-party embeds and avoidable layout shifts.
 - Measurement: measure a representative candidate under recorded conditions. Explain the limits of synthetic results. Do not promise a universal score or field performance without field evidence.
 - Images: use responsive sources and purposeful crops. Preserve visual quality while controlling transfer size. Do not lazy-load the main above-the-fold image by default.
-- Constraints: check the site with representative mobile network and CPU constraints and reduced motion as tools permit. Record conditions and simulation limits. Visual ambition must work on mobile hardware and connections, not only a powerful desktop.
-- Conversion events: define them around meaningful milestones. Distinguish call-to-action clicks, attempted submissions, accepted submissions and qualified outcomes where measurable. Avoid collecting form contents or unnecessary identifiers.
+- Constraints: check the site with representative mobile network and CPU constraints and reduced motion as tools permit.
+  - Record conditions and simulation limits.
+  - Visual ambition must work on mobile hardware and connections, not only a powerful desktop.
+- Conversion events: define them around meaningful milestones.
+  - Distinguish call-to-action clicks, attempted submissions, accepted submissions and qualified outcomes where measurable.
+  - Avoid collecting form contents or unnecessary identifiers.
 - Tracking and consent: determine requirements from the actual project context and current applicable guidance.
 - Consent: where consent is required, do not load non-essential tracking before it. Verify the real requests and cookies on first load.
 - Privacy notice: it must name the tools actually used.

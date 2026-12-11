@@ -2,11 +2,13 @@
 Use for the default shortlist screening of a new standalone public brand, company or product unless the brief establishes an existing-domain home or excludes research.
 
 - Also use whenever the user requests a domain check.
-- A public feature hosted under an existing product/domain does not automatically need one.
+- A public feature hosted under an existing product/domain does not automatically need domain screening.
 - Screen the actual shortlist before recommending; do not defer the check to the user when read-only lookup tools are available.
 - Recheck finalists before registration.
 
-The outcome is an evidence-backed registration status for exact domains, not legal clearance or a purchase. Preserve the distinction between a strong creative candidate and one that satisfies a verified domain requirement.
+**The outcome is an evidence-backed registration status for exact domains, not legal clearance or a purchase.**
+
+- Preserve the distinction between a strong creative candidate and one that satisfies a verified domain requirement.
 
 1. **Agree on domain strategy.** Default to `.com` for broadly marketed commercial brands; also consider target-market and category TLDs (`.in`, `.co`, `.io`, `.dev`, etc.) where appropriate. Ask about geographic markets and preferred TLD only if the answer would change the recommendation. Note that some TLDs have eligibility or use restrictions.
 2. **Normalize each candidate.** Check the exact spelling without spaces, plus only sensible variants (for example `getNAME.com`, `tryNAME.com`, or `NAMEqa.com`). Avoid silently substituting a hyphenated or misspelled address for an exact match.
@@ -43,7 +45,9 @@ Use an existing registrar integration or a registrar's interactive search when a
 Interpret the response body as well as transport status:
 
 - A successful RDAP domain object matching the requested FQDN establishes **registered**. Do not expose registrant contact details in the naming report.
-- An authoritative not-found response means **no registration record found; registrability unconfirmed**. Confirm with a live registrar or registry availability result before reporting **available to register**. If confirmation is inaccessible, keep it **unknown**.
+- An authoritative not-found response means **no registration record found; registrability unconfirmed**.
+  - Confirm with a live registrar or registry availability result before reporting **available to register**.
+  - If confirmation is inaccessible, keep it **unknown**.
 - An unsupported TLD, invalid response, access denial, timeout, rate limit or tool error means **unknown**. It is neither registered nor available evidence. Avoid repeated retries against a blocked source.
 - If registrar and registry evidence disagree, report the disagreement and keep availability **unknown** until resolved. A verified resale listing is an acquisition option, not ordinary registration availability.
 

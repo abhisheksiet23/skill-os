@@ -24,10 +24,13 @@ Work with existing tools when Serena is unavailable.
 ## Gaps and repair
 - Distinguish configured languages from those loaded by the active provider process.
 - After a project-local configuration repair, verify the affected lookup in the active process. A saved file or successful reactivation alone is not proof that settings reloaded.
-- If it keeps old settings, use the host-supported refresh or a fresh task-owned provider process within authorization, then recheck binding and the affected definition or relationship. Do not terminate another chat's provider.
+- If the active process keeps old settings, use the host-supported refresh or a fresh task-owned provider process within authorization, then recheck binding and the affected definition or relationship.
+  - Do not terminate another chat's provider.
 - Dependency installation or application framework changes need their own task authorization; navigation readiness does not supply it.
 - If refresh or repair is unavailable or outside scope, continue with source search and report the specific semantic gap.
-- An empty response is not proof of no usages. Check initialization, language support, dependencies and ignore rules. Use `rg` and file reads for unsupported paths, routes, configuration, reflection, SQL and framework relationships.
+- An empty response is not proof of no usages.
+  - Check initialization, language support, dependencies and ignore rules.
+- Use `rg` and file reads for unsupported paths, routes, configuration, reflection, SQL and framework relationships.
 - For Angular, verify template relationships separately; the language server needs resolvable Angular dependencies. For C#, verify backend and runtime compatibility without changing the application's target framework.
 
 This bundle exposes navigation, not Serena editing, shell execution or memory management. Continue the authorized task through ordinary tools.

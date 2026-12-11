@@ -1,6 +1,9 @@
 # Develop and test a creative argument
 
-Turn company evidence into a page people can read and a visual direction they can recognize. Move between copy, composition and interaction as the candidate exposes weaknesses. Do not finish each in isolation and assemble them at the end.
+**Turn company evidence into a page people can read and a visual direction they can recognize.**
+
+- Move between copy, composition and interaction as the candidate exposes weaknesses.
+- Do not finish each in isolation and assemble them at the end.
 
 ## Terms
 - **Evidence job:** the question or proof a section exists to answer for the visitor.
@@ -46,7 +49,10 @@ Write each page so a visitor, a search engine and an AI assistant can each take 
 - Claims: never promise rankings, citations or traffic.
 
 ## Give the creative idea consequences
-State the idea's connection to the business, then show what changes in layout, type, imagery, tone and interaction because of it. A company that makes complexity understandable might use annotations and clear sequencing. That is an example of a consequence, not a reusable house style.
+**State the idea's connection to the business, then show what changes in layout, type, imagery, tone and interaction because of it.**
+
+- A company that makes complexity understandable might use annotations and clear sequencing.
+- That is an example of a consequence, not a reusable house style.
 
 References:
 - Record what works, why it is relevant, what would misrepresent this company and how the proposed design differs.
@@ -99,7 +105,8 @@ Run it on the page most likely to break the direction: for example a service pag
 
 ## Representative prototype
 Choose the smallest set of pages and states that could reveal a wrong direction.
-- Content: include the distinctive story and difficult content, such as long service explanations, proof, comparisons, pricing qualifications or forms. A favorable short-copy homepage alone is a weak test of a multi-page design.
+- Content: include the distinctive story and difficult content, such as long service explanations, proof, comparisons, pricing qualifications or forms.
+  - A favorable short-copy homepage alone is a weak test of a multi-page design.
 - Forms: show validation, success and failure visibly. Label external calls as simulated unless genuinely integrated.
 - Order: render the sample before extending shared layouts. Correct weaknesses in argument, composition and interaction first. Then reuse the working pattern where page purposes match.
 - Expansion: widen the sample when a different page purpose or state introduces a new risk. An inspected homepage does not cover a complex detail page by implication.
@@ -111,7 +118,9 @@ Use these lenses to locate a weakness, not to award a reassuring score.
 - Credibility: do claims, proof, visuals and operational promises agree?
 - Hierarchy: is the scan path intentional? Are crucial qualifications legible rather than visually buried?
 - Composition: inspect type scale, line breaks, text measure, spacing, alignment, image quality and crops, and section transitions in the browser.
-- Art direction: compare the complete page to the recorded benchmarks. Check that the asset family is coherent, imagery is meaningful and secondary sections and pages sustain the opening's quality. A beautiful isolated hero does not establish a beautiful website.
+- Art direction: compare the complete page to the recorded benchmarks.
+  - Check that the asset family is coherent, imagery is meaningful and secondary sections and pages sustain the opening's quality.
+  - A beautiful isolated hero does not establish a beautiful website.
 - Mobile: inspect content order, navigation, touch affordances, forms, sticky elements, overflow and use of limited space.
 - Interaction: check focus, keyboard access, reduced motion, contrast, link meaning, validation and recovery where represented.
 
@@ -120,4 +129,8 @@ For each meaningful finding:
 - Fix it, then re-render the affected view and any other composition sharing the change.
 - Review mobile first, then intermediate and desktop layouts.
 
-Judge completion against the creative idea and the complete reading journey. If the opening is strong but secondary sections are generic, the direction is not yet demonstrated. Retain enough inspected evidence to show the result and its limits. A numerical self-score cannot establish craft or measured customer response.
+**Judge completion against the creative idea and the complete reading journey.**
+
+- If the opening is strong but secondary sections are generic, the direction is not yet demonstrated.
+- Retain enough inspected evidence to show the result and its limits.
+- A numerical self-score cannot establish craft or measured customer response.

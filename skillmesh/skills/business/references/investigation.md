@@ -1,6 +1,9 @@
 # Investigation lenses and commitment contrasts
 
-Use these to find a missed question or choose a bounded commitment. They are not stages or required report sections. Start where uncertainty could cheaply defeat the next commitment, revisit a lens when new evidence changes its premise, and skip one that adequate evidence already settles.
+**Use these to find a missed question or choose a bounded commitment.**
+
+- They are not stages or required report sections.
+- Start where uncertainty could cheaply defeat the next commitment, revisit a lens when new evidence changes its premise, and skip one that adequate evidence already settles.
 
 ## Lenses
 
@@ -24,7 +27,9 @@ Use these to find a missed question or choose a bounded commitment. They are not
 - A good small business can be a poor venture investment.
 
 ## Commitment contrasts
-Weigh information value against downside: compare the exposure of being wrong with the cost and delay of better evidence, within what the owner can accept. Cheap activity that cannot separate the deciding explanations is not efficient learning.
+Weigh information value against downside: compare the exposure of being wrong with the cost and delay of better evidence, within what the owner can accept.
+
+- Cheap activity that cannot separate the deciding explanations is not efficient learning.
 
 | Uncertainty and exposure | Useful next commitment | Decision boundary |
 | --- | --- | --- |
@@ -34,4 +39,7 @@ Weigh information value against downside: compare the exposure of being wrong wi
 | Proposed scale depends on exceptional founder sales and manual support | Test one acquisition and delivery path without those exceptions | Expand only when that path supports its added cost and exposure. Keeping a small viable business is a distinct option |
 
 ## Business case
-Scale its detail to the decision. It may cover segment and offer, evidence, alternatives, differentiation, pricing, distribution, operations, scenarios and learning milestones, using the shared document's sections. Label fictional cases and illustrative values clearly, and do not carry their assumptions into the real project's baseline.
+**Scale its detail to the decision.**
+
+- It may cover segment and offer, evidence, alternatives, differentiation, pricing, distribution, operations, scenarios and learning milestones, using the shared document's sections.
+- Label fictional cases and illustrative values clearly, and do not carry their assumptions into the real project's baseline.

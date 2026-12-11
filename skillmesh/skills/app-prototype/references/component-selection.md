@@ -8,7 +8,10 @@ Start with:
 - Adequate accepted designs and suitable existing components.
 
 ## Candidate patterns and reasons to depart
-These are starting hypotheses. Combine or replace them when the task requires. Records do not imply a table, and a domain interaction need not match an entry.
+**These are starting hypotheses.**
+
+- Combine or replace them when the task requires.
+- Records do not imply a table, and a domain interaction need not match an entry.
 
 | Task and conditions | Candidate pattern | Reason to choose differently |
 | --- | --- | --- |
@@ -33,11 +36,22 @@ New UI without an adequate system:
 - Check keyboard operation, accessible names and roles, focus movement, selection and error and recovery states in the resulting prototype. A library's reputation does not verify the composition.
 
 ## Decision examples
-- **Routine comparison:** an operator compares 40 deliveries by due time, location and status. Start with aligned rows and a detail view. Prioritize deciding attributes on narrow screens. If the decision depends on long exception explanations, rebalance reading and comparison instead of forcing them into cells.
-- **New domain composition:** a reviewer connects passages in a long incident account to evidence and unresolved contradictions. Compose a reading pane, linked evidence and an annotation or decision surface, not a record table. Keep keyboard access and context while moving between them. A sequential reading and evidence view may fit a narrow screen better. This departure needs no approval.
+- **Routine comparison:** an operator compares 40 deliveries by due time, location and status.
+  - Start with aligned rows and a detail view.
+  - Prioritize deciding attributes on narrow screens.
+  - If the decision depends on long exception explanations, rebalance reading and comparison instead of forcing them into cells.
+- **New domain composition:** a reviewer connects passages in a long incident account to evidence and unresolved contradictions.
+  - Compose a reading pane, linked evidence and an annotation or decision surface, not a record table.
+  - Keep keyboard access and context while moving between them.
+  - A sequential reading and evidence view may fit a narrow screen better.
+  - This departure needs no approval.
 - **Settled design:** an accepted journey already uses accessible expandable summaries. Reuse it when adequate. The table suggestion and library preference do not reopen it or justify replacing the system.
 
-Record in design artifacts only choices that matter later, supported-component mappings and deliberate deviations. The inspectable prototype and its observed interaction and viewport evidence stay primary. These suggestions do not replace rendering and exercising the journey. They do not prove user comprehension, production integration or savings.
+**Record in design artifacts only choices that matter later, supported-component mappings and deliberate deviations.**
+
+- The inspectable prototype and its observed interaction and viewport evidence stay primary.
+- These suggestions do not replace rendering and exercising the journey.
+- They do not prove user comprehension, production integration or savings.
 
 ## Refine suggestions from development feedback
 Use feedback from prototyping, implementation, QA and actual use to refine this reference as well as the application.

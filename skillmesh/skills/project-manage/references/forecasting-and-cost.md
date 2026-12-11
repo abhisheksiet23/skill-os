@@ -1,12 +1,23 @@
 # Forecasting with incomplete evidence
 
-Use this reference to answer what can be ready when, what controls that forecast, and which expenditure is actually known. Preserve useful ranges and transparent calculations when some inputs are missing. Uncertainty calls for bounded reasoning, not fabricated precision or an automatic refusal to estimate.
+**Use this reference to answer what can be ready when, what controls that forecast, and which expenditure is actually known.**
+
+- Preserve useful ranges and transparent calculations when some inputs are missing.
+- Uncertainty calls for bounded reasoning, not fabricated precision or an automatic refusal to estimate.
 
 ## Establish the planning basis and the driving dependency
 
-Recover an authorized baseline if one exists. Otherwise establish a current planning basis, recording its adoption date and authority; never invent an earlier commitment. A requested target is not proof of feasibility. Reconcile scope changes and partial acceptance before comparing progress.
+**Recover an authorized baseline if one exists.**
 
-Decompose enough to forecast the next useful outcome. Identify prerequisites, external inputs, shared resource/environment constraints, remaining effort and uncertainty. Calendar time is not active execution time. Account for available work periods, tool limits, waiting, integration and verification; parallel tasks cannot all consume the same scarce resource simultaneously.
+- Otherwise establish a current planning basis, recording its adoption date and authority; never invent an earlier commitment.
+- A requested target is not proof of feasibility.
+- Reconcile scope changes and partial acceptance before comparing progress.
+
+**Decompose enough to forecast the next useful outcome.**
+
+- Identify prerequisites, external inputs, shared resource/environment constraints, remaining effort and uncertainty.
+- Calendar time is not active execution time.
+- Account for available work periods, tool limits, waiting, integration and verification; parallel tasks cannot all consume the same scarce resource simultaneously.
 
 State the basis of a forecast: relevant observed history, supplied estimates or a provisional assumption.
 
@@ -24,13 +35,25 @@ Use supplied task estimates, relevant actuals or inspection of a representative 
 - If a defensible range is still unavailable, identify the smallest observation that would improve the decision and obtain it within authority when worthwhile.
 - Revisit the estimate as work supplies evidence.
 
-Calculate technical readiness from the remaining active work, real precedence constraints and available capacity. Tasks without precedence dependencies still compete for the same agent or environment. State whether the result describes active working time or elapsed calendar time, and keep unbounded external acceptance separate.
+**Calculate technical readiness from the remaining active work, real precedence constraints and available capacity.**
 
-Do not average durations across unlike work or extrapolate a small first increment to a broad catalogue. Completion counts can describe throughput only when units/completion rules are comparable. Show implemented, verified and accepted outcomes separately where they differ. Any overall percentage requires a stable denominator, explicit weighting and completion rule; omission is better than a misleading number.
+- Tasks without precedence dependencies still compete for the same agent or environment.
+- State whether the result describes active working time or elapsed calendar time, and keep unbounded external acceptance separate.
+
+**Do not average durations across unlike work or extrapolate a small first increment to a broad catalogue.**
+
+- Completion counts can describe throughput only when units/completion rules are comparable.
+- Show implemented, verified and accepted outcomes separately where they differ.
+- Any overall percentage requires a stable denominator, explicit weighting and completion rule; omission is better than a misleading number.
 
 ## Establish financial coverage before calculating a total
 
-Use authorized provider charges, exports or telemetry when available. Record period/cutoff, currency, provider/model/tool, source, attribution and coverage. Distinguish observed charges, usage-based estimates and allocated subscription cost. Apply historical rates appropriate to the usage/model/version and billing dimensions when estimating; verify them if needed rather than silently using today's list price. Tokens alone are not dollars.
+**Use authorized provider charges, exports or telemetry when available.**
+
+- Record period/cutoff, currency, provider/model/tool, source, attribution and coverage.
+- Distinguish observed charges, usage-based estimates and allocated subscription cost.
+- Apply historical rates appropriate to the usage/model/version and billing dimensions when estimating; verify them if needed rather than silently using today's list price.
+- Tokens alone are not dollars.
 
 Deduplicate overlapping exports and parent/child agent totals.
 
@@ -45,7 +68,11 @@ Reconcile observed actual-to-date, known commitments and estimated remaining cos
 - If reporting coverage is incomplete, show the observed subtotal and missing coverage; any total forecast must account for the gap explicitly or remain unavailable.
 - A remaining allowance calculated from a partial subtotal is not the true unspent budget.
 
-Compare with actual owner-authorized limits and delegation. Provide a recommendation when a material trade-off exceeds authority; do not introduce new limits or require permission for routine activity already authorized. No billing access means unavailable cost evidence, not zero spend. Identify the smallest useful data request or supported import; do not build a billing integration merely to populate a report.
+**Compare with actual owner-authorized limits and delegation.**
+
+- Provide a recommendation when a material trade-off exceeds authority; do not introduce new limits or require permission for routine activity already authorized.
+- No billing access means unavailable cost evidence, not zero spend.
+- Identify the smallest useful data request or supported import; do not build a billing integration merely to populate a report.
 
 At adoption or a genuine cost decision, establish which authorized spend source is actually accessible, its cutoff/coverage and any attribution method.
 
@@ -77,6 +104,14 @@ Use direct execution when startup/supervision outweighs the saving, delegation i
 
 ## Test whether an intervention improved delivery
 
-Use milestone/scope variance, blocked work and remaining-work forecasts before elaborate indices. Earned-value ratios require defensible planned value, completion measurement and actual-cost coverage. AI spend alone may poorly represent delivery value; do not infer project health from a cheaper run. Quantitative risk/capacity analysis is useful only when its inputs and decision consequence justify it.
+**Use milestone/scope variance, blocked work and remaining-work forecasts before elaborate indices.**
 
-For an optimization, record the constraint, proposed action, expected effect, comparable observation window and quality guardrails. Distinguish reduced waiting, reduced active work and reduced billing. Preserve prior failures and contrary evidence; an intervention can improve one dimension while worsening another. Mark gains unknown when data or comparability is insufficient.
+- Earned-value ratios require defensible planned value, completion measurement and actual-cost coverage.
+- AI spend alone may poorly represent delivery value; do not infer project health from a cheaper run.
+- Quantitative risk/capacity analysis is useful only when its inputs and decision consequence justify it.
+
+For an optimization, record the constraint, proposed action, expected effect, comparable observation window and quality guardrails.
+
+- Distinguish reduced waiting, reduced active work and reduced billing.
+- Preserve prior failures and contrary evidence; an intervention can improve one dimension while worsening another.
+- Mark gains unknown when data or comparability is insufficient.

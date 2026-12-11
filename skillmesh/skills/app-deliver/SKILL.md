@@ -5,64 +5,98 @@ description: Prepare or execute an authorized software release, verify the deplo
 
 # App Deliver
 
-Bring a specific application candidate to the requested release state and make that state unambiguous. Preparation, artifact production, installation and verified live behavior are different outcomes. Use existing authorization; this skill adds no permission to build or deploy.
+Bring one specific application candidate to the release state that was asked for, and leave no doubt which state it is in.
 
-## Identify the candidate and authorized outcome
+A person is accountable for this release. Make it easy for them to see what is true, what is not yet proven and what they are about to risk.
 
-Establish release scope, exact candidate including relevant uncommitted work, destination, live baseline and the project's existing release process.
+**Four different states.** Never report one as another:
 
-- Start from the existing package manifest/operator procedure and candidate-bound requirement, test and review evidence; inspect changed inputs and missing proof instead of rebuilding the dossier.
-- Check that required proof covers the combined candidate, not only its separately tested increments; retain unaffected proof only while its candidate, environment and assumptions remain valid.
+1. Prepared: instructions and settings exist.
+2. Built: the artifact exists.
+3. Installed: it is at the destination.
+4. Verified: it was seen working there.
 
-When available, use the use-case specification's selected flows and applicable quality/lifecycle constraints to define release scope and smoke outcomes, linked to candidate-bound QA evidence.
+A recipe is not a built, tested or deployed package. A successful upload or command is not a healthy release.
 
-- Use technical design/operator records for rollout and recovery mechanisms; consult analysis only for unresolved scope or rationale.
-- Flow readiness labels do not establish release acceptance or authority, and no particular specification format is a prerequisite.
+## Know what you may do
 
-Default to owner-controlled release compilation, publishing, package generation, database application and server changes.
+**The owner builds, publishes and deploys unless they have said otherwise.** This covers release compilation, publishing, package generation, database changes and server changes. This skill adds no permission.
 
-- A preparation request produces settings, profiles, configuration templates and operator instructions.
-- An explicit build/package request authorizes that named artifact and its local verification, not deployment or publication.
-- Honor already granted authority without asking again; resolve genuinely missing authority against the prepared candidate immediately before the dependent action.
+| Request | You may | You may not |
+| --- | --- | --- |
+| Prepare a release | Write settings, profiles, configuration templates and operator instructions | Build or deploy |
+| Build or package | Produce that named artifact and verify it locally | Deploy or publish |
+| Already authorized | Act without asking again | Stretch it to other actions |
 
-## Prepare an executable handoff
+Authority genuinely missing: ask just before the action that needs it, with the candidate already prepared.
 
-Prepare build inputs, configuration by name rather than secret value, complete migrations, operator steps, smoke checks and recovery.
+## Know what you are releasing
 
-- Resolve risky candidate/environment compatibility and recovery assumptions with the smallest authorized check before dependent release work; preparation-only scope records the required check without executing restricted actions.
-- Missing, stale or failed required evidence blocks its dependent release action while independent preparation continues.
-- Read [release procedure and risks](references/release.md) for executable operator steps with prerequisites, expected observations and stop/recovery boundaries, plus migration, coexistence and candidate-readiness concerns.
+**Name the exact candidate before anything else.**
 
-Use `releases/<version>/` at the application root for release packages and handoff by default. Add component folders only for distinct deliverables and preserve explicit project conventions. A justified layout change updates producer scripts, publish profiles, ignore rules and commands together without discarding old releases.
+- Establish scope, candidate (including relevant uncommitted work), destination, what is live now and the project's existing release process.
+- Start from the existing manifest, operator procedure and the requirement, test and review evidence for this candidate. Inspect changed inputs and missing proof; do not rebuild the whole file.
+- Proof must cover the combined candidate, not only pieces tested apart.
+- Keep earlier proof only while its candidate, environment and assumptions still hold.
 
-For database handoff or backend/frontend hosting, read [manual release packages](references/manual-release-packages.md), including its relevant IIS sections.
+Where a use-case specification exists:
 
-- Preserve an adequate existing native migration workflow unless the owner/project explicitly requires additional SQL files.
-- Review actual versioned artifact bodies and candidate identity, not just commands.
-- SQL handoffs include initial DDL/master data and ordered changes; include database creation only where the operator owns provisioning, otherwise identify the managed/provider prerequisite.
-- SQL authoring and safe local generation do not authorize execution or release compilation.
-- New EF Core/SQL Server projects retain migration-derived SQL and manual SSMS execution; other stacks retain appropriate native migrations and clients.
-- Application startup must not mutate production schema or seed data; administrator bootstrap is separate.
-- Database-free releases need no database handoff.
+- Take release scope and smoke outcomes from its selected flows and quality and lifecycle limits, linked to this candidate's QA evidence.
+- Take rollout and recovery mechanisms from design and operator records. Read analysis only for open scope or reasons.
+- A flow marked ready is not release acceptance or permission. No particular specification format is required.
 
-A recipe is not a built, tested or deployed package. Keep pending artifact and environment checks explicit rather than substituting development serving for the eventual production candidate.
+## Prepare something an operator can run
 
-## Execute and verify within authority
+**Supply everything needed to release and to recover.** Build inputs, configuration by name (never secret values), complete migrations, operator steps, smoke checks and recovery.
 
-Use the project's authorized mechanism. For interrupted or uncertain external operations, reconcile actual remote state before retrying. Diagnose failures and use only authorized recovery; repeated deployment without understanding current state is not progress.
+- Test risky compatibility and recovery assumptions with the smallest authorized check, before release work that depends on them. In preparation-only work, record the check without running anything restricted.
+- Missing, stale or failed required evidence blocks the action that depends on it. Carry on with the rest.
+- Keep pending artifact and environment checks visible. Development serving does not stand in for the production candidate.
+- Read [release procedure and risks](references/release.md) for how to write steps, migrations, running old and new together and readiness.
 
-Verify candidate identity at the destination, critical behavior, integration/configuration differences and health signals. Confirm recovery eligibility against current schema, data and persistent files. An upload or successful command does not establish a healthy release.
+**Where packages go:** `releases/<version>/` at the application root. Keep explicit project conventions. Add component folders only for separate deliverables. If a layout change is justified, update build scripts, publish profiles, ignore rules and commands together, and keep old releases.
 
-Lead the handoff with the actual state: released, not released or partially verified, and the consequence for users/operators.
+**Databases and hosting:** read [manual release packages](references/manual-release-packages.md), including the IIS sections that apply.
 
-- Use compact labeled facts for candidate, destination/time, checks, limitations and recovery, linking the package and existing records.
-- Keep operator actions in execution order with prerequisite, command/action, expected result and stop/recovery condition where needed; a comparison table can expose component/version differences.
-- Do not compress away executable details.
-- Promote only verified shipped behavior into current product knowledge; keep pending scope, unsynced local state and historical decisions distinct.
-- Update user-facing help only where needed; do not invent an in-app wiki or documentation tree.
+- Keep an adequate existing migration workflow. Add SQL files only when the owner or project explicitly requires them.
+- Review the actual versioned files and candidate identity, not only the commands.
+- SQL releases include initial schema and master data, then ordered changes. Include database creation only where the operator provisions databases; otherwise name what the provider or administrator must supply.
+- Writing or safely generating SQL does not permit running it or compiling a release.
+- New EF Core with SQL Server projects: SQL generated from migrations, run by hand in SSMS. Other stacks: their own migration tools and clients.
+- Application startup never changes the production schema or seeds data. Creating the first administrator is a separate step.
+- No database, no database handoff.
 
-For adopted automatic context maintenance, refresh this release workstream's checkpoint, verified live baseline and session assessment before handoff.
+## Execute and verify
 
-- The assessment is not release approval.
-- Finish with a usable artifact or recipe and any precise dependency preventing the requested outcome.
-- Missing proof or an unresolved data decision may warrant QA, analysis or backend expertise; recommend the gap without invoking another skill or requiring a phase sequence.
+**Check what actually happened before doing anything again.**
+
+- Use the project's authorized mechanism.
+- Interrupted or uncertain remote operation: inspect the real state before retrying.
+- Diagnose failures and use only authorized recovery. Redeploying without knowing the current state is not progress.
+- Verify at the destination: candidate identity, critical behavior, integration and configuration differences, health signals.
+- Confirm recovery is still possible with the current schema, data and stored files.
+
+## Hand over so it can be challenged
+
+**The reader is about to rely on this, or to run it.** They will read in a hurry and may stop early.
+
+- Lead with the actual state (released, not released or partly verified) and what that means for users and operators.
+- Next, what they must do or decide, and anything that cannot be undone.
+- Say what is not proven where it affects the state, actions or decisions above.
+- Where you chose a meaning or a value they did not give, show it and ask.
+
+A hurried reader takes in about 100 words before stopping, so hold the opening to that. Shorten a warning or an action they owe rather than move it down.
+
+**Below the opening, keep operator steps complete.** They are for executing, not skimming:
+
+- Actions in execution order, each with prerequisite, command or action, expected result and, where needed, when to stop or recover.
+- Candidate, destination and time, checks, limits and recovery as short labeled lines, linked to the package and records.
+- A table where it shows version differences between components.
+
+## Close
+
+- Record as current product knowledge only behavior verified as shipped. Keep pending work, unsynced local state and past decisions separate.
+- Update user help only where needed. Do not invent a wiki or documentation tree.
+- Projects with automatic context maintenance: refresh this release's checkpoint, verified live baseline and session assessment before handoff. The assessment is not release approval.
+- Finish with a usable artifact or recipe, and the exact thing still blocking the requested result, if any.
+- If missing proof or an open data decision needs QA, analysis or backend expertise, name the gap. Invoke no other skill and require no sequence.

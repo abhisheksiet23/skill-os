@@ -1,6 +1,10 @@
 # Automatic project context — adaptable project instruction snippet
 
-Use this snippet only when adopting or repairing project-owned context maintenance. Merge it into existing instructions, replace every example path with an actual authoritative source and confirm that the intended agent loads it. Preserve existing authority and delegation. The resulting instruction must work without an installed skill; the example folder layout is optional.
+**Use this snippet only when adopting or repairing project-owned context maintenance.**
+
+- Merge it into existing instructions, replace every example path with an actual authoritative source and confirm that the intended agent loads it.
+- Preserve existing authority and delegation.
+- The resulting instruction must work without an installed skill; the example folder layout is optional.
 
 ```markdown
 ## Project context
@@ -46,7 +50,7 @@ Keep the current outcome/acceptance boundary, project position, next milestone/d
 - During ordinary delivery, completing/invalidating a milestone or changing its driving blocker triggers a bounded update without waiting for a status request.
 - At resumption check summary claims against current evidence; show the as-of cutoff and unknowns.
 - Reuse adequate records and avoid full report rewrites or duplicate assessments.
-- Keep required self-assessments in the mapped assessment record or existing work report if no location is mapped, not the owner-facing current view.
+- Keep required self-assessments in the mapped assessment record, or in the existing work report if no location is mapped, not in the owner-facing current view.
 - Make routine choices within delegation and bring the owner only unavailable judgment or decisions outside that authority.
 - Scale controls to consequence; no fixed document set, per-tool report, simulated role hierarchy or automatic new approval step is required.
 - Context continuity preserves this state; estimates and acceptance remain grounded in their actual sources.

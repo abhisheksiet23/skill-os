@@ -23,7 +23,10 @@ Before editing a string, identify the user's task, the actual system state, the 
 | Permission request | Specific benefit, permission needed, available choice | Explain in context. Distinguish optional from prerequisite. Keep platform-owned wording |
 | Destructive confirmation | Affected object, scope, consequences, reversibility, explicit action | Keep retention exceptions and recovery windows. Do not exaggerate permanence |
 
-These are prompts for judgment, not mandatory title, body and button formulas. A routine confirmation may need only a short completion message. An unavailable action needs no invented call to action.
+**These are prompts for judgment, not mandatory title, body and button formulas.**
+
+- A routine confirmation may need only a short completion message.
+- An unavailable action needs no invented call to action.
 
 ## Voice, tone and editing
 - Use the project's terminology, house style and voice, especially representative approved strings.

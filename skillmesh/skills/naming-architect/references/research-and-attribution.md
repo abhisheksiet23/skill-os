@@ -1,6 +1,10 @@
 # Naming-skill research and attribution
 
-This ledger preserves the recorded GitHub inspection of 2026-11-10; later editorial rewrites do not constitute a fresh source or license verification. These are selected examples, not an exhaustive survey or an endorsement of their results. Git blob hashes bind the inspected contents; default-branch links may change. The source ledger mentioned in the owner's original attachment was not supplied, so no book/blog grounding is established.
+This ledger preserves the recorded GitHub inspection of 2026-11-10; later editorial rewrites do not constitute a fresh source or license verification.
+
+- These are selected examples, not an exhaustive survey or an endorsement of their results.
+- Git blob hashes bind the inspected contents; default-branch links may change.
+- The source ledger mentioned in the owner's original attachment was not supplied, so no book/blog grounding is established.
 
 | Source | Verified license | Useful contribution / adaptation |
 | --- | --- | --- |
@@ -15,7 +19,11 @@ Important disagreement: dbknv's [platform reference](https://github.com/dbknv/br
 - A reserved, restricted, unsupported or failed lookup must not become an available verdict.
 - The [IANA bootstrap](https://data.iana.org/rdap/dns.json) locates registry services; [ICANN's RDAP overview](https://www.icann.org/rdap) explains registration-data scope.
 
-Public visibility and a catalog's license label alone do not establish reusable permissions. Inspect the actual repository and any file-specific terms before a later import. MIT notices below are retained for adapted contributions; preserve applicable notices with future copied code/text. No third-party executable was installed or vendored for this change.
+**Public visibility and a catalog's license label alone do not establish reusable permissions.**
+
+- Inspect the actual repository and any file-specific terms before a later import.
+- MIT notices below are retained for adapted contributions; preserve applicable notices with future copied code/text.
+- No third-party executable was installed or vendored for this change.
 
 ## Inspected content identities
 

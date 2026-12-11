@@ -13,12 +13,16 @@ Use this for the findability part of a review. Compare like with like, label wha
 
 ## Search evidence
 - Indexing: compare indexed pages with intended pages. Review errors and excluded pages with their reasons, sitemap status, and whether new important pages are indexed.
-- Performance: review impressions, clicks, average position and queries from search console where available. Average position is volatile. Separate branded from non-branded queries. Search console does not report every query.
+- Performance: review impressions, clicks, average position and queries from search console where available.
+  - Average position is volatile.
+  - Separate branded from non-branded queries.
+  - Search console does not report every query.
 - Landing pages: check which pages receive search entries and whether they match the intended query.
-- Regressions: look for blocking rules, noindex, canonical errors, redirect faults, rendering faults or crawler rules that differ from the owner's recorded decision, shipped by a release.
+- Regressions: look for faults shipped by a release: blocking rules, noindex, canonical errors, redirect faults, rendering faults or crawler rules that differ from the owner's recorded decision.
 
 ## AI-answer evidence
-- Snapshots: repeat the baseline's questions with the same assistants. Record the date, the exact question, whether the company is named, how it is described, whether the description is accurate and which sources are cited.
+- Snapshots: repeat the baseline's questions with the same assistants.
+  - Record the date, the exact question, whether the company is named, how it is described, whether the description is accurate and which sources are cited.
 - Unavailable: If no AI assistant can be queried, report the result as unknown. Never record an answer you did not observe. Your own reply is not an observation.
 - Variation: results vary between runs, users and regions. Run each question more than once where the assistant allows, and report the variation.
 - Referrals: identify visits referred by AI assistants where analytics shows a referrer. Some are unlabeled, so the count is a floor.

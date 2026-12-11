@@ -4,7 +4,11 @@ Use this reference when a checkpoint is incomplete, a source changed or two reco
 
 ## Choose the next read by what it can change
 
-Start with the project map and this workstream's current checkpoint. Recover the requested outcome, accepted boundary, candidate, relevant proof and unresolved dependency. Follow a link or inspect implementation only when it can change one of those facts or expose an inconsistency that matters. Installation and file presence do not prove guidance loading or runtime behavior.
+**Start with the project map and this workstream's current checkpoint.**
+
+- Recover the requested outcome, accepted boundary, candidate, relevant proof and unresolved dependency.
+- Follow a link or inspect implementation only when it can change one of those facts or expose an inconsistency that matters.
+- Installation and file presence do not prove guidance loading or runtime behavior.
 
 | Observation | Discriminating check | Useful action |
 | --- | --- | --- |
@@ -17,12 +21,27 @@ Start with the project map and this workstream's current checkpoint. Recover the
 
 ## Preserve distinctions in the correction
 
-Example: an accepted billing rule requires account-scoped invoices. A checkpoint says an updated query is complete, but its only test report covers the preceding query. A weak recovery promotes the old pass and starts UI polish. A useful recovery keeps the accepted scope, identifies the updated query as unverified and selects a focused account-isolation check. It does not reopen credentials, redesign billing or reread unrelated workstreams.
+**Example: an accepted billing rule requires account-scoped invoices.**
 
-When editing, change the authoritative fact and its affected summary, linking detailed evidence once. Re-read the destination and reconcile concurrent changes; this is not atomic locking. Keep source-reported facts distinct from directly observed behavior. State what is unknown and how it affects the next action.
+- A checkpoint says an updated query is complete, but its only test report covers the preceding query.
+- A weak recovery promotes the old pass and starts UI polish.
+- A useful recovery keeps the accepted scope, identifies the updated query as unverified and selects a focused account-isolation check.
+- It does not reopen credentials, redesign billing or reread unrelated workstreams.
+
+**When editing, change the authoritative fact and its affected summary, linking detailed evidence once.**
+
+- Re-read the destination and reconcile concurrent changes; this is not atomic locking.
+- Keep source-reported facts distinct from directly observed behavior.
+- State what is unknown and how it affects the next action.
 
 ## Stop with usable continuation
 
-Leave a compact result: current boundary; candidate; accepted decision links; relevant proof/gap; next action and owner/dependency where known. A subsequent recipient should be able to choose the right work without inventing facts. Do not declare successful continuity merely because the checkpoint was written.
+Leave a compact result: current boundary; candidate; accepted decision links; relevant proof/gap; next action and owner/dependency where known.
 
-Respect adopted retention and explicit reset/no-write instructions. A clean-state reset preserves current accepted policy and required attribution, not old run outcomes. Missing historical scores do not block present work, and local upkeep does not authorize remote synchronization or publication.
+- A subsequent recipient should be able to choose the right work without inventing facts.
+- Do not declare successful continuity merely because the checkpoint was written.
+
+**Respect adopted retention and explicit reset/no-write instructions.**
+
+- A clean-state reset preserves current accepted policy and required attribution, not old run outcomes.
+- Missing historical scores do not block present work, and local upkeep does not authorize remote synchronization or publication.

@@ -1,6 +1,6 @@
 ---
 name: business-model
-description: Assess how a business creates, delivers and captures value, including delivery capacity, unit economics, acquisition, cash timing and growth scenarios. Use for viability and operating-model questions; skip claiming demand or investment readiness from spreadsheets alone. Use it when the owner asks for this method or the business document already uses its nine-section layout; otherwise prefer the `business` skill where installed.
+description: Assess how a business creates, delivers and captures value, including delivery capacity, unit economics, acquisition, cash timing and growth scenarios. Use for viability and operating-model questions; do not claim demand or investment readiness from spreadsheets alone. Use it when the owner asks for this method or the business document already uses its nine-section layout; otherwise prefer the `business` skill where installed.
 ---
 
 # Business Model
@@ -21,7 +21,10 @@ Determine whether the proposed business can deliver its offer, earn an adequate 
 5. Keep business economics separate from project commitments, and label simulated cases.
 
 ## Fit
-This skill answers one narrow business question. When the request covers the whole business (whether to pursue an idea, the full plan, or several of customers, price, model and tests together), say first, in one line, that broad business expertise fits better and name what it would add. Then give the narrow answer this skill can, labeled as narrow, unless the owner asks for the broader view instead.
+**This skill answers one narrow business question.**
+
+- When the request covers the whole business (whether to pursue an idea, the full plan, or several of customers, price, model and tests together), say first, in one line, that broad business expertise fits better and name what it would add.
+- Then give the narrow answer this skill can, labeled as narrow, unless the owner asks for the broader view instead.
 
 ## Establish the question
 Before modelling:
@@ -186,14 +189,18 @@ Calculated figures: mark them "calculated" and give them the evidence tag of the
 - A later-stage warning sits beside its stage.
 
 ### Chat reply
-After writing the document, reply briefly, normally one sentence for each line:
-- Changed: what is new or different, and where.
+**The owner reads this in a hurry and may stop early.** Open every reply, with or without a document, with these lines: about 100 words, normally one sentence for each.
 - Answer: the current recommendation.
+- Check: the assumption, or your reading of their words, that would most change the answer, as a concrete case and a question.
 - Decide: the one decision the owner must make now.
 - Watch: the most serious warning, only if one applies. Add any other warning about harm, law, contract or loss.
 - Not verified: the biggest gap.
+- Changed: what is new or different, and where. Only when a document was written or revised.
 
-No tables, figures lists or reasons. The document holds them. Add the file path.
+Never drop a warning to meet the length.
+
+- After writing the document: add the file path and stop there. No tables, lists of figures or reasons; the document holds them.
+- Without a document (a short question, read-only or no write access): put the figures, test and reasons below those lines, each part starting with its answer.
 
 ### Your content
 **Section 7.** First line: **Viability** and the binding constraint.

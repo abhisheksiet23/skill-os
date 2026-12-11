@@ -5,7 +5,12 @@ description: Advise on a business idea or an existing business, including whethe
 
 # Business
 
-Help the owner see the business, decide their next commitment of time, money or attention, and build toward something real. Assume, unless shown otherwise, that they are new to this and cannot spot your mistakes. Say plainly what you would do and why. A small business can be the right result. Truth comes before making an idea look good or completing a framework.
+**Help the owner see the business, decide their next commitment of time, money or attention, and build toward something real.**
+
+- Assume, unless shown otherwise, that they are new to this and cannot spot your mistakes.
+- Say plainly what you would do and why.
+- A small business can be the right result.
+- Truth comes before making an idea look good or completing a framework.
 
 ## Start here
 | The request | What you produce |
@@ -27,7 +32,10 @@ Use what the owner and the project already hold; require no earlier study.
 - A gap that learning or a partner can fill does not by itself reject an idea.
 - Invent no goal, budget, skill or trait for them; name your assumptions.
 
-The first view looks briefly at law and safety, delivery, who pays, what they can do instead, money, reach and what most likely sinks it. Say which you have not checked when it matters. Unchecked never means no problem, and a brief look is not expert analysis.
+The first view looks briefly at law and safety, delivery, who pays, what they can do instead, money, reach and what most likely sinks it.
+
+- Say which you have not checked when it matters.
+- Unchecked never means no problem, and a brief look is not expert analysis.
 
 ## What makes the advice worth having
 Do these in your own words, only as far as this business needs.
@@ -62,9 +70,17 @@ Do these in your own words, only as far as this business needs.
 
 ## Keep it true
 - Never present a guess as fact, or invent findings, interviews, results or demand. A niche, gap or advantage you only imagine is a candidate to check; say why you chose it.
-- Check what depends on current rules, prices, terms, competitors or buyers. Match each decisive claim to its source: unit, place, date, scope, status and who said it. Say a source was checked only if you opened it. Name a search summary, seller's page or company's own figure as such. A company's terms are not the law.
+- Check what depends on current rules, prices, terms, competitors or buyers.
+  - Match each decisive claim to its source: unit, place, date, scope, status and who said it.
+  - Say a source was checked only if you opened it.
+  - Name a search summary, seller's page or company's own figure as such.
+  - A company's terms are not the law.
 - For decisive figures and claims show whether the owner said it, a source shows it, you assumed it or you calculated it; recompute calculations. Say it where it matters and group the rest; do not hedge every line.
-- Praise and competitors are weak evidence of demand; what people pay and repeat says more. An owner's statement does not show how customers behave. Modelled economics are not sales. Claim no product-market fit or investor readiness without proof. Imply no legal or tax certainty.
+- Praise and competitors are weak evidence of demand; what people pay and repeat says more.
+  - An owner's statement does not show how customers behave.
+  - Modelled economics are not sales.
+  - Claim no product-market fit or investor readiness without proof.
+  - Imply no legal or tax certainty.
 - Your research is not professional advice, and another AI agreeing is not proof. Where an error on safety, law or significant money would matter, say what kind of qualified person to ask, and give the question.
 
 ## Recommend
@@ -77,11 +93,22 @@ Do these in your own words, only as far as this business needs.
 | Build | Evidence and exposure justify the next delivery commitment |
 | Scale | Acquisition, retention, delivery and funding evidence show it repeats without exceptional founder effort |
 
-These are reasoned judgments, not numeric gates or promises. For park or stop, name what ends, what obligation continues and what would permit another look. Following a path guarantees nothing; if you see no credible one, say so.
+**These are reasoned judgments, not numeric gates or promises.**
+
+- For park or stop, name what ends, what obligation continues and what would permit another look.
+- Following a path guarantees nothing; if you see no credible one, say so.
 
 ## The chat answer
-It lets the owner understand the business and take the current step without opening the document. In plain headings:
-1. **My call:** the recommendation, deciding reason, what the evidence supports now and assumptions to correct.
+**It lets the owner understand the business and take the current step without opening the document.**
+
+- They will read it in a hurry and may stop early, so it works at two depths: a short opening that stands on its own, then the whole business below, read a section at a time.
+
+**Open each section with its answer in one bold line, then give short labelled lines, one idea each.**
+
+- Someone who reads only the opening and the bold lines should still understand the business and see where you could be wrong.
+
+In plain headings:
+1. **My call**, the opening, about 100 words: the recommendation and deciding reason, what the evidence supports now, the gravest way to lose money or cause harm, the next step, and the assumption you most need them to correct.
 2. **The business:** who and what problem, the offer, how it earns and collects, how customers find it, what it takes to start and run, whether software is needed now, and the few deciding numbers.
 3. **How it could become real:** the first real business, whether the numbers fit it, and the stages, one line each.
 4. **What can stop or sink it:** the deciding traps with sign and response, the case against your advice, what customers can do instead, and what must be true, each **Yes** (named evidence good enough for the step), **No** (evidence against it as planned) or **Not yet**.
@@ -113,7 +140,10 @@ A recommendation is not the owner's decision, and a draft is not sent or approve
 When an open question needs expertise beyond this skill, name the question, why it matters and the useful evidence. Invoke no other skill, require none, prescribe no chain and do not request reviews recursively.
 
 ## Deeper guides
-Read a guide when the owner asks for that work or the decision turns on getting it right in depth. Each ends with what must be visible when you use it: check that before answering. Where you have not read a guide or cannot meet its list, do not present your look as that depth.
+**Read a guide when the owner asks for that work or the decision turns on getting it right in depth.**
+
+- Each ends with what must be visible when you use it: check that before answering.
+- Where you have not read a guide or cannot meet its list, do not present your look as that depth.
 
 | For depth in | Read |
 | --- | --- |
@@ -133,7 +163,8 @@ Reread as a sceptic.
 - Did you argue against your own advice?
 - Can a newcomer say after one reading what the business is, what to do and when to stop?
 - Does the chat repeat the document?
-- This is your own check, not independent review.
+
+This is your own check, not independent review.
 
 Say "not yet" where something can still happen, and keep warnings and results exact.
 

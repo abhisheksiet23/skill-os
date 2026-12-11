@@ -60,4 +60,6 @@ The identity must follow from the company's position and survive real use on the
 - Trademark: this work does not clear a name or mark. Recommend a legal check before relying on it.
 - Craft: a final logo may need a professional designer or tool. Say so where the available tools cannot reach the quality needed.
 - Evidence: the identity is a reasoned proposal. It is not proven recognition or measured brand effect.
+
+## Critique before presenting
 - Critique: inspect the identity in the rendered prototype at narrow, intermediate and wide sizes before presenting. A logo sheet alone does not demonstrate it.

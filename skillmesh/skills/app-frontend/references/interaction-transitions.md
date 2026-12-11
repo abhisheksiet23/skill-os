@@ -1,6 +1,10 @@
 # Make state transitions explicit
 
-For the affected interaction, identify the current state, triggering event, permitted action, visible result and recovery. Use the project's ordinary state representation; add no state-machine library merely to describe a few transitions. Inspect the cases that can change this journey, rather than adding every state to every component. Making a transition explicit means deciding it; it does not require a separate stored flag or type for each state when the state can be derived.
+**For the affected interaction, identify the current state, triggering event, permitted action, visible result and recovery.**
+
+- Use the project's ordinary state representation; add no state-machine library merely to describe a few transitions.
+- Inspect the cases that can change this journey, rather than adding every state to every component.
+- Making a transition explicit means deciding it; it does not require a separate stored flag or type for each state when the state can be derived.
 
 | Trigger | Decision to make explicit | Useful proof |
 | --- | --- | --- |
@@ -26,4 +30,7 @@ For an affected restore or durable save, use the relevant sequence below. Contro
 - For a read-only search, ignoring an obsolete response may suffice; for a payment or reservation, ignoring its response does not cancel the accepted effect.
 - Trace both visible state and the service outcome before choosing cancellation or retry behavior.
 
-Implement preview or draft behavior only when the established journey calls for it. Use the actual service contract for proposed/saved/final states; a client-side distinction cannot establish permission, durable persistence or finalization safety. Keep normal completion direct and identify unsupported recovery rather than promising it in the interface.
+**Implement preview or draft behavior only when the established journey calls for it.**
+
+- Use the actual service contract for proposed/saved/final states; a client-side distinction cannot establish permission, durable persistence or finalization safety.
+- Keep normal completion direct and identify unsupported recovery rather than promising it in the interface.

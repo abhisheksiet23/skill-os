@@ -21,10 +21,14 @@ Use the bank to resolve decisions, not to administer an intake form.
 - Openness: an interview can change the recommendation. Do not frame questions only to confirm an attractive story.
 - Interpretation: distinguish a reported customer experience from the owner's interpretation of why it happened.
 
-Useful pattern: "Your deck leads with speed, but your customer examples emphasize avoiding disruption. I recommend leading with reliability. In the last few wins, what did buyers actually say tipped the decision?"
+**Useful pattern:**
+
+> "Your deck leads with speed, but your customer examples emphasize avoiding disruption. I recommend leading with reliability. In the last few wins, what did buyers actually say tipped the decision?"
 
 When the owner cannot answer:
 - Suggest what evidence could resolve it, or proceed with a clearly bounded hypothesis.
+
+Other owner responses:
 - "Everyone" as an audience calls for prioritizing buying situations. Do not silently invent a persona.
 - A request for minimal questions changes interview length, not permission to fabricate.
 
