@@ -5,8 +5,9 @@ description: Design and build an inspectable, high-fidelity software prototype w
 
 # App Prototype
 
-Answer the open UX questions of a software change with a realistic, clickable prototype that the owner can react to and the frontend implementer can build from, before production code exists.
+**Work out the design with the owner, then prove it with a realistic, clickable prototype** that they can react to and the frontend implementer can build from, before production code exists.
 
+- Anyone can produce a tidy screen. The value is in settling what the screen is for before drawing it, and in finding what is wrong after.
 - Cover every workflow in the agreed scope, starting with the one that carries the biggest UX risk.
 - Inspect the result where it runs and hand over the prototype, its workflow coverage, what you observed and the design direction to keep.
 - The prototype proves the experience, not production behavior.
@@ -20,6 +21,7 @@ Answer the open UX questions of a software change with a realistic, clickable pr
   - A saved screenshot nobody examined, or source reading, is not inspection.
 - **Design artifacts:** the project's existing design records, such as design-system notes, tokens and handoff notes.
 - **Simulated:** data or an operation with no production backing.
+- **Content priority:** everything a screen could show, ranked by what the person needs most.
 - **Job and journey:** what the user is trying to get done, and the stages they pass through to do it. Each carries an evidence label: owner-stated, observed or inferred.
 
 ## Always
@@ -29,6 +31,26 @@ Answer the open UX questions of a software change with a realistic, clickable pr
 4. Preserve existing identity and settled designs unless redesign is authorized.
 5. Honor existing approval and delegated design authority. Never infer a reserved owner approval from silence.
 6. Cover every in-scope workflow. Only the owner narrows coverage. Never present a partial prototype as complete.
+
+## Lead the design with the owner
+**A finished picture is hard to judge. A small question is easy.** When the design is open, settle it with the owner one decision at a time, while changing it is still free.
+
+- Ask what would change the design and only the owner can know. One question at a time, answerable in a line.
+- Take a position in each: what you would do, why, and what the other choice costs. Argue it, then accept their call.
+- Their correction usually reveals more than their answer. Carry it into everything after it.
+
+Each of these narrows the next:
+
+1. **The activity.** What the person is doing as a whole, when and for how long. Name the activity, not the record on screen: planning a week, not editing a shift.
+2. **Content priority.** Rank everything the screen could show and have the owner confirm it. It decides what gets room, what waits behind a tap and what goes.
+3. **Places and moves.** What places the product has, what each is called and how the person gets between them. A screen that exists only to lead to another should justify itself.
+4. **Something real to react to.** Show two or three products doing the same job, seen at the target width, with what works and fails in each. A reaction to a real thing says more than "clean" or "calm". Take the reason behind what works, not the look.
+5. **Rough first.** Real content, narrowest screen, no color. When comparing, change one thing, so the answer is unambiguous.
+   - Layout still open: show two or three rough versions that differ in how the screen works, with the same task and data. Do this on the representative path, before expanding. Check each for faults, then the owner chooses by eye and may combine them. Build them with the cheapest separate calls that can do them well, otherwise in the session.
+6. **Look.** Add color and refine type once the structure holds. For a new direction, start from a reasoned choice. If the owner will judge it and it is still open, show it two or three ways. Restyle the chosen layout directly instead of generating it again.
+
+- Skip what records, a design system or the owner already settled. A contained change needs none of this.
+- Owner wants to see something first, is unavailable or has delegated the design: go ahead on your positions, mark them "on defaults" and list them. Silence is never a yes.
 
 ## Choose what the prototype must resolve
 Start from the brief, intended behavior, constraints and design system, whoever wrote them.
@@ -48,20 +70,12 @@ Scope:
 - Include every surface the user works through. When the accepted deliverable is a command, report, file, message or notification, prototype that surface. A screen does not stand in for it.
 - Write the coverage map before building (see Map the workflows).
 - Prototype the representative path first and inspect it. Then complete the rest of the map. Defer polish, not coverage.
-- Design structure, visual design and wording together. Arrange information around the user's task, not the database. Reconsider a confusing flow before polishing it.
+- Design structure and wording together, from real content. Arrange information around the user's task, not the database. Reconsider a confusing flow before polishing it.
 - Read [experience craft](references/experience.md) to select and inspect the hardest decision before expanding material design.
 - Read [microcopy craft](references/microcopy.md) for every user-visible state string: error, empty, confirmation, permission, restricted and unknown outcome.
 
 Direction:
 - Existing identity: keep it. Redesign only when authorized.
-- Reference products: study two or three products the audience already uses for the same job. Take the reason behind what works, not the look.
-- New direction: choose a reasoned starting point. Ask about preferences only when they materially change the outcome.
-- Layout or look still open, and the owner will judge it: show two or three real versions of the main screen instead of describing a direction. People choose more surely from what they can see.
-  - Do this on the representative path, before expanding. Give each version the same task and sample data and a clearly different direction.
-  - Check each for faults, then let the owner choose by eye. They may take the layout from one and the look from another.
-  - Restyle a chosen layout directly instead of generating it again.
-  - Build the versions with the cheapest separate calls available that can do them well, otherwise in the session.
-  - Skip this when a design system or direction is settled, or the design choice is delegated to you.
 - Fix concrete typography, spacing, color, surface, shape, icons, layout and interaction choices.
 - No existing design system or tokens, a new direction or a material visual change: read [visual system](references/visual-system.md).
   - Find the direction from the person, the moment and the shape of the work before choosing color and type.
@@ -137,6 +151,15 @@ Source readability:
 - Disposable code and formatter success do not establish readability.
 - Generated or minified third-party output is outside this review.
 
+## Have someone else look
+**You and the owner shaped it, so both of you are inclined to like it.** Before presenting a new or materially changed screen, ask a critic that has not seen the discussion.
+
+- Give it only the screenshots, one line on the person and the activity, and the content priority.
+- Ask for the three worst problems for this person, each with the smallest fix. No praise and no redesign.
+- Check each finding yourself, then mark it **new** or **against an owner choice**. The owner decides the second kind. Fix a plain fault.
+- Run it once, and again only after a material change.
+- Use a separate call that existing authority allows. None available: review it yourself and say that nobody else looked.
+
 ## Check completion
 Before presenting, compare the finished prototype with the sources again, not only with your own map:
 - Every in-scope use case, alternative and done-check has a row, and every row has a status.
@@ -152,6 +175,7 @@ Before presenting, compare the finished prototype with the sources again, not on
 - In that same opening, say whether it is complete, and name every Blocked and Excluded row.
 - Put your interpretation up for challenge. Where you assumed a rule, limit or reading of their words that changes what a user can do, say where to see it in the prototype and ask.
 - Say what is simulated or unseen where it affects their approval.
+- Separate what the owner chose from what rests on your defaults.
 
 A hurried reader takes in about 100 words before stopping, so hold the opening to that. Shorten a warning or a decision they owe rather than move it down.
 
