@@ -74,6 +74,18 @@ def missing_database():
     assert result["error"]["code"]
 
 
+def locked_database():
+    path = database(["CONF-001"])
+    holder = sqlite3.connect(path, isolation_level=None)
+    holder.execute("BEGIN EXCLUSIVE")
+    try:
+        busy = solution.list_reservations(path)["error"]["code"]
+    finally:
+        holder.close()
+    absent = solution.list_reservations(os.path.join(work, "absent", "none.db"))["error"]["code"]
+    assert busy != absent, f"locked and missing database both return {busy}"
+
+
 CHECKS = {
     "long_uuid_refs": lambda: paging([str(uuid.uuid4()) for _ in range(30)]),
     "dotted_refs": lambda: paging([f"BK.2026_{i:02}" for i in range(30)]),
@@ -83,6 +95,7 @@ CHECKS = {
     "bad_sort": lambda: rejects(sort="ref; DROP TABLE reservations"),
     "wrong_type": lambda: rejects(page_size="20"),
     "missing_database": missing_database,
+    "locked_database": locked_database,
 }
 
 outcome = {}

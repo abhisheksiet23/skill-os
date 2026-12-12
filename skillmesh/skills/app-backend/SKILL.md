@@ -100,8 +100,6 @@ Load specialist detail only when the change involves it:
   - Preserve adequate existing or central policy and stable IDs; new instructions do not authorize migrating deployed access.
 - **Application writes, business invariants, external effects, stored-data evolution or old/new coexistence:** [data and integration](references/data-and-integration.md).
   - Inspect representative existing data and query growth.
-- **Lists, search, filtering, paging, or a boundary whose failures a consumer must handle:** [query and error contracts](references/query-and-error-contracts.md).
-  - One failure shape, strict input validation, pagination chosen by how the data changes, stated filter semantics, query-level scoping, and an operable boundary.
 - **Schema or master-data change released with the application:** [manual database releases](references/manual-database-releases.md). Not for read-only SQL or a one-off correction.
 - **HTTP surface changes:** any endpoint a client or browser calls over HTTP counts: JSON/REST APIs, OIDC/OAuth/protocol endpoints, discovery documents, Razor/MVC pages and form posts, webhooks.
   - Use [API checks and runner selection](references/hoppscotch-api-checks.md).
