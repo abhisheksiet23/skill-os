@@ -69,8 +69,8 @@ Keep a compact workstream checkpoint: objective/boundary; candidate; accepted de
 
 Long sessions are costly because each model call resends the full context.
 
-- When a session has grown large (the host shows context above roughly 120k, or about 100 model calls) and reaches a clean boundary, make the checkpoint sufficient to resume cold, say a fresh session is cheaper than extending this one, and let the owner decide; do not stop mid-step or end the session silently.
-- A checkpoint that can restart work must carry the next action, accepted decisions and the exact files or symbols to open, so the next session does not re-read broadly.
+- At each completed milestone, reassess context before starting another workstream, particularly toolkit changes, application fixes or deployment. In a large conversation recommend a fresh session before expanding it; roughly 120k context or 100 model calls are backstops, not targets. Finish the current step, checkpoint and let the owner decide; never end silently.
+- A cold-start checkpoint carries the correct workspace/root, branch and candidate, accepted decisions and authorization, evidence links, next action and exact files or symbols to open. Application work resumes in its own workspace with approval controls intact.
 
 Re-read the destination before editing, limited to the section being changed, and preserve unrelated changes.
 

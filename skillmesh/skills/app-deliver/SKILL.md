@@ -34,7 +34,8 @@ Authority genuinely missing: ask just before the action that needs it, with the 
 
 **Name the exact candidate before anything else.**
 
-- Establish scope, candidate (including relevant uncommitted work), destination, what is live now and the project's existing release process.
+- Establish scope, application workspace/root and branch, candidate (including relevant uncommitted work), destination, what is live now and the project's existing release process. Work from that application's workspace with approval controls intact.
+- If application fixes or packaging just completed in a long conversation, checkpoint the candidate, evidence, authority and next action and recommend a fresh session before deployment. Do not interrupt an active cutover.
 - Start from the existing manifest, operator procedure and the requirement, test and review evidence for this candidate. Inspect changed inputs and missing proof; do not rebuild the whole file.
 - Proof must cover the combined candidate, not only pieces tested apart.
 - Keep earlier proof only while its candidate, environment and assumptions still hold.
@@ -70,7 +71,8 @@ Where a use-case specification exists:
 
 **Check what actually happened before doing anything again.**
 
-- Use the project's authorized mechanism.
+- Use the project's authorized mechanism and existing verified helpers where they fit the current candidate and host. Keep helpers and execution evidence in the application.
+- Wait for completion with a bounded deadline and intervals suited to the operation; prefer completion signals and lengthen waits after empty polls. Return selected state and error fields, retaining detailed logs at their source.
 - Interrupted or uncertain remote operation: inspect the real state before retrying.
 - Diagnose failures and use only authorized recovery. Redeploying without knowing the current state is not progress.
 - Verify at the destination: candidate identity, critical behavior, integration and configuration differences, health signals.
@@ -97,6 +99,7 @@ A hurried reader takes in about 100 words before stopping, so hold the opening t
 
 - Record as current product knowledge only behavior verified as shipped. Keep pending work, unsynced local state and past decisions separate.
 - Update user help only where needed. Do not invent a wiki or documentation tree.
+- Keep one authoritative release record. During execution capture evidence at its source and update only facts that change an operator decision; reconcile final state once at closeout, linking evidence instead of repeatedly rewriting the deployment narrative.
 - Projects with automatic context maintenance: refresh this release's checkpoint, verified live baseline and session assessment before handoff. The assessment is not release approval.
 - Finish with a usable artifact or recipe, and the exact thing still blocking the requested result, if any.
 - If missing proof or an open data decision needs QA, analysis or backend expertise, name the gap. Invoke no other skill and require no sequence.

@@ -4,6 +4,11 @@ Current state only. Git history holds earlier workstream reports and test result
 
 ## Current position
 
+- **Execution economy corrections, 2026-12-12:** owner requested reusable fixes from the reported toolkit/login/IIS investigation. Updated AGENTS.md, project-context (including portable instructions), and app-deliver with milestone checks before workstream expansion, workspace-aware cold-start handoffs, selective output/schema discovery, bounded polling, project helper reuse and local PowerShell parsing, IIS target/transition checks, SQL impersonation cleanup, and one authoritative release closeout. Existing authority, recovery and required security/integration verification remain. Application helpers and deployment facts stay in their application. Source only: not installed, committed or pushed.
+- **Evidence/acceptance:** user-supplied investigation reports 16.89M logged tokens, 104 main and 47 approval-review calls, 98% cached input, 332k uncached input and 70k output; logs not independently inspected here and these are not billed-cost or allowance measurements. Intended outcome: fewer growing-context calls, empty polls and correction loops without reduced proof or approval controls. Static before/after walkthrough: a long-session packaging-to-IIS transition now explicitly prompts a checkpoint before expansion; a standalone release recipe retains its preparation-only authority; an interrupted cutover still requires state inspection and recovery rather than a session break. These are author walkthroughs, not model behavioral passes. Library validation: 25 skills, 0 errors; diff whitespace check passed. No behavioral or savings claim. Next: observe these boundaries in the next authorized application delivery; run a representative tool-use comparison only with the owner's required cost approval if needed. Existing portable project instructions and installed copies are unchanged until separately updated.
+
+- **Local reinstall, 2026-12-12:** owner requested latest GitHub source before Medcross login. HEAD and origin/main match ff61af470334c86c38dbf3afd932b1bc830673e8. Library validation: 25 skills, 0 errors; unit tests: 49 run, 48 passed, 1 skipped; migration fixtures passed; Claude archive rebuilt at dist/skillmesh.plugin (not installed in Claude). Codex plugin add returned 0.2.0+codex.20261212071330322; installed skill files all match source and configuration enables skillmesh@personal. Final native plugin list was slow but completed; installer exited 0 and confirmed Installed and verified skillmesh@personal. Backup: C:/Users/Abhishek/.codex/skillmesh-backups/20261212-071330-fcf6e010. No skill behavior evaluation performed. A new Codex task loads the refreshed skill catalog.
+
 - **Installed and reading test issued, 2026-12-11:** 3498937 installed into Codex (files match); Claude package built, owner installs. Owner is reading four generated handovers (two analysis, two design) for 30 seconds each: one mistake planted in an opening, two lower down, one clean, chosen blind. About 30k tokens. Answer key and outputs: ../skill-os-test/hurried-reader-20261211. Next: score the owner's answers. One reader who knows it is a test; no old-against-new comparison.
 - **Corrections applied, 2026-12-11, committed (3498937) and pushed by the owner:** on the owner's yes, use-case-specification.md rewritten (say each thing once) and one report-layout line added to app-qa. Four losses found by a fresh model were restored and not re-checked. Validation 25 skills, 0 errors; unit tests 49 run, 48 passed, 1 skipped. One old/new payments spec each: 2,620 against 2,294 words, so length is only slightly improved, and the new one gave no worked example for same-day payments, an advance before the first bill or an ignored later payment (the old one did). QA line behavior untested. About 69k tokens (estimate was 50k). Evidence: ../skill-os-test/spec-correction-20261210. Not installed. On the owner's second yes, added the worked-example, one-flow-table and no-coverage-notes lines; one more new-version run gave 1,602 words, worked examples for same-day payments and the early advance (a later ignored payment is stated without figures), and no per-payment allocation in the result, which the accepted spec and both earlier runs had. About 23k more tokens. One run per wording; no loss check after the last two additions. Next: install only when asked.
 - **Owner trial feedback received, 2026-12-10, closure pending:** handoff in D:\temp7\SKILL-OS-HANDOFF.md (12 of 25 skills exercised, same-agent challenge, assisted output). Checked against source: most proposals are already covered or are owner preferences. One clear friction: the owner found a small specification too long; use-case-specification.md was the file left unrewritten on 2026-12-08 (that it caused the length is inferred). No owner-wide quality standards exist to apply yet. Validation 25 skills, 0 errors; unit tests 49 run, 48 passed, 1 skipped. Next: owner's commit decision, then show wording for that one file.
@@ -74,13 +79,15 @@ The accepted permission model is unchanged. See [retained decisions](lessons-lea
 
 **Next:** commit or push only when asked. Real-application adoption, cross-device rollout, account usage, charges, rework and savings remain unknown.
 
-## Latest session assessment, 2026-12-11, design-method session, self-assessment
+## Latest session assessment, 2026-12-12, execution economy corrections, self-assessment
 
 | Factor | Score | Reason |
 | --- | --- | --- |
-| Continuity | 2 | Resumed the design debate from its checkpoint |
-| Decision fidelity | 2 | Skill wording shown and approved before editing; committed and pushed only when asked |
-| Evidence freshness | 1 | One screen, one critic run; changed skill not exercised |
-| Retrieval economy | 1 | Session ran far past the recommended size; lead token use not measured |
-| Project/workstream separation | 2 | Application sketches and notes kept in that project |
-| Review independence | 1 | The critic judged the sketch only; the skill wording was not independently reviewed |
+| Continuity | 2 | Established main branch and affected source; preserved pre-existing checkpoint edits and unrelated work |
+| Decision fidelity | 2 | Applied reusable requested fixes; retained authority and verification boundaries; no installation or external writes |
+| Evidence freshness | 1 | Current source validation passed; investigation counts are owner-supplied, behavioral effect untested |
+| Retrieval economy | 1 | Initial reads were too broad and truncated; later retrieval narrowed, but several combined reads still exceeded output limits |
+| Project/workstream separation | 2 | Application helpers and facts stayed out of toolkit instructions |
+| Review independence | N/A | Author walkthrough only; no independent behavioral review performed |
+
+Provider-token/time/cost savings unknown; not measured.

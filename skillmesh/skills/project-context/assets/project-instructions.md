@@ -36,9 +36,10 @@ At every project session closeout, append a concise assessment in the mapped rec
 Fresh reviewers receive only the target and selected evidence/constraints, without authoring history, speculative notes or session assessments. Use a no-history reviewer when available; ordinary rereads are not independent. A fresh conversation still shares filesystem/project instructions unless separately restricted. Skip broad context recovery during an explicitly bounded independent review.
 
 **Spend tokens deliberately.** Every step re-reads the whole conversation.
-- At a milestone in a long session, save where you are and suggest a fresh one.
-- Read headings or the relevant section before a whole file.
-- Run related checks as one command.
+- At a completed milestone, check context before starting another workstream. In a long session, save a cold-start handoff and recommend a fresh session before expanding the conversation; roughly 120k context or 100 model calls are backstops, not targets. Finish the current step and let the owner decide.
+- Carry the correct workspace/root, branch/candidate, accepted decisions and authorization, evidence links and exact next files/action in the handoff. Start application work in its own workspace; keep approval controls.
+- Read headings or the relevant section before a whole file; discover only relevant tools/schemas and return selected properties rather than full metadata.
+- Batch independent checks. For running operations prefer completion signals or bounded waits matched to duration; lengthen intervals after empty polls rather than repeatedly polling. Keep deadlines and inspect state before retrying changes.
 - Delegate only when the work saved clearly exceeds the helper's startup cost, and have workers report once.
 ```
 

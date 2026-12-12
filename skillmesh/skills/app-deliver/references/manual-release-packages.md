@@ -10,6 +10,7 @@
 - When the owner runs the recipe, artifacts come from the exact candidate in a clean staging folder.
 - Scripts the operator runs may make this repeatable, but they show their inputs, checks, changes and recovery. No hidden remote deployment, no schema change at startup.
 - Keep facts about this release in the application, not in this skill.
+- Reuse project helpers only after checking their inputs, target assumptions and recovery behavior. Before elevation, parse PowerShell scripts without executing them, validate quoting and path construction locally, and select only required result properties. Syntax validation does not prove target correctness or authorize execution.
 
 ## Database handoff
 
@@ -37,6 +38,7 @@
 - A matching migration history does not prove the schema has not drifted.
 - No test data or credentials.
 - Creating the first administrator is a separate, controlled and recoverable step.
+- SQL permission probes that impersonate an identity must restore the original execution context on both success and failure. Test cleanup and isolate the connection so a failed probe cannot leave a reused session impersonating another principal.
 
 **When SQL files are chosen or required**
 
@@ -96,6 +98,7 @@ Verify the owner's published candidate when asked. Until then, mark package veri
 4. Switch the IIS physical path to the new release and start it.
 
 - State the exact stop and start or app_offline procedure. Never copy over files while the process runs.
+- Resolve the actual IIS site/application, pool and physical release path before changing them; distinguish IIS provider paths from filesystem paths. Observe pool transitions until the required state or a bounded timeout; inspect state and errors before repeating stop/start commands. Record the previous path for recovery.
 - During an incompatible migration, confirm nothing else is writing.
 - Switching the path is a controlled cutover, not a promise of zero downtime.
 
