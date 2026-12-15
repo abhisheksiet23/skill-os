@@ -1,17 +1,37 @@
 @echo off
 setlocal
 set "updateExitCode=1"
+set "updateStep=Checking your setup"
+set "updateNext=Run this file from your Skill OS folder."
+set "updateSource=Not checked"
+set "updateValidation=Not run"
+set "updatePackage=Not built"
+set "updateInstall=Not run"
+set "updateLog=%TEMP%\skill-os-update-%RANDOM%-%RANDOM%.log"
+echo Skill OS update
+echo Pull the latest source, check it, rebuild the package, and reinstall in Codex.
+echo.
 rem Run from any working directory. No local changes are discarded.
 pushd "%~dp0"
 if errorlevel 1 (
-    echo FAILED: Could not open the Skill OS repository folder.
+    echo Update could not start: the Skill OS folder could not be opened.
+    echo Run this file from a folder you can access.
     goto :finish
 )
+echo Skill OS update started %DATE% %TIME% > "%updateLog%"
+if errorlevel 1 (
+    echo Update could not start: the diagnostic log could not be created.
+    echo Check that your Windows temporary folder is writable, then try again.
+    popd
+    goto :finish
+)
+echo Checking your setup...
 
 for %%T in (git) do (
     where %%T >nul 2>nul
     if errorlevel 1 (
-        echo ERROR: %%T is required on PATH.
+        set "updateReason=Git could not be found."
+        set "updateNext=Install Git for Windows, reopen this window, and try again."
         goto :failed
     )
 )
@@ -29,7 +49,8 @@ for /f "delims=" %%P in ('call "%SystemRoot%\System32\WindowsPowerShell\v1.0\pow
 :checkPowerShell
 "%SKILL_OS_PWSH%" -NoProfile -Command "if ($PSVersionTable.PSVersion.Major -lt 7) { exit 1 }" >nul 2>nul
 if errorlevel 1 (
-    echo ERROR: PowerShell 7 could not be found. Install it or set SKILL_OS_PWSH to its pwsh.exe path.
+    set "updateReason=PowerShell 7 could not be found or started."
+    set "updateNext=Install PowerShell 7, or set SKILL_OS_PWSH to its pwsh.exe path. Then try again."
     goto :failed
 )
 
@@ -42,7 +63,8 @@ for /f "delims=" %%P in ('call "%SystemRoot%\System32\WindowsPowerShell\v1.0\pow
 :checkCodex
 call "%SKILL_OS_CODEX%" --version >nul 2>nul
 if errorlevel 1 (
-    echo ERROR: Codex CLI could not be found. Set SKILL_OS_CODEX to its executable path, then run this file again.
+    set "updateReason=The Codex command-line tool could not be found or started."
+    set "updateNext=Install or repair Codex, or set SKILL_OS_CODEX to its executable path. Then try again."
     goto :failed
 )
 
@@ -55,58 +77,122 @@ for /f "delims=" %%P in ('uv --no-cache python find --offline 3.12 2^>nul') do s
 :checkPython
 "%SKILL_OS_PYTHON%" --version >nul 2>nul
 if errorlevel 1 (
-    echo ERROR: Set SKILL_OS_PYTHON to a working Python 3.10+ executable.
+    set "updateReason=Python could not be found or started."
+    set "updateNext=Install Python 3.10 or later, or set SKILL_OS_PYTHON to its executable path. Then try again."
     goto :failed
 )
 :pythonReady
 
 rem Refuse to deploy tracked edits mixed with the fetched release.
-git diff --quiet --exit-code
+git diff --quiet --exit-code >> "%updateLog%" 2>&1
+if errorlevel 2 goto :gitCheckFailed
 if errorlevel 1 goto :dirty
-git diff --cached --quiet --exit-code
+git diff --cached --quiet --exit-code >> "%updateLog%" 2>&1
+if errorlevel 2 goto :gitCheckFailed
 if errorlevel 1 goto :dirty
 
-echo [1/4] Getting latest changes from the current branch's upstream...
-git pull --ff-only
+echo Setup ready.
+echo.
+set "updateStep=Getting the latest source"
+set "updateReason=Git could not update this checkout."
+set "updateNext=Check the Git message below. If the branches have diverged, resolve them before retrying."
+set "updateSource=Update stopped; check the log"
+echo [1/4] Getting the latest source...
+git pull --ff-only >> "%updateLog%" 2>&1
 if errorlevel 1 goto :failed
+set "updateSource=Up to date with the current branch's upstream"
+echo       Source is up to date.
 
-echo [2/4] Validating Skill OS...
-"%SKILL_OS_PYTHON%" scripts\validate_library.py
+set "updateStep=Checking the source"
+set "updateReason=The source did not pass validation. Installation has not started."
+set "updateNext=Fix the validation errors shown below, then run this file again."
+set "updateValidation=Did not pass"
+echo [2/4] Checking the source...
+"%SKILL_OS_PYTHON%" scripts\validate_library.py >> "%updateLog%" 2>&1
 if errorlevel 1 goto :failed
+set "updateValidation=Passed"
+echo       Source checks passed.
 
-echo [3/4] Rebuilding the Claude plugin package...
-"%SKILL_OS_PYTHON%" scripts\build_claude_plugin.py
+set "updateStep=Building the Claude package"
+set "updateReason=The Claude package could not be built. Codex installation has not started."
+set "updateNext=Check the build error below, fix its cause, then run this file again."
+set "updatePackage=Build did not finish"
+echo [3/4] Building the Claude package...
+"%SKILL_OS_PYTHON%" scripts\build_claude_plugin.py >> "%updateLog%" 2>&1
 if errorlevel 1 goto :failed
+set "updatePackage=Built: dist\skillmesh.plugin"
+echo       Package built.
 
-echo [4/4] Rebuilding and reinstalling SkillMesh in Codex...
-"%SKILL_OS_PWSH%" -NoProfile -ExecutionPolicy Bypass -File scripts\Install-SkillMesh.ps1 -Apply -Python "%SKILL_OS_PYTHON%" -Codex "%SKILL_OS_CODEX%"
+set "updateStep=Installing in Codex"
+set "updateReason=The installer did not confirm a successful installation."
+set "updateNext=Check the installer error and recovery path in the log before retrying."
+set "updateInstall=Not confirmed; check the log before retrying"
+echo [4/4] Installing in Codex...
+echo       Preparing dependencies and verifying installation. This may take a few minutes.
+echo       To follow the details, open: %updateLog%
+"%SKILL_OS_PWSH%" -NoProfile -ExecutionPolicy Bypass -File scripts\Install-SkillMesh.ps1 -Apply -Python "%SKILL_OS_PYTHON%" -Codex "%SKILL_OS_CODEX%" >> "%updateLog%" 2>&1
 if errorlevel 1 goto :failed
+set "updateInstall=Installed and verified"
+echo       Codex installation verified.
 
 echo.
-echo SUCCESS: Skill OS updated and reinstalled. Start a new Codex task to load it.
-echo Claude package: dist\skillmesh.plugin - install this manually in Claude if needed.
+echo Update complete. Skill OS is installed in Codex.
+call :summary
+echo.
+echo Next: start a new Codex task to load the updated skills.
+echo If you use Claude, install dist\skillmesh.plugin there manually.
 set "updateExitCode=0"
 popd
 goto :finish
 
 :dirty
 echo.
-echo Update not started: your Skill OS folder has local changes.
-echo Save these changes in Git before installing the latest version:
+echo Update not started. These files have local changes:
 echo.
-git status --short
+git -c core.quotePath=false diff --name-only
+git -c core.quotePath=false diff --cached --name-only
 echo.
-echo Next: commit these files in Git, then run update-skill-os.bat again.
+echo Next: save these changes with a Git commit, then run this file again.
 echo Nothing was downloaded, rebuilt, or reinstalled.
 popd
 goto :finish
 
+:gitCheckFailed
+set "updateReason=Git could not check this folder for local changes."
+set "updateNext=Check the Git error below and confirm this is a Skill OS checkout."
+
 :failed
-echo FAILED: Update stopped. Review the error above before retrying.
+echo.
+echo Update incomplete.
+echo Stopped at: %updateStep%.
+echo %updateReason%
+call :summary
+echo.
+echo Next: %updateNext%
+echo %updateReason% >> "%updateLog%"
+if "%updateStep%"=="Checking your setup" goto :failureLog
+echo.
+echo Recent diagnostic output:
+"%SKILL_OS_PWSH%" -NoProfile -Command "Get-Content -LiteralPath $env:updateLog -Tail 15" 2>nul
+:failureLog
+echo.
+echo Full log: %updateLog%
 popd
+goto :finish
+
+:summary
+echo.
+echo   Source:        %updateSource%
+echo   Source checks: %updateValidation%
+echo   Claude package: %updatePackage%
+echo   Codex:         %updateInstall%
+exit /b
 
 :finish
 echo.
 rem Keep double-clicked windows open; automation can opt out explicitly.
-if /i not "%~1"=="--no-pause" pause
+if /i not "%~1"=="--no-pause" (
+    echo Press any key to close this updater.
+    pause >nul
+)
 endlocal & exit /b %updateExitCode%

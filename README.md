@@ -96,6 +96,8 @@ On Windows, run [`update-skill-os.bat`](update-skill-os.bat) to pull the current
 
 The batch file also checks the Codex CLI before updating. It uses `SKILL_OS_CODEX` when set, otherwise searches PATH and the installed Codex desktop package, then passes the resolved executable to the installer.
 
+The updater shows a result for each step and a final summary. Detailed tool output is saved to a separate log in the Windows temporary folder for each run. If a step fails, it shows the next action, recent diagnostics and the full log path. An interrupted installation is reported as unconfirmed so you can inspect the recovery details before retrying.
+
 ## Verify and evolve
 
 Author skills by [compiling their inputs](EVOLUTION.md#compile-inputs-into-skills): preserve semantics and safeguards while optimizing expression, structure and selective loading.
