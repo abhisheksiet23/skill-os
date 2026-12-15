@@ -33,6 +33,19 @@ if errorlevel 1 (
     goto :failed
 )
 
+rem Resolve the CLI before changing or rebuilding anything.
+if defined SKILL_OS_CODEX goto :checkCodex
+set "SKILL_OS_CODEX=codex"
+where codex >nul 2>nul
+if not errorlevel 1 goto :checkCodex
+for /f "delims=" %%P in ('call "%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe" -NoProfile -Command "foreach ($package in @(Get-AppxPackage -Name 'OpenAI.Codex')) { $candidate = Join-Path $package.InstallLocation 'app\resources\codex.exe'; if (Test-Path -LiteralPath $candidate) { Write-Output $candidate; break } }" 2^>nul') do set "SKILL_OS_CODEX=%%P"
+:checkCodex
+call "%SKILL_OS_CODEX%" --version >nul 2>nul
+if errorlevel 1 (
+    echo ERROR: Codex CLI could not be found. Set SKILL_OS_CODEX to its executable path, then run this file again.
+    goto :failed
+)
+
 rem Allow an explicit interpreter; otherwise try PATH, then existing uv Python.
 if defined SKILL_OS_PYTHON goto :checkPython
 set "SKILL_OS_PYTHON=python"
@@ -66,7 +79,7 @@ echo [3/4] Rebuilding the Claude plugin package...
 if errorlevel 1 goto :failed
 
 echo [4/4] Rebuilding and reinstalling SkillMesh in Codex...
-"%SKILL_OS_PWSH%" -NoProfile -ExecutionPolicy Bypass -File scripts\Install-SkillMesh.ps1 -Apply -Python "%SKILL_OS_PYTHON%"
+"%SKILL_OS_PWSH%" -NoProfile -ExecutionPolicy Bypass -File scripts\Install-SkillMesh.ps1 -Apply -Python "%SKILL_OS_PYTHON%" -Codex "%SKILL_OS_CODEX%"
 if errorlevel 1 goto :failed
 
 echo.

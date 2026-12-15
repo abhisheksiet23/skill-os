@@ -94,6 +94,8 @@ The migration helper defaults to inspection. Installation uses native marketplac
 
 On Windows, run [`update-skill-os.bat`](update-skill-os.bat) to pull the current branch's upstream with `--ff-only`, validate the library, rebuild `dist/skillmesh.plugin`, and rebuild/reinstall the Codex plugin using the existing installer. It requires Git on PATH, PowerShell 7, and the installer's [prerequisites](docs/serena.md). PowerShell is taken from `SKILL_OS_PWSH` when set, otherwise from PATH, its standard installation location or Codex's bundled runtime. Python is taken from `SKILL_OS_PYTHON` when set, otherwise from PATH or an existing uv Python 3.12 installation. Commit or stash tracked edits first. The script stops on failure and waits for a keypress; use `--no-pause` for automation. Claude installation remains manual. Start a new Codex task after success.
 
+The batch file also checks the Codex CLI before updating. It uses `SKILL_OS_CODEX` when set, otherwise searches PATH and the installed Codex desktop package, then passes the resolved executable to the installer.
+
 ## Verify and evolve
 
 Author skills by [compiling their inputs](EVOLUTION.md#compile-inputs-into-skills): preserve semantics and safeguards while optimizing expression, structure and selective loading.
