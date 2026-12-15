@@ -111,7 +111,7 @@ In plain headings:
 1. **My call**, the opening, about 100 words: the recommendation and deciding reason, what the evidence supports now, the gravest way to lose money or cause harm, the next step, and the assumption you most need them to correct.
 2. **The business:** who and what problem, the offer, how it earns and collects, how customers find it, what it takes to start and run, whether software is needed now, and the few deciding numbers.
 3. **How it could become real:** the first real business, whether the numbers fit it, and the stages, one line each.
-4. **What can stop or sink it:** the deciding traps with sign and response, the case against your advice, what customers can do instead, and what must be true, each **Yes** (named evidence good enough for the step), **No** (evidence against it as planned) or **Not yet**.
+4. **What can stop or sink it:** the deciding traps with sign and response, the case against your advice, what customers can do instead, and what must be true. Mark each **Yes** (named evidence good enough for the step), **No** (evidence against it as planned) or **Not yet**.
 5. **What to do now:** at most three actions and how to do them safely, with the one line or question needed to begin; the date, spending limit and pass, fail and unclear in a few lines; what not to do yet.
 6. **Not confirmed:** what matters and who can confirm it, later steps to come back about, and your questions, including the most they can afford to lose when unknown.
 

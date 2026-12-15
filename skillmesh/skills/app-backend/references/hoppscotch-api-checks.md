@@ -78,7 +78,7 @@ Observed with `@hoppscotch/cli` 0.31.4 (labelled alpha; re-verify on your versio
 
 Further lessons from running the MedCross Login collection:
 
-- An `application/x-www-form-urlencoded` body is stored as `key: value` lines, not `a=b&c=d`, and a malformed body silently sends the wrong request, so a rejection assertion can pass for the wrong reason; pair every rejection check with a positive control that proves the same cookies/token are accepted.
+- An `application/x-www-form-urlencoded` body is stored as `key: value` lines, not `a=b&c=d`. A malformed body silently sends the wrong request, so a rejection assertion can pass for the wrong reason. Pair every rejection check with a positive control that proves the same cookies/token are accepted.
 - Repeated `Set-Cookie` headers arrive as one comma-joined value, so extract cookies by name with a regex.
 - Keep configuration in the environment file, not collection variables, to avoid placeholders shadowing it.
 - Because the CLI cannot stop at a redirect, put happy paths that need a browser sign-in in a separate interactive collection rather than in the automated one, and say they were not run.

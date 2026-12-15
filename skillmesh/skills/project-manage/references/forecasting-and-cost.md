@@ -79,7 +79,9 @@ At adoption or a genuine cost decision, establish which authorized spend source 
 - Reuse that finding until access or reporting changes; repeated requests for unavailable data add no visibility.
 - Prefer an existing report/export over a new connector.
 - If no project cost source exists, state that financial visibility is unavailable and distinguish useful operational observations from money.
-- Only when a project sets a genuinely binding cap and incomplete evidence prevents knowing whether further discretionary expenditure is authorized, resolve a bounded fallback or the actual authority question; do not invent a financial gate for nonbinding estimates or claim a cap is enforced by reporting alone.
+- Raise the cap question only when a project sets a genuinely binding cap and incomplete evidence prevents knowing whether further discretionary expenditure is authorized. Then resolve a bounded fallback or the actual authority question.
+- Do not invent a financial gate for nonbinding estimates.
+- Do not claim a cap is enforced by reporting alone.
 
 ## Choose models by the cost of an accepted outcome
 

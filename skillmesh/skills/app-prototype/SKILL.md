@@ -179,6 +179,15 @@ Before presenting, compare the finished prototype with the sources again, not on
 
 A hurried reader takes in about 100 words before stopping, so hold the opening to that. Shorten a warning or a decision they owe rather than move it down.
 
+**Close the slice against the plan.** When this work is one slice of a larger objective, check the request against the slice goal first. If new input does not serve it, file it as a plan line and carry on: Backlog to build, RAIDD to know or decide. Only the owner replaces the goal. Under the opening put the plan's position:
+
+- Done and current, of the total.
+- What changed since the last report. Say plainly anything that went backward, such as an earlier "done" that is now stale.
+- Work this slice did that the plan does not cover.
+- What is left, what waits on others, and the next action.
+
+Where the project keeps a `PLAN.md` with a status script, set states from this slice's evidence and use the script's output. Otherwise write the same facts by hand. Done means the acceptance condition has current evidence against the real target. Owner acceptance stays the owner's.
+
 ## Record the revision
 
 - Save the handoff with the project's design artifacts, not only in the reply.

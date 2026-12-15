@@ -50,7 +50,7 @@ Keep these numbers and this order and give each item one home, citing it elsewhe
   - An owner's decision to go ahead is recorded as theirs and changes no mark.
 
 ## Canvas
-Every document made for a new or broad idea, and any work writing section 7, includes the Business Model Canvas there: customer segments, value propositions, channels, customer relationships, revenue streams, key resources, key activities, key partnerships and cost structure, today and proposed when there is a proposal.
+Every document made for a new or broad idea, and any work writing section 7, includes the Business Model Canvas there, today and proposed when there is a proposal. Its nine parts are customer segments, value propositions, channels, customer relationships, revenue streams, key resources, key activities, key partnerships and cost structure.
 
 - One short phrase per cell with how it is known; "not checked yet" instead of a guess.
 - It agrees with the answer's picture of the business.

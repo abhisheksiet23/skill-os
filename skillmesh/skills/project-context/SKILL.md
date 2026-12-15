@@ -64,6 +64,7 @@ Update the authoritative record after important changes and before closeout or h
 Keep a compact workstream checkpoint: objective/boundary; candidate; accepted decisions or links; current proof and gaps; next action/dependency.
 
 - Use labeled facts or a short table, not a chronological tool diary.
+- Where the project keeps a `PLAN.md`, it is the position record: link it and its last report instead of restating item states, and let its status output decide what is done.
 - Reuse the current record and update only changed facts, preserving important rationale and unrelated workstreams.
 - Links carry supporting detail; a small correction needs no full record rewrite.
 
@@ -82,7 +83,7 @@ Re-read the destination before editing, limited to the section being changed, an
 When ongoing project control is adopted, map its authoritative outcome, current position, next milestone/path and forecast/cost sources.
 
 - Ordinary implementation that completes/invalidates a milestone or changes its driving blocker triggers a bounded update without waiting for a status request.
-- At resumption reconcile summary claims with current evidence; preserve as-of limits and unknowns.
+- At resumption reconcile summary claims with current evidence, running the plan's check and resume first when a `PLAN.md` exists; preserve as-of limits and unknowns.
 - Continuity maintenance does not invent estimates, acceptance or billing data, duplicate management calculations, or require a management exercise for every correction or context-only handoff.
 - The project's existing delegation and control responsibilities remain authoritative.
 

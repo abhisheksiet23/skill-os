@@ -69,7 +69,7 @@ Severity:
 Defaults:
 - A default is the team's proposal, not accepted scope.
 - It becomes a delegated decision only when the owner says so.
-- No delegation: write "needs your answer before <milestone>".
+- No delegation: write `needs your answer before [milestone]`.
 - Delegation exists: "we will proceed on this unless you object" is allowed.
 
 Upkeep:

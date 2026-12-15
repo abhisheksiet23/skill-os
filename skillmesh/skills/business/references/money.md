@@ -95,7 +95,11 @@ In section 6, open with the recommended test: price and package, and why, each p
 - For each option state target buyer, value bought, price metric, package with inclusions and exclusions, reference point, price, objection and commercial risk, economics assumptions, and evidence and test, so the owner can quote it.
 - Use a good, better, best ladder only when segments differ enough.
 
-Only when it changes the decision or the owner asks: segments by need (outcome bought, alternative and its price, willingness-to-pay evidence); value against the next best alternative (reference price, what is added or lacking, effect); and which features drive purchase, which are nice to have and which reduce willingness to buy when bundled.
+Only when it changes the decision or the owner asks, add:
+
+- segments by need: the outcome bought, the alternative and its price, and willingness-to-pay evidence;
+- value against the next best alternative: reference price, what is added or lacking, and the effect;
+- which features drive purchase, which are nice to have, and which reduce willingness to buy when bundled.
 
 ## Check the bill
 When recommending a package, take one ordinary and one heavy buyer through the actual bill, cost-to-serve and contribution; add other examples when asked.

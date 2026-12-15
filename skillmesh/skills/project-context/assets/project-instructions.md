@@ -43,10 +43,10 @@ Fresh reviewers receive only the target and selected evidence/constraints, witho
 - Delegate only when the work saved clearly exceeds the helper's startup cost, and have workers report once.
 ```
 
-If ongoing project control is also adopted, add its real sources to the map and adapt this instruction within existing authorization:
+Project control is the default for any project beyond a contained correction (owner decision, 2026-12-15); add its real sources to the map and adapt this instruction within existing authorization:
 
 ```markdown
-Keep the current outcome/acceptance boundary, project position, next milestone/dependency path and available schedule/AI-tool-spend forecasts consistent with authoritative evidence.
+Keep one `PLAN.md` (charter and slice goal, ordered backlog, RAIDD, slices) as the project position, and after every slice run its check and status and show the footer. Keep the current outcome/acceptance boundary, project position, next milestone/dependency path and available schedule/AI-tool-spend forecasts consistent with authoritative evidence.
 
 - During ordinary delivery, completing/invalidating a milestone or changing its driving blocker triggers a bounded update without waiting for a status request.
 - At resumption check summary claims against current evidence; show the as-of cutoff and unknowns.

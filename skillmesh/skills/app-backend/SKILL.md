@@ -186,7 +186,11 @@ Trace the actual consumers before removing anything, check both the ordinary pat
 
 - How to arrange it is your judgment, and a small change needs far fewer.
 - When a warning, or something they have to do, will not fit, shorten it rather than move it down or leave it out.
-- Put explanation, evidence and code notes under a **Details** heading for those who want them: what became simpler and which necessary complexity remains; the code path reviewed and what is still hard to follow, kept apart from test results (owner readability is unverified until the owner reviews it); the target and candidate; consumer, migration and integration notes.
+- Put explanation, evidence and code notes under a **Details** heading for those who want them:
+  - what became simpler and which necessary complexity remains;
+  - the code path reviewed and what is still hard to follow, kept apart from test results (owner readability is unverified until the owner reviews it);
+  - the target and candidate;
+  - consumer, migration and integration notes.
 
 **Keep code and runnable SQL/API checks primary.**
 
@@ -194,3 +198,12 @@ Trace the actual consumers before removing anything, check both the ordinary pat
 - In projects adopting automatic context maintenance, update authoritative API/data decisions, candidate-bound evidence and this workstream's checkpoint; distinguish proposed from applied migrations.
 
 Recommend analysis, technical design or independent verification only for a concrete unresolved need. The agent chooses expertise; this skill invokes none.
+
+**Close the slice against the plan.** When this work is one slice of a larger objective, check the request against the slice goal first. If new input does not serve it, file it as a plan line and carry on: Backlog to build, RAIDD to know or decide. Only the owner replaces the goal. Under the opening put the plan's position:
+
+- Done and current, of the total.
+- What changed since the last report. Say plainly anything that went backward, such as an earlier "done" that is now stale.
+- Work this slice did that the plan does not cover.
+- What is left, what waits on others, and the next action.
+
+Where the project keeps a `PLAN.md` with a status script, set states from this slice's evidence and use the script's output. Otherwise write the same facts by hand. Done means the acceptance condition has current evidence against the real target. Owner acceptance stays the owner's.

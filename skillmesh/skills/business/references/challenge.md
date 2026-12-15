@@ -12,7 +12,9 @@ This work goes in section 8, with reversal and stop criteria, set in advance, in
 - Open section 8 with the verdict, the deciding reason and who owns the decision.
 - Merge claims into the shared list with their counterevidence and the consequence for the decision if each fails, ordered by decision impact.
 - Below it, give the strongest counterargument and the strengths that survive.
-- Only when it changes the decision or the owner asks: a strategy check (diagnosis of the real obstacle, approach, whether actions support each other, and each gap), or a pre-mortem giving likely cause of failure, early warning sign and safeguard, labeled as imagined failures, not findings.
+- Only when it changes the decision or the owner asks, add one of:
+  - a strategy check: the real obstacle, the approach, whether the actions support each other, and each gap;
+  - a pre-mortem: the likely cause of failure, its early warning sign and a safeguard, labeled as imagined failures, not findings.
 
 ## Establish the decision
 **Review what is supplied.**
