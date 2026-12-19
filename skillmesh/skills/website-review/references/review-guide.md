@@ -32,7 +32,7 @@ Severity rules:
 - Record unresolved material issues and any explicit owner acceptance of a limitation. Acceptance does not turn a failed test into a pass.
 
 ## Select entry pages by the task they must support
-- Sources: choose routes from known acquisition paths, supplied search and campaign data, and realistic buyer tasks. Without those, label plausible entry scenarios as assumptions.
+- Sources: choose routes from known acquisition paths, supplied search and campaign data, and supported buyer jobs, priorities and switching concerns in business or project findings. Distinguish the progress behind a purchase from the task on this visit. Without evidence, label plausible entry scenarios as assumptions.
 - Priority: prioritize a path where failure would lose a suitable buyer, mislead them or block access, plus any distinctive template or state risk.
 - Homepage tour: a homepage tour alone can miss a visitor who lands directly on a service or case page.
 
@@ -46,7 +46,7 @@ Severity rules:
 Using the table:
 - Use actual source evidence to choose among these examples. Do not manufacture every scenario.
 - Note which templates, routes and states the sample covers and what remains uninspected.
-- Extend when a shared issue or a different buying task exposes a new risk.
+- Extend when a shared issue or a different buying task exposes a new risk. Include a relevant non-contact task, such as comparison or preparing approval, when the buying situation needs it; do not manufacture extra journeys for a contained review.
 - Prioritize findings by buyer consequence and reach.
   - A misleading offer across a campaign journey can outweigh several isolated spacing defects.
   - An inaccessible primary control can outweigh an otherwise polished mobile layout.
@@ -57,10 +57,10 @@ Use the lenses the scope requires, and skip those it excludes.
 
 | Lens | Investigate | Useful evidence |
 | --- | --- | --- |
-| Buyer | Offer, fit, buying questions, trust, next step, readiness differences | Actual page content and complete entry-to-action journey |
+| Buyer | Whether the intended visitor can resolve their task, including relevant investigation, comparison, fit, evidence and next step | Attempted task through actual content and connected routes; precise answers found or missing, not the author's jobs list |
 | Business | Accurate scope, meaningful differentiation, appropriate qualification, operational promises | Brief and claim sources compared with published copy |
 | Editorial | Specificity, coherence, scannability, jargon, repetition, qualifications | Exact passages and page-purpose comparison |
-| Design | Company-specific expression, hierarchy, type, spacing, composition, imagery, continuity | Inspected renders compared with recorded direction, and with the identity usage rules where defined |
+| Design | Human appeal, contextual imagery, quality and variety, plus hierarchy, composition and interaction that help buyers imagine and evaluate the offering | Inspected task and renders across relevant pages; actual assets, scale, crops and relationship to copy compared with audience, direction, benchmarks and identity rules |
 | Responsive | Reflow, reading order, menus, sticky elements, crops, overflow, form usability | Narrow, intermediate and wide screenshots and interactions |
 | Accessibility | Semantics, labels, contrast, keyboard and focus, errors, zoom, reduced motion | Manual interactions plus relevant automated findings |
 | Functional | Links, routes, forms, validation, success and failure, integrations, redirects, consent and privacy behavior against the privacy notice | Reproducible steps and observed destination behavior |
@@ -87,6 +87,7 @@ Use these before stating a conclusion about proof.
 - A synthetic performance result is not field performance.
 - Reviewer comprehension is not a completed customer usability study.
 - A polished design is not measured conversion improvement.
+- Visual appeal is a legitimate judgment, but reviewer preference and established-brand examples do not establish audience preference or sales impact. Diagnose the actual image, composition or interaction and its likely effect; do not award quality for a jobs label or an image quota.
 - An old test pass does not automatically cover a changed candidate.
 - A search or AI-assistant result is a dated snapshot, not a measurement of ranking, citation or traffic.
 - Valid structured data is not proof of eligibility or ranking.

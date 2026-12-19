@@ -1,45 +1,48 @@
 ---
 name: website-create
-description: Develop real marketing copy, page narrative, art direction and a responsive high-fidelity website prototype together, plus a brand identity when none exists. Use for material website design or redesign with enough offer clarity to tell an honest story; skip production integration and minor established-design fixes.
+description: Turn buyer jobs and supported business understanding into substantive website content, journeys, art direction and a responsive high-fidelity prototype, plus identity when needed. Use for material website design or redesign with enough offer clarity; skip production integration and minor established-design fixes.
 ---
 
 # Website Create
 
-**Create an inspectable design in which copy, imagery, composition and interaction tell the same company-specific story.**
+**Create an appealing, inspectable website that draws intended buyers into the offering and helps them imagine, understand, evaluate and act. Develop content, imagery, composition and interaction together.**
 
 - The deliverable is a responsive prototype and a usable direction for implementation.
 - It does not claim live delivery.
 
 ## Terms
-- **Creative argument:** the company-specific story the site must make credible, plus the creative idea that expresses it.
-- **Representative set:** the smallest set of pages and states that could reveal a wrong direction. It includes difficult content and the full conversion journey.
+- **Creative argument:** the buyer's decision the site must support, the company-specific case it can honestly make and the creative idea that expresses it.
+- **Representative set:** pages and states selected to expose a wrong direction, including difficult content, connected investigation tasks and the full conversion journey represented by the prototype. It is an early test, not a substitute for the agreed deliverable.
 - **Direction:** a distinct way of telling the story. Changing only color, font or a decorative motif is a treatment variation, not a direction.
 - **Target queries:** the searches and questions each page should answer, listed per page.
 - **Simulated operation:** any form submission, payment, booking or external call the prototype does not actually perform.
 
-## Establish the creative argument
+## Derive the experience from the buyer's job
 Start here for any material design or redesign.
-- Evidence: use adequate company, buyer, claim and brand evidence from any source.
+- Evidence: reuse adequate company, buyer, claim and brand evidence, including business findings on jobs, triggers, priorities, alternatives and switching concerns. Preserve their source and limits. If absent, use adequate supplied knowledge directly and make consequential assumptions explicit; no mandatory business engagement.
+- Buyer task: understand both the progress behind the purchase and what a visitor needs from this visit. Work through their questions, comparisons, evidence needs and next useful actions; do not reduce every visitor to someone ready to enquire.
 - Direction and brand: keep suitable existing direction and brand unless change is authorized.
 - Identity: when no usable brand exists, or the owner authorizes change, read [identity](references/identity.md).
 - Uncertainty: resolve what would make the central story misleading. Missing testimonials alone do not block an honest design.
-- Pages: give each page a visitor question, message, proof and next step. Add its target queries, where known.
+- Content and structure: derive what to explain and show, where it belongs and how pages connect from those tasks. Include enough supported detail to evaluate the offering. Each page must work for its likely direct arrivals, with useful routes to related answers and actions. Add target queries where known.
 - Claim sources: take promises, proof and prices from owner-confirmed facts, approved decisions and adequate evidence, including business findings.
   - Provisional findings, such as price hypotheses and packaging, are not the firm's practice, so keep them out of page copy until approved.
   - When a page lacks support for a claim, leave the claim out and record the gap. Do not invent it.
-- Order: draft the substantive argument and a creative idea before committing to layouts.
+- Design consequences: combine the buyer's information needs with a compelling human experience. Choose hierarchy, density, composition, assets and interaction to create relevant interest, atmosphere and understanding. A scene can help buyers imagine use; close views can reveal quality; aligned facts can enable comparison. These are possible responses, not a component recipe.
+- Order: develop substantive content and the creative idea before committing to layouts. A jobs summary does not count as applied understanding unless it changes the actual experience.
 - Method: use [creative practice](references/creative-practice.md) so narrative, visual expression and microcopy develop together through critique.
 - Comparison: the direction comparison and difficult-page test in creative practice resolve a material creative choice without building alternate whole sites.
 
-## Build the smallest convincing demonstration
-Build a representative set, not the whole site.
+## Test the direction, then fulfill the agreed scope
+Establish the intended site's breadth and depth before choosing an economical representative set.
 - Content: use real draft copy, realistic lengths and final-quality representative assets.
-- Imagery: for substantial imagery, read [artwork](references/artwork.md). Conceptual assets must not imply real people, customers or delivered projects.
+- Imagery: for substantial imagery, read [artwork](references/artwork.md). Develop an appropriate visual sequence with real candidate assets before locking layouts, and carry its appeal into supporting pages. Use relevant contextual photography where helpful, with verified usage rights and credits. Stock and conceptual assets must not imply company people, customers or delivered projects.
 - Labels: label every simulated operation clearly.
 - Mobile first: design the mobile reading journey first. Then compose intermediate and large layouts deliberately.
-- Settle before multiplying: render and critique the representative set before extending its templates or asset family.
+- Settle before multiplying: render and critique the representative set before extending its templates or asset family. Then complete the agreed pages and states; keep distinct page purposes rather than repeating the sample everywhere.
 - Alternatives: explore genuinely different directions only when comparison resolves a material uncertainty. Use the same representative content so trade-offs are visible.
-- Completeness: a finished hero without secondary sections, detail content and interactions does not demonstrate the direction.
+- Completeness: a finished hero without substantive supporting content and connected tasks does not demonstrate the direction. A sample-only request can stop at its explicit boundary; a whole-site request cannot be silently reduced to a demonstration.
+- Economy: minimize wasted research, alternate builds and coordination, not useful website substance. Choose page count, copy length, imagery and interaction by the buyer's needs and agreed scope. Neither a sparse aesthetic nor added volume establishes quality.
 
 ## Keep the source readable
 Use this when you author prototype code. Write it for an owner returning after six years.
@@ -52,7 +55,9 @@ Use this when you author prototype code. Write it for an owner returning after s
 Inspect the rendered result before presenting it.
 - Screenshots: inspect actual screenshots at relevant narrow, intermediate and wide sizes.
 - Interaction: exercise navigation, keyboard and focus, calls to action, and the represented form and recovery states.
-- Comparison: compare the complete experience with its creative idea and benchmarks.
+- Task: attempt the buyer's investigation using only the rendered experience, including a relevant deep entry. Identify which questions it answers, what evidence can actually be inspected and where a useful next step becomes possible. Do not judge from the brief alone.
+- Appeal: inspect the actual imagery, rhythm, detail and relationship to copy across the experience. Does the offering invite attention and feel relevant to this audience? A text-complete page with token imagery can still lack appeal; more pictures alone cannot establish it. Keep the judgment distinct from observed customer response.
+- Comparison: compare the complete experience with its creative idea and inspected reference sites, including relevant detail pages and navigation rather than opening screens alone.
 - Correction: fix generic expression, weak composition and interaction defects, then re-render the affected views.
 - Missing browser access: visual proof stays pending. A numerical self-score cannot replace inspection.
 

@@ -1,8 +1,8 @@
-# Develop and test a creative argument
+# Develop a buyer-led website experience
 
-**Turn company evidence into a page people can read and a visual direction they can recognize.**
+**Turn supported buyer understanding into useful content and an appealing visual experience that helps people imagine and evaluate the offering.**
 
-- Move between copy, composition and interaction as the candidate exposes weaknesses.
+- Start from the buyer's situation and move between content, structure, composition and interaction as the candidate exposes weaknesses.
 - Do not finish each in isolation and assemble them at the end.
 
 ## Terms
@@ -10,15 +10,20 @@
 - **Creative idea:** a stated link to the business plus the layout, type, imagery, tone and interaction choices that follow from it. A concept that explains no concrete choice is an adjective, not art direction.
 - **Benchmark:** an inspected visual reference with the specific qualities the site should meet.
 
-## Narrative before a section recipe
-Visitors need enough information to recognize relevance, understand the offer, assess fit, trust the company and progress. Order and emphasis depend on entry intent and buying complexity.
-- Recipe: do not force every page into hero, feature cards, testimonials, FAQ, call to action.
-- Start: begin with the proposition the visitor must understand and the argument that makes it credible.
-- Target queries: name the searches and questions that bring the visitor, where known. Make the page's opening answer the main one.
-- Sections: give each section an evidence job, then arrange the reading journey. Remove sections that restate the proposition under another heading.
-- Headings: let them carry meaning when scanned.
-- Substance: connect benefits to mechanisms or proof. Explain why service detail matters to this buyer.
-- Filler: if a layout needs generic filler to look complete, revisit the argument.
+## Derive content and structure from the buyer's situation
+Use adequate business findings or other supplied evidence for the progress sought, trigger, current way, alternatives, priorities and switching concerns. Preserve their source and uncertainty. A persona or job statement is a starting interpretation, not the design deliverable.
+
+Work through a relevant visit in ordinary language: what brought this person, what they need to work out, what would let them judge it and what they can usefully do next. Follow their investigation far enough to expose the required content and relationships. Do not assume everyone starts on the homepage or is ready to enquire.
+
+- Substance: draft the supported answers and evidence before fitting them to sections. Explain the actual offering through the mechanisms, options, scope, requirements, constraints and trade-offs that affect this buyer. Connect expected benefits to what produces them and the evidence. Select what matters rather than writing every possible section.
+- Priority: distinguish what must be apparent on arrival, what needs sustained explanation and what can be reached on demand. Keep essential qualifications with their claims; do not hide necessary decision information behind a contact form.
+- Architecture: group information by the visitor's investigation, using their language. Give a distinct page a distinct purpose when depth, entry intent or repeated use warrants it; keep related material together when splitting would create needless navigation. Do not turn each job label into a page.
+- Relationships: make relevant evidence, alternatives and next steps reachable from where the question occurs. Let visitors compare, revisit and share a useful page with someone involved in the decision. Avoid dead-end detail pages and a mandatory homepage tour.
+- Narrative: let headings and section order explain the argument when scanned. A repeated hero, feature cards, testimonial, FAQ and call-to-action recipe cannot determine the information architecture.
+- Findability: use known entry searches and questions to shape the opening answer and title, without replacing a useful page with a keyword exercise.
+- Depth: preserve useful explanation and inspection. A compact offer may need a concise site; a consequential purchase may need substantial connected detail. Page count, empty space and copy length are not quality measures. Remove repetition or filler, not necessary substance.
+
+For example, the same retrofit service can serve two different investigations. A facilities lead worried about staying open may need the supported work sequence, occupied-area constraints and an annotated project example. A procurement reviewer may need exact scope, responsibility boundaries and evidence they can share for approval. Those differences should change the information, emphasis, links and visual treatment. Merely renaming two benefit cards would not serve either task. Use only supported facts; this example does not establish any company's delivery capability or require two separate pages.
 
 ## Copy and voice
 Write in the buyer's vocabulary.
@@ -32,12 +37,12 @@ Write in the buyer's vocabulary.
 - New voice: use known buyer circumstances and company values where they resolve a writing choice. Keep proposals provisional and surface conflicts.
 - Forms and confirmations: preserve actual requirements, submission status and available recovery. Do not invent causes, receipt guarantees or response times.
 - Editing: edit for purpose, brevity, natural language and clarity. Set no fixed word limits and do not lose qualifications.
-- Thin evidence: for evidence-light companies, show real scope, method, constraints, people and useful explanations.
+- Thin evidence: for evidence-light companies, show real scope, method, constraints, people and useful explanations that help the buyer judge. Missing testimonials do not justify invented cases, empty pages or withholding supported offering detail.
 - Hypotheticals: clearly labeled worked examples can educate. They cannot serve as disguised case studies.
 - Praise: never fill a testimonial carousel with invented praise.
 
-## Write findable, quotable pages
-Write each page so a visitor, a search engine and an AI assistant can each take the same accurate meaning from it.
+## Keep human-readable content findable
+Create the reading and viewing experience for human buyers. Make its meaning accessible to search engines and AI assistants without turning the website into an answer-sheet layout or replacing visual experience with extractable text. Keep equivalent facts and qualifications available as readable content.
 - Opening: answer the page's question in plain, specific terms before elaborating.
 - Headings: state the topic. Do not use a clever line a reader cannot scan.
 - Passages: make each self-contained, with its qualification beside the claim, so an excerpt stays accurate.
@@ -49,25 +54,28 @@ Write each page so a visitor, a search engine and an AI assistant can each take 
 - Claims: never promise rankings, citations or traffic.
 
 ## Give the creative idea consequences
-**State the idea's connection to the business, then show what changes in layout, type, imagery, tone and interaction because of it.**
+**Connect the creative idea to the buyer's task and the business, then show what changes in layout, type, imagery, tone and interaction because of it.**
 
 - A company that makes complexity understandable might use annotations and clear sequencing.
 - That is an example of a consequence, not a reusable house style.
 
 References:
-- Record what works, why it is relevant, what would misrepresent this company and how the proposed design differs.
+- For a new or materially reconsidered direction, inspect relevant complete websites, including a detail page and navigation or interaction that serves a comparable task. An opening screenshot cannot establish how a site supports investigation. Reuse adequate inspected references when the direction and task remain unchanged.
+- Record what works, why it is relevant to the buyer, what would misrepresent this company and how the proposed design differs. Borrow useful principles without importing another company's scale, capabilities or content inventory.
 - Learn principles. Do not copy proprietary text, branded graphics or a distinctive composition wholesale.
 
 Visual system:
 - Typography: choose for voice, reading demands, usable font files and licensing, and loading cost.
-- Structure: establish hierarchy, text measure, spacing rhythm, alignment, color roles and image behavior.
-- Layout: let content determine it. Do not force every idea into a card. Repetition builds coherence, but different page purposes may need different compositions.
+- Structure: establish hierarchy, text measure, spacing rhythm, alignment, color roles and image behavior around the content's reading and inspection demands. Use summary and detail together where needed; generous space must not make relationships hard to follow or comparison unnecessarily laborious.
+- Layout: let the information task determine it. Comparable choices may need aligned attributes; a sequence may need connected stages; a technical explanation may need annotated detail beside prose. Choose a form because it helps, not because this list prescribes components. Repetition builds coherence, but different page purposes may need different compositions.
+- Attention: make the offering, its use and its world the visual subject. Inspect whether type scale, imagery and effects invite relevant interest and help visitors imagine or understand it. Distinctiveness and atmosphere can serve the buyer as well as comprehension; avoid a composition that mostly advertises its own effects.
+- Visual narrative: use [artwork guidance](artwork.md) to develop the mix of scenes, people, product or process details, interfaces and expressive assets that suits this audience. Give images enough space to convey their qualities, vary their relationship to copy and sustain visual interest beyond the opening. Do not default to a text-heavy page with one decorative hero, or replace photography with icons simply because they are easier to produce.
 
 New direction:
-- Benchmarks: record a small set of inspected visual benchmarks. Name the qualities the site should meet: typographic confidence, composition, image treatment, detail and company relevance.
+- Benchmarks: record a small set of inspected benchmarks. Name the qualities the site should meet: useful depth and navigation, typographic confidence, composition, image treatment, detail and company relevance. Match the task and buying complexity rather than treating a large company's page count as a target.
 - Mobile first: create a representative mobile composition first, covering the opening impression and the complete reading journey. Recompose intentionally for larger screens.
 - Desktop hero: do not rely on a large desktop hero to supply the site's character.
-- Originality: it can come from photography, typography, illustration, diagrams or how the story unfolds. Complex effects are not a substitute.
+- Originality and appeal: they can come from subject choice, photography, typography, illustration, diagrams or how the story unfolds. Inspect whether the combination feels inviting and coherent for this audience, including secondary pages. Complex effects or a high asset count are not substitutes.
 
 Motion:
 - Use it when it clarifies feedback, sequence or meaning.
@@ -104,23 +112,26 @@ Run it on the page most likely to break the direction: for example a service pag
 - Keep private source materials out of deployed assets.
 
 ## Representative prototype
-Choose the smallest set of pages and states that could reveal a wrong direction.
-- Content: include the distinctive story and difficult content, such as long service explanations, proof, comparisons, pricing qualifications or forms.
-  - A favorable short-copy homepage alone is a weak test of a multi-page design.
+Establish the agreed site's content and journey breadth, then choose an economical early sample that could reveal a wrong direction. Sampling limits the experiment; it does not shrink the requested website.
+- Content: include the distinctive story and difficult content the buyer actually needs, such as sustained explanations, proof, comparisons, pricing qualifications or forms. Connect enough of the investigation to judge whether the information can be found and used, not merely whether a template looks plausible.
+  - A favorable short-copy homepage alone is a weak test of a multi-page design. Include relevant direct arrivals and non-contact tasks where the buying situation requires them.
 - Forms: show validation, success and failure visibly. Label external calls as simulated unless genuinely integrated.
-- Order: render the sample before extending shared layouts. Correct weaknesses in argument, composition and interaction first. Then reuse the working pattern where page purposes match.
-- Expansion: widen the sample when a different page purpose or state introduces a new risk. An inspected homepage does not cover a complex detail page by implication.
+- Order: render the sample before extending shared layouts. Correct weaknesses in information, argument, composition and interaction first. Then reuse the working pattern where page purposes match and fulfill the agreed pages and states.
+- Expansion: widen the test when a different page purpose or state introduces a new risk. An inspected homepage does not cover a complex detail page by implication. Do not finish a whole-site assignment at sample coverage or claim unbuilt routes through navigation labels.
+- Boundary: an explicitly requested sample or contained change stops at that scope. Do not build a larger site just to demonstrate depth. Keep experiments and coordination lean while providing the public content and functionality the agreed buyer tasks require.
 
 ## Critique before presenting
 Use these lenses to locate a weakness, not to award a reassuring score.
+- Buyer task: try to resolve a relevant buyer question from the rendered pages and connected detail without using private knowledge from the brief. Can the visitor find and use the explanation, compare what matters, inspect evidence and take a suitable next step? Fix a missing answer in the experience; marking a job covered in notes is not a correction.
 - Comprehension: can a new visitor identify the company, offer, intended fit and next action without explanation? The agent's assessment is a heuristic, not user-research proof.
 - Specificity: which parts could belong unchanged to a competitor? Generic utility patterns are fine. The central story and its expression need a reason to belong here.
 - Credibility: do claims, proof, visuals and operational promises agree?
 - Hierarchy: is the scan path intentional? Are crucial qualifications legible rather than visually buried?
 - Composition: inspect type scale, line breaks, text measure, spacing, alignment, image quality and crops, and section transitions in the browser.
-- Art direction: compare the complete page to the recorded benchmarks.
+- Art direction: compare the complete experience to the recorded benchmarks, including the detail and navigation that support the buyer's investigation.
   - Check that the asset family is coherent, imagery is meaningful and secondary sections and pages sustain the opening's quality.
   - A beautiful isolated hero does not establish a beautiful website.
+- Visual appeal: judge actual image quality, contextual fit, variety, scale, crops, sensory detail and rhythm with the text. Does the page give this audience a reason to want to explore the offering? Diagnose a weak visual choice precisely; an author's statement that an image serves a job is insufficient, and reviewer taste is not measured buyer preference.
 - Mobile: inspect content order, navigation, touch affordances, forms, sticky elements, overflow and use of limited space.
 - Interaction: check focus, keyboard access, reduced motion, contrast, link meaning, validation and recovery where represented.
 
@@ -129,7 +140,7 @@ For each meaningful finding:
 - Fix it, then re-render the affected view and any other composition sharing the change.
 - Review mobile first, then intermediate and desktop layouts.
 
-**Judge completion against the creative idea and the complete reading journey.**
+**Judge completion against the buyer's task, the creative idea and the agreed site scope.**
 
 - If the opening is strong but secondary sections are generic, the direction is not yet demonstrated.
 - Retain enough inspected evidence to show the result and its limits.

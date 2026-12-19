@@ -20,7 +20,7 @@ description: Operate a launched marketing website by reviewing findability evide
 
 ## Frame the review
 Do this first.
-- Identify the live URL, current revision, launch baseline and accepted decisions. Where the handover records them, also identify the operating owner, review cadence and whether recurring review is authorized.
+- Identify the live URL, current revision, launch baseline and accepted decisions, including the buyer tasks and content choices the site supports where known. Reuse adequate business findings and their limits rather than restart research. Where the handover records them, also identify the operating owner, review cadence and whether recurring review is authorized.
 - Authority: recurring or scheduled work needs the owner's authorization. This skill creates no monitoring obligation. Run it on request or on the owner's schedule.
 - Access: list the sources available, such as search console, analytics, server logs, uptime checks and the enquiry destination. Missing access leaves its checks unverified.
 - No baseline: capture one now, dated. State that earlier change cannot be attributed.
@@ -34,9 +34,11 @@ Read [search review](references/search-review.md).
 - Promises: never promise rankings, citations or traffic.
 
 ## Review analytics and enquiries
-- Events: map each to what it establishes: visits, call-to-action engagement, attempted submission, accepted submission, received enquiry or qualified opportunity.
+- Interpret evidence against the buyer's task, not an assumption that every visit should immediately convert. Use available search language, internal searches, customer questions, enquiry quality and observed behavior to locate an unanswered decision or failed route; absence of those sources leaves the explanation uncertain.
+- Events: map each to what it establishes: access to relevant detail, call-to-action engagement, attempted submission, accepted submission, received enquiry or qualified opportunity. A long visit can mean interest or confusion; an exit can follow a useful answer. Do not remove valuable detail merely because it has low traffic or lacks a conversion event.
 - Receipt: check delivery with authorized recipients. A call-to-action click is not a lead. A thank-you view is not receipt.
 - Quality: report enquiry volume, spam and poor-fit rate where the owner can supply them.
+- Recommendation: connect a supported task gap to a specific content, navigation, design or operational change and how its effect could be checked. Reuse working patterns and focus the investigation; do not make a shorter site the default optimization or expand this review into an unauthorized redesign or experiment.
 
 ## Review technical health
 - Availability: uptime, TLS and domain expiry.

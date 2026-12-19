@@ -44,7 +44,7 @@ How much:
 
 ## Convert evidence to action
 - Chain: turn findings into decisions through the evidence chain. Keep exact observations distinct from interpretation. Quote sparingly and accurately.
-- Usefulness: a long source list with no effect on copy, priority, proof or structure is not a synthesis.
+- Usefulness: translate evidence about buyer jobs, alternatives and decision criteria into what visitors can actually read, inspect, compare and do. A long source list or jobs list with no effect on content depth, navigation, proof, visual emphasis or interaction is not a synthesis. Explain consequential implications beside the evidence, using existing records rather than a mandatory mapping document.
 - Disagreement: when sources disagree, identify whether the difference concerns audience, date, geography, offer or evidence quality before combining them.
 - Contradictions: preserve an unresolved material contradiction. Recommend a proportionate next decision or evidence request.
 - Change: explain what changed from the initial hypothesis.

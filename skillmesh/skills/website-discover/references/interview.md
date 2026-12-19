@@ -37,7 +37,8 @@ Use this when the proposed position depends on why customers choose.
 - Contact: reach past buyers only through the owner or with the owner's authorization.
 - Cases: reconstruct a recent suitable win and a loss, stalled decision or poor-fit enquiry where available. Choose cases that could distinguish the competing explanations. Set no quota of interviews.
 - Privacy: keep names and private details out of publishable notes.
-- Walk from the situation before contact to the decision. Cover trigger, previous workaround, alternatives actually considered, people involved, questions asked, evidence examined, hesitation, deciding event and result.
+- Walk from the situation before contact to the decision. Establish the progress sought, then cover trigger, previous workaround, alternatives actually considered, people involved, questions asked, evidence examined, hesitation, deciding event and result. Reuse adequate business findings and ask only about the unresolved parts.
+- Reconstruct the website's part where known: what they came to work out, which detail or visual helped, what they could not find and what they needed for another visit or internal approval. Do not assume the final enquiry explains every earlier task or that an owner account is direct buyer evidence.
 - Probe: after an interpretation, ask "What did they say or do that shows that?"
 - Lost deals: a lost deal with no buyer feedback establishes the outcome, not its cause.
 - No customer evidence: use owner hypotheses to draft a bounded position and name the specific assumption it rests on.
@@ -57,7 +58,7 @@ Handling the evidence:
 A useful synthesis keeps the story honest without making a research programme a prerequisite to drafting:
 - **Evidence:** two supplied buyers required work during occupied hours.
 - **Hypothesis:** disruption risk drives these purchases.
-- **Site implication:** explain scheduling and limits beside the service promise.
+- **Site implication:** explain supported scheduling and limits beside the service promise, with a sequence showing how occupied work is handled and a route to relevant delivery evidence. The actual detail and composition must help resolve disruption risk; the phrase "disruption management" alone cannot do so.
 - **Gap:** no evidence yet for other buyer groups.
 
 ## Assignment and success

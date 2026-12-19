@@ -43,6 +43,7 @@ Use [equipment reservations, ER-1](equipment-reservations.md) as the owner-selec
 | Artifact usefulness | [deliverable tasks](deliverable-quality-tasks.md), [rubric](deliverable-quality-rubric.md) |
 | Instruction economy | [trimming tasks](trimming-tasks.md); judge outcomes and total effort, not a word budget |
 | Prototype coverage and restraint | [prototype coverage](prototype-coverage-tasks.md) |
+| Buyer jobs shaping website substance, design and scope | [website buyer jobs](website-buyer-jobs.md); includes single-page probes and a separately authorized multi-page case |
 | Interface copy | [microcopy tasks](microcopy-tasks.md), separate [key](microcopy-assessment.md) |
 | Early boundary checks | [automation cases](automation-feedback-tasks.md), [key](automation-feedback-assessment-key.md) |
 | Requirements/design review | [design cases](design-review-tasks.md), [key](design-review-assessment-key.md), [solution design](solution-design-tasks.md) |

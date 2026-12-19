@@ -4,7 +4,30 @@ Current state only. Git history holds earlier workstream reports and test result
 
 ## Current position
 
-**Business additions and skim clarification, 2026-12-19 — source complete; general behavioral benefit unverified.** Owner authorized the earlier business and marketing additions, then three output fixes: answer-led risk summaries, explicit allowance for summary overlap, and routing for positioning, recall and expansion. The six-section chat flow, earlier expertise and safeguards remain intact. A fictional full answer and supporting business document were authored directly; its extracted skim has a 98-word opening and five further bold answers, 219 words total. Author review found the decision, evidence limit, risks, next action, stop and unknowns visible. Static checks passed. The owner reviewed the full sample, accepted it and authorized commit and push. No new workflow or installation. Next: observe relevant real use; broader transfer remains unmeasured.
+**Buyer-led website skills and human visual appeal, 2026-12-19 — source updated; output improvement unverified.** Owner authorized buyer jobs to drive content and design, then requested visual research and contextual imagery. Rendered IKEA, Apple, Stripe and Six Senses pages informed the artwork method. It now develops atmosphere, desire, context and inspectable detail alongside content, with Pexels/Gettty usage rights and credits checked separately. Lean working methods do not shrink useful site substance. Current library, seven official website validators, diff and plan checks pass. Next: matched rendered probes and owner review using [cases](../evals/website-buyer-jobs.md) and [PLAN](../PLAN.md). Source only; no installation, commit or push.
+
+### Website decision coverage and limits
+
+Baseline: `9550acf`; the visual refinement also compares against the buyer-led worktree from the preceding slice, not a separately committed variant. Candidate: uncommitted website source in this worktree. Comparisons below are author semantic walkthroughs, not independent outputs or live behavioral passes. Existing buyer evidence, page-purpose and craft guidance is retained. Buyer jobs drive actual experience decisions; human visual appeal is developed with them, and test economy remains separate from site scope.
+
+| Representative case | Baseline coverage or weakness | Candidate decision and remaining proof |
+| --- | --- | --- |
+| Same inspection product, field supervisor versus operations coordinator | Buyer questions and company-specific design were already supported, but no explicit method connected the buying job and visit task to information architecture and composition. | Field staff need supported preparation/offline/handoff detail; coordinators need template reuse, report review, exports and work-order exclusions. The method requires actual differences in priority, grouping, visuals and links rather than renamed cards. Matched rendered outputs are still needed. |
+| Five-route agreed prototype | `website-create` said to build a representative set, not the whole site, even when the request could require a whole-site prototype. This creates a source-level failure route, not a recorded model failure. | Establish full scope, test a representative journey, then finish agreed routes and states. A sample-only request still stops at its own boundary. No five-route build was run. |
+| Adequate owner knowledge, no business report | Source already permitted adequate evidence from other authors; this guarantee must survive stronger business integration. | No business engagement is mandatory; owner knowledge and project material can support a bounded direction with assumptions named. No new research is claimed. |
+| Optional field in an approved form | Contained corrections already reused accepted direction and avoided a new prototype. | Preserve the same boundary, useful detail and truthful behavior. No application fixture was changed or rendered. |
+| Celebration-cake page with actual products and licensed context | The buyer-led revision emphasized information and task support; it allowed contextual stock but gave emotional appeal and a sustained visual sequence little explicit development. | Develop desire and context with whole-product views, closer details and relevant celebration imagery, composing actual assets with the text. Keep genuine products distinct from stock context. Case E requires supplied rights-checked local files; no page was built or judged. |
+| Pexels, Getty preview/Embed and an already licensed owner file | General licensing checks existed, but attribution and provider-specific usage scope were not explained. | Current official terms distinguish free commercial Pexels use, unsuitable promotional Getty Embed/preview use, and a suitably licensed owner file. Credits do not supply permission. Case F remains unrun against actual asset records. |
+
+Preserved boundaries: source/assumption/owner-decision distinctions, unapproved price and claim restrictions, genuine versus conceptual imagery, accessible and responsive interaction, source readability, candidate-bound evidence, publication rules and review-only authority. Launch readiness still changes only under the existing blocking rules; missing depth is not a new universal publication gate. Business source is unchanged. A proposed smallest first version from business findings is not silently adopted as site scope.
+
+Checks on the visual-refinement candidate: repository library validator reports 25 skills and zero errors; all seven official skill-creator validators pass using existing `.validation-deps` PyYAML; diff and plan checks pass. The plan warns that its two newly added files are not yet tracked, consistent with no staging/commit authorization. The preceding slice's unit run had 48 passes and one Windows symlink-privilege skip; unchanged Python tooling was not retested after this prose revision. No dependency was installed. No independent performer, model grader, additional model-provider evaluation, full agent build, rendered comparison of revised-skill outputs or customer study was run. Probe inputs are exposed reusable material; the author has seen their criteria. Provider consumption, costs, time savings and reduction in perceived AI feel remain unknown.
+
+Visual research: browser-rendered desktop openings and supporting sections were inspected on 2026-12-19. IKEA's living-room page and connected room-detail page showed scenes, closer views and product hotspots; Apple showed a large product opening and closer inspection controls; Stripe's Payments page showed interface examples; Six Senses Laamu showed destination footage and a connected accommodation route. Some offscreen captures were blank before scrolling; they were not treated as design defects or evidence of missing imagery. Mobile reference layouts, every interaction, commercial performance and causation were not established. [Artwork](../skillmesh/skills/website-create/references/artwork.md#reference-patterns-and-evidence-limits) owns the compact source-linked patterns. Its sourcing section links the official Pexels and Getty terms checked for this revision. Public reference imagery was inspected, not acquired for reuse.
+
+Separate work observed during this work period: untracked `evals/cheap/cases/repairs/` and edits to `skillmesh/skills/app-prototype/SKILL.md` were left unchanged. They belong to no website item in this plan.
+
+The business workstream's records below are unchanged by this website revision; its source was clean at the start of this slice.
 
 ### Business addition checks and limits
 
@@ -92,12 +115,14 @@ Current state only. Git history holds earlier workstream reports and test result
 | A review that starts a project must push to get business understanding | Owner, 2026-11-26: plan it, mature it, then add it. Persuade; never withhold the review |
 | Apply the editorial review draft | Approved 2026-11-26, including the wider never-ships gate and the short-summary contents. Commit and push not requested |
 | Working rules | `main` only; experiments in the sibling `skill-os-test` folder; show planned skill wording before editing; commit or push only when asked |
+| Buyer-led website content and design | Owner, 2026-12-19: use adequate business findings on buyer jobs to derive actual content, structure, visuals and interaction. Keep research and coordination economical without thinning the useful public website. Source changes authorized; improved behavior and appearance remain unverified |
+| Human visual appeal and contextual imagery | Owner, 2026-12-19: inspect established marketing websites and develop relevant contextual visuals, including appropriately licensed stock and proper credits. Compile into existing website skills. No image-count quota, asset purchase or measured commercial outcome is implied |
 
 The accepted permission model is unchanged. See [retained decisions](lessons-learned.md) and the [owning contract](../skillmesh/skills/app-backend/references/identity-and-authorization.md).
 
 ## Open
 
-1. Website: a larger multi-page comparison with a rubric fixed first and a separate blind grader, including a case with no business findings. Fresh independent review of the final website text is also open.
+1. Website revision: run matched single-page probes first, including different buyer tasks, absent business findings, contained changes, visual appeal with supplied rights-checked assets and attribution-versus-license decisions. Inspect actual content and rendered design; reference-site research is not a pass for revised-skill output. Multi-page tool-use comparison and independent review remain unrun; full agent builds or model graders require an expected token-cost estimate and owner approval first. See [cases](../evals/website-buyer-jobs.md) and [PLAN](../PLAN.md).
 2. Website: whether website-brief earns its place is unsettled. Do not remove it without a test. It has no fix-or-rebuild guidance yet.
 3. Installed copies do not carry the AGENTS.md purchase rule. Adding it to the [portable project instructions](../skillmesh/skills/project-context/assets/project-instructions.md) is a proposal only.
 4. [Roadmap](opportunity-roadmap.md) items such as CR-02/03 remain proposals.
@@ -106,15 +131,15 @@ The accepted permission model is unchanged. See [retained decisions](lessons-lea
 
 **Next:** commit or push only when asked. Real-application adoption, cross-device rollout, account usage, charges, rework and savings remain unknown.
 
-## Latest session assessment, 2026-12-19, business additions, self-assessment
+## Latest session assessment, 2026-12-19, buyer-led website skills and visual refinement, self-assessment
 
 | Factor | Score | Reason |
 | --- | --- | --- |
-| Continuity | 2 | Confirmed workspace and branch; snapshot captured the prior uncommitted additions before the skim clarification |
-| Decision fidelity | 2 | Fixed the three authorized output points, preserved six-section flow and expertise, and supplied a directly tested sample and addition-to-output mapping |
-| Evidence freshness | 1 | Current source checks and a directly authored answer with mechanically extracted skim; no independent before/after samples or real-reader study |
-| Retrieval economy | 0 | A combined read overflowed and unnecessarily loaded old assessment history; no old result used as current evidence |
-| Project/workstream separation | 2 | Toolkit source and checkpoint only, with isolated ignored evaluation samples; no application or installed files touched |
-| Review independence | N/A | Author self-review and deterministic checks; no independent reviewer or model grader |
+| Continuity | unknown | The ongoing conversation supplied the direction; plan check/resume recovered the current slice, but no separate recipient or later work-period resumption has tested the handoff |
+| Decision fidelity | 2 | Human visual appeal is integrated with buyer tasks; rich public content and lean process remain separate. Provider terms do not become permission to buy; existing claim, scope, accessibility and publication safeguards remain |
+| Evidence freshness | 1 | Current source checks and dated rendered reference research; actual revised-skill output, buyer response and commercial benefit remain unverified |
+| Retrieval economy | 0 | Earlier duplicate/broad reads and truncated output, plus a large browser wrapper state and failed heading-key navigation before a working documented scroll; no savings claim |
+| Project/workstream separation | 2 | Website source, reusable eval inputs and toolkit records only; separate repairs probe and app-prototype edits were observed and preserved; applications and installed copies unchanged |
+| Review independence | N/A | Author review and deterministic checks; no independent reviewer was dispatched |
 
-Validation: 25 skills, zero library errors; official business validator, arithmetic, preservation, sample structure/calibration and diff checks passed. Twelve earlier direct scenarios and the latest skim example are recorded above; no independent model comparison was run. Provider consumption, attributable charges and savings unknown.
+Current validation and limits are recorded above. Provider consumption, attributable charges, elapsed delivery time and causal savings are unknown. Next observation: whether matched rendered pages feel appealing and help different buyers accomplish their tasks while preserving truth, rights, useful depth and proportionate delivery effort.

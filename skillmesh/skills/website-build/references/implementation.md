@@ -33,10 +33,12 @@ Select the risky seam, then implement one representative path across it using th
 
 After the proof:
 - Record the invariant, then reuse its component and content pattern.
-- Expand proof only for a genuinely different page purpose or boundary.
+- Expand proof only for a genuinely different page purpose or boundary. Then fulfill the agreed site scope; a proven sample is permission to reuse a pattern, not evidence that the remaining pages are built.
 - If real content forces an approved design change, explain its buyer consequence and preserve existing design authority. Do not silently replace the visual direction with framework defaults.
 
 ## Content and routes
+- Preserve the content and links needed for the established buyer tasks, including detail, comparison and return visits. Do not compress approved explanations into slogans to fit a shared template. Keep information hierarchy and access to useful detail across viewports; mobile economy is not a license to omit decision information.
+- Treat content relationships as behavior: a direct arrival can understand the page, reach relevant evidence and continue to an appropriate next step. Use purpose-specific compositions where a single template would obscure comparison or explanation. Reuse components without flattening different page jobs.
 - Rendering: put each page's important text, headings and links in the HTML a crawler receives. Do not leave them only in client-side script. Check the raw and the rendered output.
 - Metadata: use the titles and descriptions supplied with the copy. If none exist, write unique ones from each page's target queries.
 - Page structure: one heading hierarchy, descriptive internal links and social previews. Place the supplied favicon set and share image.

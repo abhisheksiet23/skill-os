@@ -23,7 +23,7 @@ Do this before any publication.
 - Evidence: accept adequate proof from any author.
 - Checks: compare candidate, configuration and destination with the evidence. Reuse applicable proof and focus preparation on changed or unverified boundaries.
 - Prelaunch evidence: it cannot replace live destination checks.
-- Confirm accepted content decisions, who operates the site and who receives enquiries.
+- Confirm the agreed buyer journeys and content scope, accepted decisions, who operates the site and who receives enquiries. Distinguish a reviewed representative sample from the complete release; surface missing agreed detail, routes or states before calling it complete. Do not start unsolicited discovery or redesign during launch.
 - Guidance: for meaningful launches use [release guidance](references/release.md) for deploy steps, domain implications, recovery and live checks for the chosen provider.
   - Use its section on operating gaps where ongoing actions could be orphaned.
 
@@ -47,7 +47,7 @@ Authority:
 ## Publish and verify the real destination
 - Deploy the reviewed candidate, through the authorized mechanism.
 - Uncertain operations: inspect their result before retrying.
-- Check actual live pages and assets, navigation, indexing intent, redirects, responsive presentation, and the primary conversion. Include production configuration and authorized delivery tests.
+- Check actual live pages and assets, navigation, indexing intent, redirects, responsive presentation, and the primary conversion. Follow relevant buyer investigation paths into supporting detail so deployed links, downloads or missing content do not undo the reviewed experience. Include production configuration and authorized delivery tests; reuse valid candidate evidence and focus live checks on destination risks.
 - Failures: diagnose them and apply bounded, authorized recovery.
 - Preview: it is not proof of production behavior.
 
@@ -70,7 +70,7 @@ A hurried reader takes in about 100 words before stopping, so hold the opening t
 - Scale: size the handoff to the site.
 
 Measurement:
-- Define meaningful measurable outcomes. Separate visits, attempts, accepted submissions, receipt and qualified demand.
+- Define meaningful measurable outcomes around supported buyer tasks and business results. Where useful, distinguish access to decision information from enquiry actions, and separate visits, attempts, accepted submissions, receipt and qualified demand. A viewed specification or download is not proof of understanding or purchase intent; do not add tracking merely to fill a task checklist.
 - Neither deployment nor a short before-and-after comparison proves conversion improvement.
 - Recurring monitoring and campaigns need their own scope.
 

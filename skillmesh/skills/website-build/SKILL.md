@@ -5,13 +5,13 @@ description: Implement responsive marketing websites, content, forms and integra
 
 # Website Build
 
-Deliver a functioning marketing website whose implemented content, responsive composition and conversion behavior preserve the established direction.
+Deliver a functioning marketing website that preserves the buyer's ability to investigate, evaluate and act through its content, responsive composition and working journeys.
 
 - A successful build is one piece of evidence, not the delivered visitor outcome.
 
 ## Terms
 - **Candidate:** the specific version of the site that is being built, reviewed or released.
-- **Representative journey:** one entry-to-action path, including difficult content, built with the real stack and integration.
+- **Representative journey:** one connected buyer task from a relevant entry to a useful outcome, including difficult content, built with the real stack and any relevant integration.
 - **Risky seam:** the join most likely to invalidate the implementation, such as design into a CMS, mobile composition into real content, a form into its receiving service, or old URLs into new routing.
 - **Target queries:** the searches and questions each page should answer, listed per page.
 - **Crawler policy:** the owner's decision on which crawlers may access the site and for what purpose, such as search results, AI answers or AI training.
@@ -19,7 +19,7 @@ Deliver a functioning marketing website whose implemented content, responsive co
 
 ## Establish the implementation contract
 Do this before writing code.
-- Inspect the repository, the existing site and adequate content and design decisions from any author.
+- Inspect the repository, existing site and adequate content and design decisions from any author. Recover the supported buyer tasks behind those decisions, including business findings where available; do not require fresh discovery or a particular source format.
 - Contained corrections: use the established direction. Create no new documentation tree.
 - Uncertainty: resolve only what would make dependent pages speculative.
 - Preserve suitable stack, provider, URLs, integrations and editing workflows.
@@ -27,13 +27,16 @@ Do this before writing code.
 - Greenfield choices: read [technology selection](references/technology-selection.md).
 - Routes, forms, accessibility or performance: read the relevant sections of [implementation guidance](references/implementation.md).
 - New shared layouts or integrations: use the risky-seam selection in implementation guidance to prove the riskiest boundary before repetition.
-- Acceptance: make it concrete around the actual entry-to-action journeys, including redesign continuity and operational destinations.
+- Acceptance: make it concrete around actual buyer tasks and agreed routes, including investigation and comparison before contact, redesign continuity and operational destinations. Establish what must be delivered separately from the sample used to test the implementation.
 
 ## Implement complete journeys
-- Content: use real copy, purposeful composition, usable assets and mobile-first behavior.
-- Journey first: implement and render a representative journey before multiplying shared layouts across pages. Include difficult content and inspect small-screen and desktop behavior so defects do not spread.
+- Content: preserve the substantive explanations, evidence, options and qualifications the buyer needs. Use real copy, purposeful composition, usable assets and mobile-first behavior; do not shorten content to fit a convenient component or replace distinctive detail with generic benefit cards.
+- Journey first: implement and render a representative buyer task before multiplying shared layouts across pages. Include difficult content and inspect small-screen and desktop behavior so defects do not spread. A task may involve comparing or verifying without submitting a form.
+- Complete scope: after the representative path works, finish the agreed routes, content and states. Reuse components where purposes match; do not turn every detail page into a homepage variant or leave navigation pointing at unbuilt demonstrations.
+- Useful depth: make detailed content discoverable through meaningful navigation and related links. Progressive disclosure must preserve access, context and comparison; mobile adaptation must not remove information needed to decide.
+- Economy: use the simplest adequate implementation and focused checks. That limits engineering waste, not the useful breadth or richness of the website. If content is missing, identify the specific gap rather than silently substitute filler or reduce scope.
 - Contained correction: inspect the affected component in its real page. Do not build a new demonstration.
-- Prototype assets: reuse the good ones. Correct poor semantics, markup or accessibility.
+- Prototype assets: reuse the good ones and preserve the approved visual sequence, meaningful scale and image-to-copy relationships across pages. Carry verified source and license records into the asset pipeline, render required or owner-requested credits and preserve focal points across responsive crops. Optimize delivery and loading before removing useful imagery. Correct poor semantics, markup or accessibility; identify unresolved rights rather than publish an unlicensed placeholder.
 - Truthful behavior: make navigation, validation, submission and recovery truthful. Validate at trust boundaries and integrate the real destination where available.
 - Live enquiries: test them only with authorization.
 - Secrets: keep them server-side. Keep private research out of public output.
@@ -51,7 +54,7 @@ Write source for an owner returning to code after six years.
 
 ## Prove the affected outcome
 - Checks: run relevant project build and static checks and meaningful behavioral tests.
-- Rendering: inspect affected pages at sizes that exercise actual breakpoints. Complete the important journeys, including failure and recovery.
+- Rendering: inspect affected pages at sizes that exercise actual breakpoints. Attempt important buyer tasks using rendered content and links, including direct arrivals and relevant detail or comparisons, as well as conversion failure and recovery. A present route or visible heading does not prove its task can be completed.
 - Fix and retest: correct observed defects and retest the affected behavior. Keep unrelated valid evidence. Do not rerun everything reflexively.
 
 ## Hand over so it can be challenged

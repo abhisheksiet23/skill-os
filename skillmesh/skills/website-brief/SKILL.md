@@ -1,11 +1,11 @@
 ---
 name: website-brief
-description: Judge whether the business story, experience and delivery of a company marketing or lead-generation website work as one whole, and choose the next work. Use for broad website creation or redesign requests; focused research, design, implementation, review and launch requests fit the corresponding specialist.
+description: Shape a company marketing or lead-generation website around the buyer's jobs, connecting business evidence to content, design and delivery decisions. Use for broad website creation or redesign requests; focused research, design, implementation, review and launch requests fit the corresponding specialist.
 ---
 
 # Website Brief
 
-Turn a broad website request into one coherent visitor experience: a credible offer, a buyer story, distinctive expression and a working route to a business outcome.
+Turn a broad website request into an experience that helps the intended buyer make progress: understand the offering, investigate its suitability and take an appropriate next step.
 
 - Supply whole-site judgment without imposing a sequence of specialist engagements.
 
@@ -17,15 +17,18 @@ Turn a broad website request into one coherent visitor experience: a credible of
 ## Establish the site decision
 Start here for any broad website request.
 - Read company material and adequate existing decisions. Then inspect the current site and repository.
-- Determine who arrives, what makes the offer relevant now, what evidence helps them decide and what useful next action the business can support. Include how buyers search and ask, including AI assistants.
-- Also determine alternatives, fit and exclusions, operating ownership and constraints.
+- Establish the progress the buyer wants, the situation that triggers it, their current way and alternatives, and what makes changing worthwhile or risky. Distinguish users, buyers and approvers when their tasks differ.
+- Separate that buying job from the task on this visit: exploring an approach, comparing options, checking fit, finding evidence, preparing an internal decision or making contact. Use known entry paths, including search and AI assistants; label inferred scenarios.
+- Determine fit and exclusions, operating ownership and constraints. A useful visit can end in better understanding or a justified decision not to proceed; do not force every task immediately into an enquiry.
 - Scope: separate a website assignment from changing the business itself.
 - Preserve valuable content, URLs, integrations and editing workflows.
 
 ## Use business findings
-A site's story is only as good as the business evidence under it.
-- Look first: inspect project records and supplied material for findings on buyers and alternatives, demand, pricing, offer viability and accepted positioning.
-- Use what exists: carry forward adequate, dated findings as the site's evidence. Do not rerun them or ask the owner to repeat them.
+A site's decisions are only as good as the business evidence under them.
+- Look first: inspect project records and supplied material, including business-skill output where available, for buyer jobs, triggers, priorities, alternatives, switching concerns, demand, pricing, offer viability and accepted positioning.
+- Use what exists: carry forward adequate findings with their source, date and relevant market. Keep observations, owner decisions, interpretations and hypotheses distinct. A proposed first version is not an accepted website scope or publication permission.
+- Translate rather than paste: a buyer's need to avoid disruption may call for supported scheduling detail, a visual sequence and links to relevant delivery evidence. A job label in the brief does not accomplish this. Explain the consequential choices through the actual proposed experience.
+- No business output: use adequate owner knowledge, customer material and existing records directly. Do not require a business engagement or ask the owner to repeat supplied answers.
 - When missing: name each gap the site depends on and recommend the matching expertise to the agent, with the question and what a useful answer would change on the site.
 
 | Site depends on | Recommend |
@@ -52,11 +55,15 @@ Pick it from the uncertainty most likely to invalidate the result.
 - Work spanning several concerns: keep their decisions connected. Do not hand back separate reports.
 
 ## Make the direction concrete
-- Check: inspect a representative responsive journey before extending the pattern across the site. A framework choice, attractive hero or successful build does not establish the experience.
+- Start with the questions and tasks the buyer must resolve, then derive the site's content and relationships. Decide what each entry page must explain itself, what deserves a linked detail page and how visitors can compare, return and continue without taking a prescribed homepage tour.
+- Depth: give the offering enough explanation to evaluate it, including relevant mechanisms, scope, choices, constraints and evidence. Select these from the buyer's decision, not from a mandatory section list or an arbitrary word/page target. Missing proof calls for honest limits, not fabricated maturity.
+- Design: let the human situation and task determine emphasis, reading density, imagery and interaction. Use relevant scenes and details to invite interest and help buyers imagine the offering, alongside the comparisons and explanations needed to evaluate it. Search and AI discovery support this experience; they do not set a text-only design target. Keep the expression grounded in the audience and supported offering.
+- Check: inspect a representative responsive journey before extending the pattern across the site. The sample tests a direction; it does not reduce the agreed website scope. A framework choice, attractive hero or successful build does not establish the experience.
 - Detail: page-level copy, art direction and prototyping are design work. When that work is needed, recommend it as filling a gap.
 - Entry pages: trace the buyer argument across likely entry pages, not just navigation order.
 - Entry differences: a referral visitor may need scope and availability. A search visitor may need relevance and credibility. Let that change entry-page depth and links.
-- Repetition: do not repeat the whole homepage on every page.
+- Repetition: retain useful context for direct arrivals without repeating the whole homepage on every page.
+- Economy: keep research, prototypes, alternatives and coordination proportionate. Do not apply a minimalist delivery target to the public experience. A concise site can be complete, and a complex purchase can need substantial connected detail; judge both by what the buyer can accomplish.
 
 Where the joins are uncertain, use this working map. It is a diagnostic, not a required page template.
 
@@ -71,7 +78,7 @@ Where the joins are uncertain, use this working map. It is a diagnostic, not a r
 
 ## Judge the joins
 Use this when promise, proof, fit or action may disagree.
-- Questions: does the promise match the service? Does proof support that promise? Does the call to action set correct expectations? Can the business receive and handle the resulting action?
+- Questions: follow a buyer's task from entry through the information and actions it needs. Can they resolve it from the actual experience? Does the promise match the service, proof support it and the next action set correct expectations? Can the business handle that action?
 - Together: evaluate buyer clarity, visual craft, accessible interaction and operational readiness as one.
 - Failing join: fix the underlying promise, evidence or operation before polishing its wording. "Book a consultation" needs an actual booking or a clear request-and-confirm process.
   - A generic thank-you cannot settle which one the business offers.

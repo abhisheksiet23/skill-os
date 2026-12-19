@@ -23,13 +23,13 @@ Find what is stopping the right customers from choosing this business, and show 
   - Readiness does not show that the site wins the right customers or that a redesign is unnecessary.
 - **Checked conversion path:** followed as far as the environment and authority safely allow. Later steps, such as receipt, are named verification gaps.
 - **Verification:** complete, or incomplete with named gaps. It is independent of readiness: a candidate can have observed defects and untested areas together.
-- **Representative journey:** one complete entry-to-action path used early to expose systemic issues.
+- **Representative journey:** one connected buyer task followed from entry to a useful outcome, used early to expose systemic issues.
 
 ## Frame the review
 Do this first.
 - Identify the URL or revision, environment, requested scope and success criteria.
 - Brief: use existing briefs and business records. Do not require a discovery project.
-- Right customer: state who they are, what brings them and what else they could choose, including doing nothing. Say whether each comes from evidence or your assumption, because the whole review depends on it.
+- Right customer: state who they are, the progress they seek, what triggers the visit, their alternatives including doing nothing, and the task they need this visit to support. Reuse adequate business findings on priorities and switching concerns. Distinguish observed behavior, owner accounts and assumptions; do not invent a persona or require business work when other sources suffice.
 - Scope: respect review-only scope.
 - Independence: review the target and the raw evidence, not the author's desired conclusion. If you authored what you review, say so and mark the review non-independent.
 
@@ -64,16 +64,14 @@ Do this first.
 - Later answers: revisit the judgments they affect. Keep checks that still apply.
 
 ## Follow the customer's decision
-A site can work in every part and still give nobody a reason to choose it.
-- Find: do searches, referrals and campaigns lead to a page that matches what brought the visitor?
-- Fit: does the right customer recognize their situation quickly, and can others tell it is not for them? Honest limits help the right ones choose.
-- Reason: why this business over the alternatives? A missing reason can matter more than several visible flaws.
-- Belief: is proof beside the claim it supports?
-- Hesitation: which concerns about price, risk, effort or what happens next go unanswered?
-- Action: is the next step clear, does it work and does it reach the business?
-- Effect: judge copy and design by whether they help this customer notice, understand, trust and act, not by taste.
-- Confidence: separate customer evidence, what you observed and what you infer. You are not the customer.
-- Quality of leads: do not recommend pressure or vagueness to get more enquiries.
+A site can work in every part and still leave the buyer unable to make progress. Attempt a relevant task using the actual pages before judging its support; the author's jobs list is not evidence of success.
+- Start where this visitor plausibly arrives. Work out whether they can understand the offering, assess fit, compare the factors that matter and inspect appropriate evidence without the reviewer supplying missing explanations.
+- Follow their questions into detail and across pages. Show where scope, mechanism, options, fit and exclusions resolve the decision or leave it unsupported. Check why this business merits choosing over the alternatives and whether attributable proof sits beside the claims it supports. A service heading and contact button do not establish useful depth.
+- Inspect how design attracts attention and helps or obstructs the task: relevant atmosphere, image quality and variety, information priority, comparison, visual explanation, reading density and mobile access. Is the offering inviting and concrete across the site, with useful close detail where needed? Diagnose weak or token imagery with visible evidence; neither image count nor a dislike of sparse or dense styling establishes the finding.
+- Continue to the appropriate next step, which can be further investigation, sharing with an approver or an honest decision not to proceed. Where contact is appropriate, check expectations and the real receiving path. Do not recommend pressure or withheld detail to increase enquiries.
+- Judge coverage against buying complexity and requested scope. More pages, longer copy and repeated job labels do not establish substance; a polished sample does not establish a complete site.
+- Keep the review economical by sampling relevant tasks and extending when risks differ, not by assuming every buyer follows one short conversion funnel.
+- Separate customer evidence, observed task support and inferred impact. Reviewer success is not a customer study, and neither an attractive site nor an adequate information journey proves increased sales.
 
 ## Inspect the actual experience
 - Guidance: for a substantial review read the relevant sections of [review guidance](references/review-guide.md), including entry and task selection when choosing a sample.
