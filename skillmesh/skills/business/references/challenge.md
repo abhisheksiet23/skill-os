@@ -32,6 +32,8 @@ Start with the assumption most able to change the verdict, trace the conclusion 
 **Check that evidence supports the precise claim: segment, buying situation, geography, time, price and outcome.**
 
 - Look for intent presented as payment, competitor presence as profitability, revenue as margin, fictional scenarios as forecasts and a differentiated canvas as proof of demand.
+- For customer-facing claims, distinguish what the product does, what it improves, the outcome it delivers, what future outcome it predicts and what it guarantees. A demonstrated mechanism alone supports none of the stronger claims. Improvement and outcome claims need evidence for that result in the stated setting; prediction needs validation against later outcomes, not just a retrospective association. A guarantee adds an obligation as well as an evidence burden and may remain inappropriate even with strong results.
+- Rewrite an unsupported proposed claim to the strongest wording its evidence permits, preserving scope and limits. Flag approved wording that outruns evidence rather than silently changing it. Qualification or a disclaimer does not repair a false central claim.
 
 Distinguish a demonstrated contradiction, an unsupported assumption, an execution risk and a mere preference, and say which is which where it matters.
 
@@ -40,8 +42,14 @@ Build a countercase, not a list of things that could go wrong.
 
 - Pair it with the best defence of the thesis and a fair reversal condition.
 - Do not accept optimistic intent while demanding perfect proof of risk, or reject observed sales because every future risk is unresolved.
+- Do not reject an unfamiliar category merely because customers lack its vocabulary or say they would not buy an abstract description. Verified costly workarounds may support the underlying problem even when the proposed solution fails. Test the concrete explanation against alternatives; novelty excuses neither weak evidence nor indefinite retesting.
 - Search for decisive counterexamples and other explanations.
 - For a critical claim, identify its evidence, the strongest competing explanation and an observation that would separate them.
+
+When expansion into another product, segment or category is proposed, test the gain against what it could weaken:
+- Does it clarify or confuse what buyers expect from the existing offer? What happens to delivery complexity, capacity, contribution and management attention? Separate genuinely additional demand from sales shifted out of the existing offer.
+- Compare the strongest case for expansion with protecting the current position. Use a bounded test where useful, keeping existing customer behavior, service quality and economics visible alongside the new offer's results. Set any guardrails in the current test, not a second approval process.
+- Shared customers, channels or delivery capabilities may make expansion attractive. Require neither a new brand nor rejection of the extension by default; observed gains can outweigh confusion or dilution risks.
 
 | Thesis and evidence | Strongest countercase | Fair deciding observation |
 | --- | --- | --- |

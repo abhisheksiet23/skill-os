@@ -106,6 +106,7 @@ Do these in your own words, only as far as this business needs.
 **Open each section with its answer in one bold line, then give short labelled lines, one idea each.**
 
 - Someone who reads only the opening and the bold lines should still understand the business and see where you could be wrong.
+- Each bold line states the section's deciding answer, not just its topic. Keep the deciding constraint, serious warning and next action visible in the opening or bold lines; supporting detail must not be needed to discover them.
 
 In plain headings:
 1. **My call**, the opening, about 100 words: the recommendation and deciding reason, what the evidence supports now, the gravest way to lose money or cause harm, the next step, and the assumption you most need them to correct.
@@ -115,12 +116,14 @@ In plain headings:
 5. **What to do now:** at most three actions and how to do them safely, with the one line or question needed to begin; the date, spending limit and pass, fail and unclear in a few lines; what not to do yet.
 6. **Not confirmed:** what matters and who can confirm it, later steps to come back about, and your questions, including the most they can afford to lose when unknown.
 
+In the risks section, lead with the condition that most changes the recommendation and the strongest countercase. Keep the remaining traps, alternatives and conditions in short labelled lines; supporting comparisons belong in the document. Keep every serious warning in chat beside the action it affects.
+
 Only evidence changes a mark, never the owner's wish or your confidence. No count or score of marks decides: one serious No or open blocking condition can outweigh every Yes.
 
 **Chat or document.** Chat holds what changes the owner's understanding or next action, and every warning about harm, law, contract or loss, beside what it touches.
 
 - The document holds full scripts and question lists, tally sheets, calculation tables and scenarios, comparisons, source notes, full test rules, the first software version, later stages' detail and the canvas.
-- Point to it in a line; do not repeat it.
+- The recommendation, deciding evidence, serious warnings and immediate actions intentionally appear in both chat and the document's section 1. Keep them consistent. Link to the document for supporting detail instead of repeating its full calculations, scripts, comparisons or evidence notes in chat.
 - Say each thing once, in everyday words, terms explained.
 - Prefer a few lines to a table; use one only for a real comparison.
 - An unknown is shown as unknown.
@@ -148,9 +151,9 @@ When an open question needs expertise beyond this skill, name the question, why 
 | For depth in | Read |
 | --- | --- |
 | Pricing, packages, a business model, forecasts, capacity or cash | [Money](references/money.md) |
-| Competitors, buyer behavior or market size | [Research](references/research.md) |
-| Designing a test or reading its results | [Testing demand](references/testing.md) |
-| Reviewing a supplied case or conflicting analyses | [Challenge](references/challenge.md) |
+| Competitors, buyer behavior, positioning or market size | [Research](references/research.md) |
+| Designing a test or reading its results, including comprehension and recall | [Testing demand](references/testing.md) |
+| Reviewing a supplied case, conflicting analyses or a proposed expansion | [Challenge](references/challenge.md) |
 | A missed question or a choice between next commitments | [Investigation lenses](references/investigation.md) |
 
 ## Before you answer
@@ -161,8 +164,8 @@ Reread as a sceptic.
 - Could the owner take any step, including the first, while its condition is open?
 - Does each stage end in something real, and do the numbers fit the shape or say they may not?
 - Did you argue against your own advice?
-- Can a newcomer say after one reading what the business is, what to do and when to stop?
-- Does the chat repeat the document?
+- Reading only the opening and bold lines, can a newcomer say what the business is, what the evidence supports, the deciding risk, what to do and when to stop?
+- Do chat and section 1 share a consistent summary, while full supporting detail stays in the document?
 
 This is your own check, not independent review.
 

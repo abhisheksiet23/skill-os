@@ -24,7 +24,7 @@ This work goes in section 2, the one home for tests, including tests of the outr
 - Start from the next decision and the assumption that could change it, not from the easiest experiment.
 - Owner knowledge and existing research frame the question; they do not by themselves establish customer behavior.
 - Separate desirability, feasibility, economics and distribution, and state the hypothesis in falsifiable form.
-- Identify the current workaround, how buyer differs from user, and the reachable sample. Without customer access, treat access as an assumption to address.
+- Identify the current workaround, the reachable sample, who can commit to purchase and whose use or benefit drives renewal. Where these are different actors, test their deciding behaviors separately: a buyer's payment does not establish user engagement, and user enthusiasm does not establish budget authority. Without customer access, treat access as an assumption to address.
 
 ## Fix the test before it runs
 Fix:
@@ -46,6 +46,10 @@ Fix:
 
 - Otherwise choose the cheapest credible evidence that could change the decision: usage, support or sales records, interviews about recent behavior, observation, offer tests, concierge delivery, prototype tests or payments.
 - Match the test to the uncertainty: visual preference cannot validate willingness to pay, and polite interest is not a sale.
+
+For a positioning question, test comprehension and recall separately from commitment. After realistic exposure, ask without suggested answers what the offer is, what it replaces and why someone would choose it. If recall over time matters, use a delay suited to the buying situation. Record spontaneous answers before prompted choices and avoid coaching buyers toward the intended benefit.
+
+- Compare the intended position with what eligible buyers actually understood and remembered, then inspect choice or commitment separately. Memorable wording can still describe an unwanted offer; weak brand recall need not outweigh observed profitable purchases. Add this test only when positioning uncertainty could change the decision.
 
 **Record the whole test before it runs.**
 

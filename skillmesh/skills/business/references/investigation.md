@@ -11,7 +11,7 @@
 | --- | --- |
 | Framing | Customer, problem, solution, differentiating insight and why now |
 | Falsification | What could cheaply defeat the idea: demand, substitutes, technical or regulatory limits, buyer ability, structural economics |
-| Opportunity anatomy | Who experiences, uses, pays and benefits; pain, frequency, current behavior and spend, switching friction |
+| Opportunity anatomy | Who experiences, uses, buys, pays, benefits, blocks and drives renewal; role conflicts, pain, frequency, current behavior and spend, switching friction |
 | Competition | Direct competitors, substitutes, self-service and doing nothing |
 | Market reality | Size and reach |
 | Assumptions | Which matter most and have least support: consequence if false and weakness of evidence, across desirability, feasibility, economics, distribution and execution |
