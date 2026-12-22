@@ -64,7 +64,7 @@ Update the authoritative record after important changes and before closeout or h
 Keep a compact workstream checkpoint: objective/boundary; candidate; accepted decisions or links; current proof and gaps; next action/dependency.
 
 - Use labeled facts or a short table, not a chronological tool diary.
-- Where the project keeps a `PLAN.md`, it is the position record: link it and its last report instead of restating item states, and let its status output decide what is done.
+- Where the project keeps a plan or to-do list, link it instead of restating it.
 - Reuse the current record and update only changed facts, preserving important rationale and unrelated workstreams.
 - Links carry supporting detail; a small correction needs no full record rewrite.
 
@@ -83,13 +83,13 @@ Re-read the destination before editing, limited to the section being changed, an
 When ongoing project control is adopted, map its authoritative outcome, current position, next milestone/path and forecast/cost sources.
 
 - Ordinary implementation that completes/invalidates a milestone or changes its driving blocker triggers a bounded update without waiting for a status request.
-- At resumption reconcile summary claims with current evidence, running the plan's check and resume first when a `PLAN.md` exists; preserve as-of limits and unknowns.
+- At resumption reconcile summary claims with current evidence; preserve as-of limits and unknowns.
 - Continuity maintenance does not invent estimates, acceptance or billing data, duplicate management calculations, or require a management exercise for every correction or context-only handoff.
 - The project's existing delegation and control responsibilities remain authoritative.
 
 ## Leave a usable checkpoint and an honest assessment
 
-At completion of a coherent project work period, explicit pause or handoff, update continuation context and fill a concise session assessment using [the assessment rubric](references/session-assessment.md).
+At completion of a coherent project work period, explicit pause or handoff, update continuation context. Where the project has adopted session assessments, also fill a concise one using [the assessment rubric](references/session-assessment.md).
 
 - This is an adopted project obligation, including sessions with no code changes; it is not a report for every conversational reply.
 - Reuse the project's mapped assessment record; when none is mapped and this task already has a work report, place the assessment there, keeping self-assessment scores out of the owner-facing current project view.

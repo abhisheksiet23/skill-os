@@ -151,13 +151,4 @@ Trace one representative action from template and handler through payload constr
 - Link detailed evidence rather than narrating every screenshot or repeating the service contract.
 - In projects adopting automatic context maintenance, preserve accepted interaction and API decisions, candidate-bound browser evidence and this workstream's next action in existing records.
 
-**Close the slice against the plan.** When this work is one slice of a larger objective, check the request against the slice goal first. If new input does not serve it, file it as a plan line and carry on: Backlog to build, RAIDD to know or decide. Only the owner replaces the goal. Under the opening put the plan's position:
-
-- Done and current, of the total.
-- What changed since the last report. Say plainly anything that went backward, such as an earlier "done" that is now stale.
-- Work this slice did that the plan does not cover.
-- What is left, what waits on others, and the next action.
-
-Where the project keeps a `PLAN.md` with a status script, set states from this slice's evidence and use the script's output. Otherwise write the same facts by hand. Done means the acceptance condition has current evidence against the real target. Owner acceptance stays the owner's.
-
 Recommend prototype, backend or QA expertise only for a concrete gap; the agent decides whether to use it.

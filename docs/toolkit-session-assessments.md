@@ -11,7 +11,7 @@ As of 2026-12-22. Source is at `e6ef0eb`. Behavior of the recent changes is larg
 | Website skills, buyer-led content and visuals (2026-12-19) | In source; static checks passed; no revised-skill output rendered | Matched single-page probes, using [cases](../evals/website-buyer-jobs.md) and [PLAN](../PLAN.md) |
 | Business positioning and skimmable advice (2026-12-19) | In source; checked only by the author's worked examples | Owner inspection of the skim sample is pending; the ignored files are not on this device |
 | `business` skill beside the six (2026-11-30) | Both kept by owner choice | Test on an unused idea against no skill, pass rule fixed first; repeated text in the six remains |
-| Project management default, one `PLAN.md` (2026-12-15) | Committed; testing stopped by the owner; three one-run tests showed no gain over the old skill | Learn from real use; the slice paragraph in the four app skills is pasted, not recompiled |
+| `project-manage` as the owner's PMP executive, two read-only scripts (2026-12-22) | Applied, replacing the lighter version; static checks pass; uncommitted. Draft was run; the merged source text was not | Use on a real project with an agreed baseline, then a second review against the record |
 | Design led with the owner, `app-prototype` (2026-12-11) | In source, since shortened; untried on a new screen | Use it on a real screen without steering; owner judges against a no-skill result |
 | Same method for `app-analyze` | Parked until real use supplies a case | None |
 | Hurried-reader rewrite of all skills (2026-12-08 to 12-11) | In source; lightly tested | Owner's answers to the four-handover reading test are unscored |
@@ -20,6 +20,8 @@ As of 2026-12-22. Source is at `e6ef0eb`. Behavior of the recent changes is larg
 
 ## Evidence limits
 
+- Whole-toolkit tests (2026-12-22, `skill-os-test/whole-test` and `whole-test2`): the plain agent passed 26 of 26 and 35 of 36. One Skill OS run on the second matched 35 of 36 and 6 of 6 to-dos at 3.1x tokens and 1.9x cost. One run per side; small fresh projects.
+- Oversight draft (2026-12-22, `skill-os-test/oversight-test`): a plain review found 9 or 10 of 10 planted problems; the draft found 10, and added a decision block, forecast date and updated RAIDD. A one-sentence PMP request came close. One run each, author-made case. On a real project the owner judged the report useful with gaps; the next version listed all unsaved work but ran 474 words against 400.
 - No general gain over no skill, or savings in tokens, time or cost, is shown.
 - Simplicity wording (2026-12-04): the clearest signal. Reasoning burden none / old / revised was 4.5 / 3.0 / 2.0 on SQL and 3.25 / 2.25 / 2.25 on .NET, flat on Angular; two runs per arm, one blind reviewer per stack.
 - `business`: beat no skill on one reused idea, one run each, one blind AI review, at about 4 times the cost.
@@ -55,6 +57,8 @@ As of 2026-12-22. Source is at `e6ef0eb`. Behavior of the recent changes is larg
 | Human visual appeal and contextual imagery | Owner, 2026-12-19: inspect established marketing websites and develop relevant contextual visuals, including appropriately licensed stock and proper credits. Compile into existing website skills. No image-count quota, asset purchase or measured commercial outcome is implied |
 
 The accepted permission model is unchanged. See [retained decisions](lessons-learned.md) and the [owning contract](../skillmesh/skills/app-backend/references/identity-and-authorization.md).
+| Keep nothing only in chat; drop the heavy plan format | Owner, 2026-12-22, after one exploratory comparison: same checks and recall as no skill, 3.1x tokens, one self-raised warning kept that the plain run lost |
+| `project-manage` acts as a PMP executive over scope, schedule, cost, resources, owner and AI time, with RAIDD | Owner, 2026-12-22; applied 2026-12-22. It may read a project's live site, never change it (approved with the replacement) |
 
 ## Open
 
