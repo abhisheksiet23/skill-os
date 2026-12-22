@@ -130,10 +130,10 @@ History keeps in full the owner's words and decisions, approved terms, every tes
 - A judgment, assumption or method differing from the owner's or another author's is a conflict in section 9, not written over them, shown in section 1 while unresolved.
   - Revising your own judgment is a change, recorded with why.
   - When evidence conflicts, compare segment, buying conditions, period and method.
-- An error is checked when you have recomputed it from recorded inputs or confirmed it against its cited source.
-  - Correct a checked calculation or factual error where it appears, mark it "Corrected" with the date, update what depends on it, and record old value, new value and basis in section 9.
-  - Until checked, keep the value, flag it and record a conflict.
-  - In content you do not maintain, correct only checked calculation or factual errors.
+- An error is confirmed when you have recomputed it from recorded inputs or checked it against its cited source.
+  - Correct a confirmed calculation or factual error where it appears, mark it "Corrected" with the date, update what depends on it, and record old value, new value and basis in section 9.
+  - Until confirmed, keep the value, flag it and record a conflict.
+  - In content you do not maintain, correct only confirmed calculation or factual errors.
 - Correction and rewriting never change owner statements, owner decisions, approved terms, pass marks or recorded results. Flag those and ask the owner.
 - Change pass marks only in section 2 and only before results. A changed hypothesis is a new test. Move the old test, with any result, unchanged to past tests.
 - Move a replaced item to the replaced list with the reason.

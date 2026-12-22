@@ -23,7 +23,7 @@ Determine whether the proposed business can deliver its offer, earn an adequate 
 ## Fit
 **This skill answers one narrow business question.**
 
-- When the request covers the whole business (whether to pursue an idea, the full plan, or several of customers, price, model and tests together), say first, in one line, that broad business expertise fits better and name what it would add.
+- When the request covers the whole business (whether to pursue an idea, the full plan, or several of customers, price, model and tests together), put one line above your answer's opening lines saying that broad business expertise fits better and what it would add.
 - Then give the narrow answer this skill can, labeled as narrow, unless the owner asks for the broader view instead.
 
 ## Establish the question

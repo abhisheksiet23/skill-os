@@ -20,4 +20,4 @@ Small guidelines that give the owner's applications a shared signature.
 
 ## Adding one
 
-One ID, one **When**, the rule, one **Check**, and a status with its source. IDs are not reused.
+One ID, one **When**, the rule, one **Check**, and a status. Record the source on the entry, or once for its section or file. IDs are not reused.

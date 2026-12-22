@@ -4,7 +4,7 @@ Current state only. Git history holds earlier workstream reports and test result
 
 ## Current position
 
-As of 2026-12-22. Latest skill change is `812d6c8`. Behavior of the recent changes is largely unproven.
+As of 2026-12-22. Latest skill change is the 2026-12-22 editorial fixes. Behavior of the recent changes is largely unproven. Nine editorial fixes from a review of `8c70b96..f245ba9` are committed; their behavior is untested; one lets `app-backend` use an API tool the owner has chosen instead of Hoppscotch.
 
 | Workstream | State | Next |
 | --- | --- | --- |
@@ -67,20 +67,20 @@ The accepted permission model is unchanged. See [retained decisions](lessons-lea
 3. Installed copies do not carry the AGENTS.md purchase rule. Adding it to the [portable project instructions](../skillmesh/skills/project-context/assets/project-instructions.md) is a proposal only.
 4. [Roadmap](opportunity-roadmap.md) items such as CR-02/03 remain proposals.
 5. Shared notifications (NFR-NOTIF-01/02) are first in the queue (owner, 2026-12-22). The [benchmark](notification-benchmark.md) is done from documentation only; its decisions await the owner, and no specification is written.
-6. House guidelines (renamed from standards, considered rather than enforced; owner, 2026-12-22): notifications is one of many small functionality, design and architecture rules meant to give the owner's applications a recognizable signature. A [draft folder](../guidelines/README.md) awaits owner review; no skill reads it. Proposed, not accepted: copy the relevant rules into each owning skill's references with a drift check (draft in `skill-os-test/wiring-draft`). Settle first: ARC-DATA-05 conflicts with "one source of truth" in `app-backend` and `app-qa`; reconciled wording applied 2026-12-22.
+6. House guidelines (renamed from standards, considered rather than enforced; owner, 2026-12-22): notifications is one of many small functionality, design and architecture rules meant to give the owner's applications a recognizable signature. A [draft folder](../guidelines/README.md) awaits owner review; no skill reads it. Proposed, not accepted: copy the relevant rules into each owning skill's references with a drift check (draft in `skill-os-test/wiring-draft`). Settle first: ARC-DATA-05 conflicts with "one source of truth" in `app-backend` and `app-qa`; reconciled wording applied 2026-12-22. One with/without screen probe (2026-12-22, `skill-os-test/guidelines-compare`, one run each): the guidelines added a notification history and a fuller waiting line; the plain run already handled the disabled-action reason and unconfirmed wording; the guided screen showed each upload message twice; about 20% more tokens. Sync gaps found by review are unfixed: `app-backend` readable-implementation and `app-frontend` wording on stored copies, names from other systems, DES-NOTIF-01 depending on a Proposed history rule. Owner, 2026-12-22: not yet on connecting the folder. The agent's recommendation, not accepted: connect only the notification and record-screen rules, add a rule against showing one message twice, fix the sync gaps, and leave stack choices in the skills.
 7. Test whether `app-analyze` benchmarks established web apps by default (owner, 2026-12-22). Source inspection found no such instruction in any app skill; no run yet.
 
 **Installation:** last recorded Codex install was 2026-12-12 from `ff61af4`, so later changes are not recorded as installed. The ignored `docs/installation-status.local.md` holds device status.
 
 **Next:** use the current version on one or two real projects, note corrections and real help, and change only what those notes point to (agent recommendation, not yet an owner decision). Commit or push only when asked.
 
-## Latest session assessment, 2026-12-22, evolution review and checkpoint trim, self-assessment
+## Latest session assessment, 2026-12-22, editorial review and guidelines comparison, self-assessment
 
 | Factor | Score | Reason |
 | --- | --- | --- |
-| Continuity | 2 | Recovered state from the checkpoint, git history and memory |
-| Decision fidelity | 2 | Pulled and trimmed as requested; accepted decisions kept; no commit |
-| Evidence freshness | 1 | Summarized recorded results; no test was rerun |
-| Retrieval economy | 1 | Read the whole 46k-character checkpoint in order to rewrite it |
-| Project/workstream separation | 2 | Only the toolkit checkpoint changed |
+| Continuity | 2 | Found the review boundary and the wiring draft from git history, memory and records |
+| Decision fidelity | 2 | Nine approved fixes applied; guidelines left unconnected; committed and pushed only when asked |
+| Evidence freshness | 2 | Library validation run on the committed files; both probe screens rendered and the upload flow exercised |
+| Retrieval economy | 1 | Read all 270k characters of added lines in one pass |
+| Project/workstream separation | 2 | Probe files stayed in `skill-os-test` |
 | Review independence | N/A | No independent review |

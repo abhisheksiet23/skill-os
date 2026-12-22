@@ -100,6 +100,6 @@ A hurried reader takes in about 100 words before stopping, so hold the opening t
 - Record as current product knowledge only behavior verified as shipped. Keep pending work, unsynced local state and past decisions separate.
 - Update user help only where needed. Do not invent a wiki or documentation tree.
 - Keep one authoritative release record. During execution capture evidence at its source and update only facts that change an operator decision; reconcile final state once at closeout, linking evidence instead of repeatedly rewriting the deployment narrative.
-- Projects with automatic context maintenance: refresh this release's checkpoint, verified live baseline and session assessment before handoff. The assessment is not release approval.
+- Projects with automatic context maintenance: refresh this release's checkpoint and verified live baseline before handoff, and its session assessment where the project has adopted one. The assessment is not release approval.
 - Finish with a usable artifact or recipe, and the exact thing still blocking the requested result, if any.
 - If missing proof or an open data decision needs QA, analysis or backend expertise, name the gap. Invoke no other skill and require no sequence.

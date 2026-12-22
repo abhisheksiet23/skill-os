@@ -47,8 +47,8 @@ Choose the next reversible commitment by both information value and downside.
 
 ## When a hypothesis fails
 - Test or idea: use evidence to tell a bad test from an invalidated idea. Did qualified buyers encounter the offer? Could the method detect the intended behavior?
-- No excuse: the possibility that another test would succeed does not excuse an unfavorable result.
-- Failed premise: changing several assumptions at once does not repair it.
+- Do not excuse an unfavorable result because another test might succeed.
+- Changing several assumptions at once does not repair a failed premise.
 - Reshaped premise: state it separately and keep only evidence that still applies.
 
 ## Choose the recommendation

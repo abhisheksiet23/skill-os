@@ -12,7 +12,7 @@
 - Make each read small enough to come back complete: separate calls for independent reads, and a narrower read when output is cut off or saved aside.
 - After a change, run the tests for the changed code and what uses it, including code that reads the data it writes. Run the full suite when: <the project's conditions>.
 - Run tests through <bounded test command>. It enforces a time limit, saves the full log and prints a summary. If there is none, set a limit you can wait for.
-- Do not spend further steps checking on a run. A run stopped at its limit is not complete, and a required check that did not complete has not passed.
+- Do not keep checking on a running test; let it finish or reach its limit. A run stopped at its limit is not complete, and a required check that did not complete has not passed.
 ```
 
 **A bounded test command is what makes the limit hold when an agent forgets the rule.**

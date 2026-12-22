@@ -5,16 +5,16 @@ Treat the repository-owned Hoppscotch collection as both a readable API referenc
 - Requests without meaningful assertions provide exploration, not a test suite.
 - Establish the collection with the first API increment.
 - On existing projects extend the agreed collection and retain useful automated tests rather than creating another competing suite.
-- Preserve explicit user/project tool choices; explain a material exception to the default rather than silently omitting coverage.
+- Hoppscotch is the default. Where the owner has chosen another API tool, use it and name it in the handoff. Everything below that is not specific to Hoppscotch still applies: a repository-owned collection with assertions, run from the command line and reported.
 
 ## Scope and existing assets
 
-Every HTTP-facing change (JSON/REST APIs, OIDC/OAuth/protocol endpoints, discovery documents, Razor/MVC pages and form posts, webhooks) owes a Hoppscotch collection, created with the first increment that adds or changes the endpoint.
+Every HTTP-facing change (JSON/REST APIs, OIDC/OAuth/protocol endpoints, discovery documents, Razor/MVC pages and form posts, webhooks) owes an API collection (Hoppscotch by default), created with the first increment that adds or changes the endpoint.
 
 - Pages and protocol flows count: cover what a plain HTTP client can exercise (discovery, redirects, anti-forgery/validation rejection, status and headers, token/error responses), and mark interactive steps (browser sign-in, consent) as manual with the procedure to follow.
 - Native tests (TestServer, WebApplicationFactory, unit/integration) are additional proof and never substitute for the collection, even when they are thorough.
 
-Extend an existing agreed collection rather than creating a competing one; if the project holds an existing Postman collection, extend it only when the owner has not asked to move to Hoppscotch, and state which.
+Extend an existing agreed collection rather than creating a competing one; if the project holds an existing Postman collection, extend it unless the owner has asked to move to Hoppscotch, and state which.
 
 - Document the selected runner, any gap and any execution left pending in the project's existing record.
 - Missing targets or credentials leave real execution pending, never the collection itself.
@@ -76,7 +76,7 @@ Observed with `@hoppscotch/cli` 0.31.4 (labelled alpha; re-verify on your versio
 - There is no cookie jar: read `Set-Cookie` from `pw.response.headers`, store it with `pw.env.set`, and send it as a `Cookie` header; scrape anti-forgery tokens from HTML the same way.
 - Install scripts (isolated-vm) may be skipped by newer npm; check that scripts still execute.
 
-Further lessons from running the MedCross Login collection:
+Further lessons from running a real login-application collection:
 
 - An `application/x-www-form-urlencoded` body is stored as `key: value` lines, not `a=b&c=d`. A malformed body silently sends the wrong request, so a rejection assertion can pass for the wrong reason. Pair every rejection check with a positive control that proves the same cookies/token are accepted.
 - Repeated `Set-Cookie` headers arrive as one comma-joined value, so extract cookies by name with a regex.

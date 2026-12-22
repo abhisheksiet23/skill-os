@@ -83,7 +83,7 @@ Run applicable checks rather than predict their results.
   - If there are none, limit it to five minutes unless the task or project allows longer.
   - If it is expected to exceed the available time, do not start it in this session.
   - If it reaches its limit, do not keep retrying with longer limits here.
-- Do not spend further steps checking on a run. A run stopped at its limit has not run to completion: report it that way.
+- Do not keep checking on a running test; let it finish or reach its limit. A run stopped at its limit has not run to completion: report it that way.
 - A required test run is still required. Run it somewhere that gives it enough time, within the task's authorization. Until it passes, report it as incomplete or not run, never as passed, and give the command.
 - A zero exit code does not show that the intended tests ran; confirm it from the summary or log.
 
@@ -140,7 +140,7 @@ Inspect the actual package, affected components and operator steps.
 - How to arrange it is your judgment, and a small check needs far fewer.
 - When everything will not fit, shorten a finding or warning rather than move it down or leave it out.
 
-Put under a **Details** heading, or in a linked file. Use lists or short tables and keep prose for cause and effect. Put the tested version, environment and rerun steps last, under a heading that says they are for reruns and later sessions.
+Put the rest under a **Details** heading, or in a linked file. Use lists or short tables and keep prose for cause and effect. Put the tested version, environment and rerun steps last, under a heading that says they are for reruns and later sessions.
 
 - Location, state and reproducer for each finding, with prose where causality needs it.
 - Defects, unresolved decisions and optional improvements, kept distinct.
