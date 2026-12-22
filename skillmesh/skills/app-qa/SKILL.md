@@ -104,7 +104,7 @@ For material code, trace a representative user or API workflow through rules, mu
 - Check business names, discoverable contracts and structured values, and coherent responsibilities. Inspect templates as well as logic for dense expressions, hidden conventions and unrelated state.
 - Inspect final source spacing explicitly: blank lines between logical blocks, cohesive groups together, expanded guards, branches, calls and properties, visible try/catch/finally and readable template nesting and sections.
 - Flag concrete walls of code even when behavior is correct, without imposing line quotas or reviewing generated or minified assets.
-- Look for complexity the requirements do not need: values kept in step that could be derived, more than one source of truth, options or branches nothing supports, wrappers that add no meaning, and the same work done in several places.
+- Look for complexity the requirements do not need: values kept in step that could be derived, more than one source of truth, options or branches nothing supports, wrappers that add no meaning, and the same work done in several places. A copy that a requirement or adopted guideline asks for is not a finding; a copy with no owner or no update path is.
   - Read the whole affected workflow; small additions that each look fine can add up.
   - Line count, formatting and passing tests do not prove simplicity.
 - Preserve authorization, concurrency, transactions and retry guarantees when simplifying, and name the necessary complexity that should stay.

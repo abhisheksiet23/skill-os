@@ -66,6 +66,9 @@ The accepted permission model is unchanged. See [retained decisions](lessons-lea
 2. Website: whether website-brief earns its place is unsettled. Do not remove it without a test. It has no fix-or-rebuild guidance yet.
 3. Installed copies do not carry the AGENTS.md purchase rule. Adding it to the [portable project instructions](../skillmesh/skills/project-context/assets/project-instructions.md) is a proposal only.
 4. [Roadmap](opportunity-roadmap.md) items such as CR-02/03 remain proposals.
+5. Shared notifications (NFR-NOTIF-01/02) are first in the queue (owner, 2026-12-22). The [benchmark](notification-benchmark.md) is done from documentation only; its decisions await the owner, and no specification is written.
+6. House guidelines (renamed from standards, considered rather than enforced; owner, 2026-12-22): notifications is one of many small functionality, design and architecture rules meant to give the owner's applications a recognizable signature. A [draft folder](../guidelines/README.md) awaits owner review; no skill reads it. Proposed, not accepted: copy the relevant rules into each owning skill's references with a drift check (draft in `skill-os-test/wiring-draft`). Settle first: ARC-DATA-05 conflicts with "one source of truth" in `app-backend` and `app-qa`; reconciled wording applied 2026-12-22.
+7. Test whether `app-analyze` benchmarks established web apps by default (owner, 2026-12-22). Source inspection found no such instruction in any app skill; no run yet.
 
 **Installation:** last recorded Codex install was 2026-12-12 from `ff61af4`, so later changes are not recorded as installed. The ignored `docs/installation-status.local.md` holds device status.
 

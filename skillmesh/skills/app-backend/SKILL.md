@@ -17,7 +17,7 @@ Start with the most direct solution that meets the actual requirement: plain sta
 - Each added file, script part, layer, abstraction, option, table, tool or safety mechanism needs a present reason: a stated requirement, a failure this code can actually cause or meet, or an established project convention. "It might be needed later" and "a larger system would have it" are not reasons.
 - Take safeguards from what the code does. Code that only reads needs no write recovery; a local fix needs no release package.
 - Never simplify away required authorization, data integrity, transaction, idempotency or failure guarantees.
-- Keep one source of truth for each fact. Compute values that can be derived, such as totals, counts and statuses, instead of storing and updating them separately.
+- Give each fact one place that owns it. Compute values that can be derived, such as totals, counts and statuses, instead of storing them. A stored copy is right where a requirement or adopted guideline asks for it, such as a name kept beside its ID: the owning record stays the authority, and the write that changes it updates the copies, except where a record must keep what was true at the time.
 - Separate a case only when the requirement treats it differently. Naming a state in the requirements does not mean it needs its own stored field, type or branch.
 - Reuse alone does not justify a new abstraction; keep one only if it reduces what a reader must know to follow the workflow. Guard against failures the code can meet, not unsupported hypothetical input.
 - Simple means needing less reasoning to understand and safely change, not shortest. Line count, formatting and passing tests are signals, not proof. Do not compress logic to save lines or files.
@@ -162,7 +162,7 @@ Report the actual target, candidate and results, or the exact unavailable runner
 
 Before handoff, read the whole affected workflow in execution order, not only each change on its own, and simplify it:
 
-- What can be removed because it is unused, derived or duplicated?
+- What can be removed because it is unused, derived or duplicated? Keep copies that a requirement or adopted guideline asks for.
 - Which distinctions are real requirements, and which exist only because of how it was built?
 - Does each abstraction reduce what a reader must know to follow the workflow?
 - Can repeated work have one owner without weakening correctness or recovery?
