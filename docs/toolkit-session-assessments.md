@@ -4,14 +4,14 @@ Current state only. Git history holds earlier workstream reports and test result
 
 ## Current position
 
-As of 2026-12-22. Source is at `e6ef0eb`. Behavior of the recent changes is largely unproven.
+As of 2026-12-22. Latest skill change is `812d6c8`. Behavior of the recent changes is largely unproven.
 
 | Workstream | State | Next |
 | --- | --- | --- |
 | Website skills, buyer-led content and visuals (2026-12-19) | In source; static checks passed; no revised-skill output rendered | Matched single-page probes, using [cases](../evals/website-buyer-jobs.md) and [PLAN](../PLAN.md) |
 | Business positioning and skimmable advice (2026-12-19) | In source; checked only by the author's worked examples | Owner inspection of the skim sample is pending; the ignored files are not on this device |
 | `business` skill beside the six (2026-11-30) | Both kept by owner choice | Test on an unused idea against no skill, pass rule fixed first; repeated text in the six remains |
-| `project-manage` as the owner's PMP executive, two read-only scripts (2026-12-22) | Applied, replacing the lighter version; static checks pass; uncommitted. Draft was run; the merged source text was not | Use on a real project with an agreed baseline, then a second review against the record |
+| `project-manage` as the owner's PMP executive, two read-only scripts (2026-12-22) | Applied, replacing the lighter version; static checks pass; committed in 812d6c8. Draft was run; the merged source text was not | Use on a real project with an agreed baseline, then a second review against the record |
 | Design led with the owner, `app-prototype` (2026-12-11) | In source, since shortened; untried on a new screen | Use it on a real screen without steering; owner judges against a no-skill result |
 | Same method for `app-analyze` | Parked until real use supplies a case | None |
 | Hurried-reader rewrite of all skills (2026-12-08 to 12-11) | In source; lightly tested | Owner's answers to the four-handover reading test are unscored |
