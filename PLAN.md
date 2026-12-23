@@ -1,5 +1,7 @@
 # Website skills: buyer-led content and design
 
+> Old plan for the website workstream (2026-12-19), not the plan for this whole repository. Current state is in the [checkpoint](docs/toolkit-session-assessments.md).
+
 ## Charter
 
 Outcome: website skills help a buyer investigate and choose an offering through substantive content and purposeful design.

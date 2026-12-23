@@ -4,7 +4,7 @@ Current state only. Git history holds earlier workstream reports and test result
 
 ## Current position
 
-As of 2026-12-22. Latest skill change is the 2026-12-22 editorial fixes. Behavior of the recent changes is largely unproven. Nine editorial fixes from a review of `8c70b96..f245ba9` are committed; their behavior is untested; one lets `app-backend` use an API tool the owner has chosen instead of Hoppscotch.
+As of 2026-12-23. Latest skill change is a 2026-12-23 whole-library wording and consistency fix (`app-backend`, `business`, `app-analyze`), committed and untested. Behavior of the recent changes is largely unproven. Nine editorial fixes from a review of `8c70b96..f245ba9` are committed; their behavior is untested; one lets `app-backend` use an API tool the owner has chosen instead of Hoppscotch.
 
 | Workstream | State | Next |
 | --- | --- | --- |
@@ -55,10 +55,10 @@ As of 2026-12-22. Latest skill change is the 2026-12-22 editorial fixes. Behavio
 | Working rules | `main` only; experiments in the sibling `skill-os-test` folder; show planned skill wording before editing; commit or push only when asked |
 | Buyer-led website content and design | Owner, 2026-12-19: use adequate business findings on buyer jobs to derive actual content, structure, visuals and interaction. Keep research and coordination economical without thinning the useful public website. Source changes authorized; improved behavior and appearance remain unverified |
 | Human visual appeal and contextual imagery | Owner, 2026-12-19: inspect established marketing websites and develop relevant contextual visuals, including appropriately licensed stock and proper credits. Compile into existing website skills. No image-count quota, asset purchase or measured commercial outcome is implied |
-
-The accepted permission model is unchanged. See [retained decisions](lessons-learned.md) and the [owning contract](../skillmesh/skills/app-backend/references/identity-and-authorization.md).
 | Keep nothing only in chat; drop the heavy plan format | Owner, 2026-12-22, after one exploratory comparison: same checks and recall as no skill, 3.1x tokens, one self-raised warning kept that the plain run lost |
 | `project-manage` acts as a PMP executive over scope, schedule, cost, resources, owner and AI time, with RAIDD | Owner, 2026-12-22; applied 2026-12-22. It may read a project's live site, never change it (approved with the replacement) |
+
+The accepted permission model is unchanged. See [retained decisions](lessons-learned.md) and the [owning contract](../skillmesh/skills/app-backend/references/identity-and-authorization.md).
 
 ## Open
 
@@ -67,20 +67,21 @@ The accepted permission model is unchanged. See [retained decisions](lessons-lea
 3. Installed copies do not carry the AGENTS.md purchase rule. Adding it to the [portable project instructions](../skillmesh/skills/project-context/assets/project-instructions.md) is a proposal only.
 4. [Roadmap](opportunity-roadmap.md) items such as CR-02/03 remain proposals.
 5. Shared notifications (NFR-NOTIF-01/02) are first in the queue (owner, 2026-12-22). The [benchmark](notification-benchmark.md) is done from documentation only. Owner decided its open points on 2026-12-23, recorded as accepted in [functionality guidelines](../guidelines/functionality.md#notifications). A [draft specification](notification-specification.md) was written the same day; the owner accepted its unread rule (D-1); defaults D-2 to D-6 were accepted the same day. Next: owner reads the full text, or it is used on a first application.
-6. House guidelines (renamed from standards, considered rather than enforced; owner, 2026-12-22): notifications is one of many small functionality, design and architecture rules meant to give the owner's applications a recognizable signature. A [draft folder](../guidelines/README.md) awaits owner review; no skill reads it. Proposed, not accepted: copy the relevant rules into each owning skill's references with a drift check (draft in `skill-os-test/wiring-draft`). Settle first: ARC-DATA-05 conflicts with "one source of truth" in `app-backend` and `app-qa`; reconciled wording applied 2026-12-22. One with/without screen probe (2026-12-22, `skill-os-test/guidelines-compare`, one run each): the guidelines added a notification history and a fuller waiting line; the plain run already handled the disabled-action reason and unconfirmed wording; the guided screen showed each upload message twice; about 20% more tokens. Sync gaps found by review are unfixed: `app-backend` readable-implementation and `app-frontend` wording on stored copies, names from other systems. Owner, 2026-12-22: not yet on connecting the folder. The agent's recommendation, not accepted: connect only the notification and record-screen rules, add a rule against showing one message twice, fix the sync gaps, and leave stack choices in the skills.
+6. House guidelines (renamed from standards, considered rather than enforced; owner, 2026-12-22): notifications is one of many small functionality, design and architecture rules meant to give the owner's applications a recognizable signature. A [draft folder](../guidelines/README.md) awaits owner review; no skill reads it. Proposed, not accepted: copy the relevant rules into each owning skill's references with a drift check (draft in `skill-os-test/wiring-draft`). Settle first: ARC-DATA-05 conflicts with "one source of truth" in `app-backend` and `app-qa`; reconciled wording applied 2026-12-22. One with/without screen probe (2026-12-22, `skill-os-test/guidelines-compare`, one run each): the guidelines added a notification history and a fuller waiting line; the plain run already handled the disabled-action reason and unconfirmed wording; the guided screen showed each upload message twice; about 20% more tokens. Sync gaps found by review are unfixed: `app-backend` readable-implementation and `app-frontend` wording on stored copies, names from other systems. Owner, 2026-12-22: not yet on connecting the folder. The agent's recommendation, not accepted: connect only the notification and record-screen rules, fix the sync gaps, and leave stack choices in the skills. Showing one message twice is now covered by the accepted FUN-NOTIF-10.
 7. Test whether `app-analyze` benchmarks established web apps by default (owner, 2026-12-22). Source inspection found no such instruction in any app skill; no run yet.
+8. Whole-library review (2026-12-23): left unchanged after a counter-argument, to revisit only on observed trouble: the two `business.md` layouts, borrowed headings in three `business` guides, mixed British and American spelling, and two drafting traces in `naming-architect`. `PLAN.md` is kept with a note.
 
 **Installation:** last recorded Codex install was 2026-12-12 from `ff61af4`, so later changes are not recorded as installed. The ignored `docs/installation-status.local.md` holds device status.
 
 **Next:** use the current version on one or two real projects, note corrections and real help, and change only what those notes point to (agent recommendation, not yet an owner decision). Commit or push only when asked.
 
-## Latest session assessment, 2026-12-22, editorial review and guidelines comparison, self-assessment
+## Latest session assessment, 2026-12-23, notification specification and whole-library review, self-assessment
 
 | Factor | Score | Reason |
 | --- | --- | --- |
-| Continuity | 2 | Found the review boundary and the wiring draft from git history, memory and records |
-| Decision fidelity | 2 | Nine approved fixes applied; guidelines left unconnected; committed and pushed only when asked |
-| Evidence freshness | 2 | Library validation run on the committed files; both probe screens rendered and the upload flow exercised |
-| Retrieval economy | 1 | Read all 270k characters of added lines in one pass |
-| Project/workstream separation | 2 | Probe files stayed in `skill-os-test` |
+| Continuity | 2 | Resumed the notification work and its open decisions from the records |
+| Decision fidelity | 2 | Owner answers recorded as accepted; committed and pushed only when asked; guidelines left unconnected |
+| Evidence freshness | 2 | Library validation run; the disputed `app-backend` finding reread before fixing |
+| Retrieval economy | 1 | Read every skill and reference file for the whole-library review |
+| Project/workstream separation | 2 | Only reusable skills and toolkit records changed |
 | Review independence | N/A | No independent review |

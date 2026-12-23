@@ -38,6 +38,7 @@ skill-os/
     skills/<name>/references/  Optional detail local to the owning skill
   SKILLS.md                   Human-readable inventory
   docs/                       Current policy, provenance and migration
+  guidelines/                 Draft house guidelines for review; no skill reads them
   evals/                      Scenarios, fixtures and evaluation guidance
   scripts/                    Validation and migration, not agent routing
 ```

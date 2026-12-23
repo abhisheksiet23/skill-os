@@ -48,7 +48,7 @@ Do these in your own words, only as far as this business needs.
 2. **Find what could end it, and test the numbers.** Look for the cost, rule, dependency or competitor that could make this unworkable, and say when it may not apply.
    - Show what one sale or unit brings, how the money is actually collected, what it costs to deliver and run, and what it leaves, with unknowns left unknown.
    - Count as a cost only what is spent or lost; show money that is tied up or guaranteed separately.
-   - Then ask whether this market, route, channel and owner can supply the volume the shape needs, in a rate they can picture.
+   - Then ask whether this market, route, channel and owner can supply the volume the shape needs, at a rate they can picture.
    - If not, or unknown, say so beside the recommendation.
    - Do not build on an income that is unlawful or uncollectable, or on a target you made up.
 3. **Give a path to something real.** Show the first real business and the stages to it.
@@ -56,7 +56,7 @@ Do these in your own words, only as far as this business needs.
    - Prove that people pay before the expensive build, unless building is the cheapest honest way to find out, and then say why.
    - Take first what could most cheaply change the decision, never running ahead of a condition above; reassess after each finding.
    - Offer a safer or cheaper route to the same learning, and say what it can no longer show.
-4. **Say the traps outright.** Name what looks attractive from far and what lies behind it, including wording or an assumption of the owner's that would mislead them or others.
+4. **Say the traps outright.** Name what looks attractive from a distance and what lies behind it, including wording or an assumption of the owner's that would mislead them or others.
    - Look at how comparable businesses struggled, where evidence exists.
    - For each deciding pitfall: how and when it bites, the early sign, what to do, and whether it rests on evidence or your reasoning.
    - Cut any that fits every business.
@@ -145,7 +145,7 @@ When an open question needs expertise beyond this skill, name the question, why 
 ## Deeper guides
 **Read a guide when the owner asks for that work or the decision turns on getting it right in depth.**
 
-- Each ends with what must be visible when you use it: check that before answering.
+- Every guide except Investigation lenses ends with what must be visible when you use it: check that before answering.
 - Where you have not read a guide or cannot meet its list, do not present your look as that depth.
 
 | For depth in | Read |

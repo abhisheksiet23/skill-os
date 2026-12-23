@@ -131,7 +131,7 @@ Match proof to the work. Prove coherent increments before expanding unverified w
 - **Application behavior:** test business invariants and API/data boundaries with meaningful unit/integration checks.
   - Run affected checks in the selected API suite against the authorized development/test API, plus the agreed regression set, before handoff.
   - For any HTTP surface change, handoff names the collection path and what was added or updated.
-  - If none exists, it has no assertions, or it was never run with its command-line runner (the Hoppscotch CLI by default) against the local/test target (or its pending execution is not reported with the exact blocker), the work is not complete.
+  - If none exists, it has no assertions, or it was never run with its command-line runner (the Hoppscotch CLI by default) against the local/test target, the work is not complete. When something blocks the run, report the exact blocker and the pending execution.
   - An API suite does not prove every concurrency, transaction or external-system guarantee, and proof from native tests or another runner never replaces the collection deliverable.
 - **Consumers:** when a consumer is in scope, exercise the real agreed boundary; separately passing frontend mocks and backend tests do not prove agreement. API-only work does not require frontend changes.
 - **Defects:** establish the reproduction, isolate the cause, correct it and rerun the original case and affected regressions.

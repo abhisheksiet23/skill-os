@@ -1,12 +1,12 @@
 # Opportunity roadmap
 
-As of 2026-11-23. This is the live backlog for Skill OS. See [product improvement use cases](product-improvement-use-cases.md) for standing behavior, authority and evidence gaps, [lessons learned](lessons-learned.md) for retained decisions and conclusions, and [environmental factors](environmental-factors.md) for conditions that affect execution and proof. Keep tooling work in the [tooling roadmap](tooling-roadmap.md) and application evidence in its owning project. Each proposed increment requires applicable task authorization.
+As of 2026-12-23. This is the live backlog for Skill OS. See [product improvement use cases](product-improvement-use-cases.md) for standing behavior, authority and evidence gaps, [lessons learned](lessons-learned.md) for retained decisions and conclusions, and [environmental factors](environmental-factors.md) for conditions that affect execution and proof. Keep tooling work in the [tooling roadmap](tooling-roadmap.md) and application evidence in its owning project. Each proposed increment requires applicable task authorization.
 
 ## Accepted shared web app requirements
 
-These are separate mandatory nonfunctional requirements for all owner-managed web apps. The shared specification is pending.
+These are separate mandatory nonfunctional requirements for all owner-managed web apps. The shared specification is drafted and awaits owner review.
 
-**First in the queue** (owner, 2026-12-22), ahead of CR-02/03. Benchmark standard web apps before specifying: see the [benchmark](notification-benchmark.md), whose proposed decisions await the owner.
+**First in the queue** (owner, 2026-12-22), ahead of CR-02/03. Benchmark standard web apps before specifying: see the [benchmark](notification-benchmark.md). The owner decided its open points on 2026-12-23.
 
 | ID | Requirement |
 | --- | --- |
