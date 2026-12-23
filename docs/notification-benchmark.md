@@ -36,6 +36,8 @@ As of 2026-12-22. Input to the shared notification specification, requested by t
 
 ## Decisions the specification needs
 
+The owner decided these on 2026-12-23; the accepted rules are in [functionality guidelines](../guidelines/functionality.md#notifications). They differ from the proposal in one place: each app decides what may use the very brief display.
+
 Proposals are the agent's, drawn from the findings above.
 
 | Decision | Proposal |

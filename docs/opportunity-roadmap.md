@@ -15,6 +15,8 @@ These are separate mandatory nonfunctional requirements for all owner-managed we
 
 **Provenance.** Abhishek's direction in the MedCross Login BA clarification chat, relayed to Skill OS. If local sign-out completes and cross-app revocation remains unconfirmed, the uncertainty can go directly to history. The message must avoid claiming that cross-app sign-out succeeded.
 
+**Decisions (owner, 2026-12-23).** See the accepted rules in [functionality guidelines](../guidelines/functionality.md#notifications). A [draft specification](notification-specification.md) awaits owner review.
+
 **Scope.** Specify this capability separately through Skill OS. Notification history is outside the current MedCross Login slice. The current authorization covers recording these requirements. Platform implementation, deployment and application retrofits require separate authorization.
 
 ## Recommended next source increment

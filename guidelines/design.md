@@ -8,9 +8,9 @@ Draft. Status meanings are in the [README](README.md).
 
 | ID | Guideline | Check | Status |
 | --- | --- | --- | --- |
-| DES-NOTIF-01 | A very brief message stays about 5 seconds and pauses while hovered or focused | Time it; hover and focus it | Proposed |
+| DES-NOTIF-01 | A very brief message stays about 5 seconds and pauses while hovered or focused | Time it; hover and focus it | Accepted (owner, 2026-12-23) |
 | DES-NOTIF-02 | On-screen messages are announced to assistive technology without taking focus | Run a screen reader | Proposed (WCAG 4.1.3 already requires this) |
-| DES-NOTIF-03 | History opens from one consistent place with an unread count, newest first, unread visibly marked | Inspect the rendered history | Proposed |
+| DES-NOTIF-03 | History opens from one consistent place with an unread count, newest first, unread visibly marked | Inspect the rendered history | Accepted (owner, 2026-12-23) |
 
 Placement, stacking and mobile behavior are undecided. The benchmark did not view any application.
 
