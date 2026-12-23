@@ -16,6 +16,7 @@ As of 2026-12-23. Latest skill change is a 2026-12-23 whole-library wording and 
 | Same method for `app-analyze` | Parked until real use supplies a case | None |
 | Hurried-reader rewrite of all skills (2026-12-08 to 12-11) | In source; lightly tested | Owner's answers to the four-handover reading test are unscored |
 | Execution economy rules (2026-12-12) | In source; author walkthroughs only | Observe in the next application delivery |
+| [AI dev-ops policy](ai-devops-policy.md) (2026-12-23) | One-branch model chosen; only the git permission lines are applied (global instruction files); the rest is an unaccepted draft | Observe whether commit and push prompts drop in new sessions |
 | `code-navigation`, `app-qa`, `app-frontend` recompile (2026-12-01) | Small runs showed no clear gain | Test on unused tasks; decide on a full-suite rule for `app-frontend` |
 
 ## Evidence limits
@@ -29,6 +30,7 @@ As of 2026-12-23. Latest skill change is a 2026-12-23 whole-library wording and 
 - App QA: one synthetic comparison, parity on readiness and detection.
 - Craft references (2026-12-07 and 12-12): neither proved useful; both are gone.
 - Business tests: no-skill baselines were near the maximum, so fix the test before more runs.
+- Handoff tests (2026-12-23, `skill-os-test/coherence/handoff-test`): today's skills found and used an earlier skill's output, unprompted, in 5 of 5 small projects and 5 of 5 cluttered ones with an outdated opposite (84 to 87 files), about 720k tokens. One Sonnet run each, made-up projects, templated filler that some runs searched past; skill selection not tested.
 - Static validation and unit tests establish packaging only.
 - Earlier sibling `skill-os-test` evidence folders are mostly gone; treat references to them as historical.
 
@@ -55,6 +57,9 @@ As of 2026-12-23. Latest skill change is a 2026-12-23 whole-library wording and 
 | Working rules | `main` only; experiments in the sibling `skill-os-test` folder; show planned skill wording before editing; commit or push only when asked |
 | Buyer-led website content and design | Owner, 2026-12-19: use adequate business findings on buyer jobs to derive actual content, structure, visuals and interaction. Keep research and coordination economical without thinning the useful public website. Source changes authorized; improved behavior and appearance remain unverified |
 | Human visual appeal and contextual imagery | Owner, 2026-12-19: inspect established marketing websites and develop relevant contextual visuals, including appropriately licensed stock and proper credits. Compile into existing website skills. No image-count quota, asset purchase or measured commercial outcome is implied |
+| AI dev-ops policy uses one `main` branch with tags per platform, not a branch per platform | Owner, 2026-12-23, after the case against the draft |
+| Standing git permission in global Claude Code and Codex instructions | Owner, 2026-12-23. Stricter project rules win; this repository still commits and pushes only when asked |
+| Do not consider XRM while building Skill OS | Owner, 2026-12-23. XRM only when asked as its own job |
 | Keep nothing only in chat; drop the heavy plan format | Owner, 2026-12-22, after one exploratory comparison: same checks and recall as no skill, 3.1x tokens, one self-raised warning kept that the plain run lost |
 | `project-manage` acts as a PMP executive over scope, schedule, cost, resources, owner and AI time, with RAIDD | Owner, 2026-12-22; applied 2026-12-22. It may read a project's live site, never change it (approved with the replacement) |
 
@@ -70,18 +75,19 @@ The accepted permission model is unchanged. See [retained decisions](lessons-lea
 6. House guidelines (renamed from standards, considered rather than enforced; owner, 2026-12-22): notifications is one of many small functionality, design and architecture rules meant to give the owner's applications a recognizable signature. A [draft folder](../guidelines/README.md) awaits owner review; no skill reads it. Proposed, not accepted: copy the relevant rules into each owning skill's references with a drift check (draft in `skill-os-test/wiring-draft`). Settle first: ARC-DATA-05 conflicts with "one source of truth" in `app-backend` and `app-qa`; reconciled wording applied 2026-12-22. One with/without screen probe (2026-12-22, `skill-os-test/guidelines-compare`, one run each): the guidelines added a notification history and a fuller waiting line; the plain run already handled the disabled-action reason and unconfirmed wording; the guided screen showed each upload message twice; about 20% more tokens. Sync gaps found by review are unfixed: `app-backend` readable-implementation and `app-frontend` wording on stored copies, names from other systems. Owner, 2026-12-22: not yet on connecting the folder. The agent's recommendation, not accepted: connect only the notification and record-screen rules, fix the sync gaps, and leave stack choices in the skills. Showing one message twice is now covered by the accepted FUN-NOTIF-10.
 7. Test whether `app-analyze` benchmarks established web apps by default (owner, 2026-12-22). Source inspection found no such instruction in any app skill; no run yet.
 8. Whole-library review (2026-12-23): left unchanged after a counter-argument, to revisit only on observed trouble: the two `business.md` layouts, borrowed headings in three `business` guides, mixed British and American spelling, and two drafting traces in `naming-architect`. `PLAN.md` is kept with a note.
+9. Skills handing work to each other (owner raised 2026-12-23): "takes and leaves" wording for five suspected breaks was drafted and **dropped by the owner** after both handoff tests passed. The draft map is in `skill-os-test/coherence/skill-handoff-map.md`; its "Missing" rows came from reading skill text and did not fail in use. Revisit on a missed handoff in a real project. Not tested: whether the right skill is selected, or whether the next step is offered without asking.
 
 **Installation:** last recorded Codex install was 2026-12-12 from `ff61af4`, so later changes are not recorded as installed. The ignored `docs/installation-status.local.md` holds device status.
 
 **Next:** use the current version on one or two real projects, note corrections and real help, and change only what those notes point to (agent recommendation, not yet an owner decision). Commit or push only when asked.
 
-## Latest session assessment, 2026-12-23, notification specification and whole-library review, self-assessment
+## Latest session assessment, 2026-12-23, improvement review and AI dev-ops policy, self-assessment
 
 | Factor | Score | Reason |
 | --- | --- | --- |
-| Continuity | 2 | Resumed the notification work and its open decisions from the records |
-| Decision fidelity | 2 | Owner answers recorded as accepted; committed and pushed only when asked; guidelines left unconnected |
-| Evidence freshness | 2 | Library validation run; the disputed `app-backend` finding reread before fixing |
-| Retrieval economy | 1 | Read every skill and reference file for the whole-library review |
-| Project/workstream separation | 2 | Only reusable skills and toolkit records changed |
+| Continuity | 2 | Started from the recorded test results and owner decisions |
+| Decision fidelity | 1 | Owner choices recorded and global lines added only on request; one policy rewrite dropped run rules until a later check |
+| Evidence freshness | 1 | Part of the policy research rests on search summaries; the new permission lines are untested |
+| Retrieval economy | 1 | Several full rewrites of the policy draft |
+| Project/workstream separation | 1 | XRM messages and scripts informed Skill OS work until the owner ruled that out |
 | Review independence | N/A | No independent review |
