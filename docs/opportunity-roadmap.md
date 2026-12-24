@@ -67,7 +67,16 @@ The owner prioritizes selective model mix alongside retrieval and rework improve
 - The edit saved about 40% because output moved to the cheaper model. The lookup saved nothing: the lead re-read the sources to check the worker.
 - The two misses alone came from one run that swapped the contents of two files.
 - Limits: small synthetic tasks, both too easy to show whether Haiku is weaker; fresh sessions, so long-session effect is untested; delegation was instructed. Allowance impact is unknown.
-- Provisional reading: delegate output-heavy settled edits; keep lookups that the lead will recheck.
+- Harder rerun, same day and setup (`hard.py`): 90-service lookup with inherited settings; edit with rules spread across files, 65 points.
+
+| Harder task, three runs each | Alone | With Haiku worker | Correct, alone / worker |
+| --- | --- | --- | --- |
+| Lookup | $0.160, 41 s | $0.145, 169 s | 270/270 / 270/270 |
+| Edit | $0.475, 130 s | $0.196, 192 s | 195/195 / 195/195 |
+
+- The saving grew with size: edit about 40% to 59%, lookup none to about 10%.
+- Haiku's final results were full marks, with one miss: a wrong category in one edit run, which the lead found and fixed. Synthetic rules that are fully written down still do not test judgment.
+- Provisional reading: delegate large settled edits where the lead can check by search; a lookup gains little and takes several times as long.
 
 **Next observation.** Use a useful bounded task to compare direct execution and an authorized mixed-model path with equivalent acceptance, comparable evidence and confirmed model selection where observable. Include setup, lead review, worker effort, retries, integration, elapsed time and owner rework. Avoid giving one path the other's solution. Act on an observed recurring burden using existing retrieval, reuse and affected-check discipline.
 
