@@ -57,6 +57,18 @@ The owner prioritizes selective model mix alongside retrieval and rework improve
 - [Prices](https://platform.claude.com/docs/en/about-claude/pricing): Haiku 5.5 is 1/20 of Sonnet 5.6 on input and output for prompts up to 100k tokens, 1/4 above that.
 - [Anthropic's measurement](https://platform.claude.com/docs/en/about-claude/models/optimizing-for-cost-and-intelligence#orchestrator-strategy-delegate-bulk-work), with an Opus 5.5 lead, not this setup: Haiku 5.5 workers on coding cut cost 32% and pass rate about 4 points, no better than lowering effort.
 
+**Paired test, 2026-12-24** (harness and logs in `skill-os-test/worker-cost`). Sonnet 5.6 alone against a Sonnet 5.6 lead told to delegate to a Haiku 5.5 worker, both at medium effort, three runs each, list-price cost as reported by Claude Code.
+
+| Task | Alone | With Haiku worker | Correct, alone / worker |
+| --- | --- | --- | --- |
+| Lookup over about 60 files, 30 answers | $0.072, 21 s | $0.073, 51 s | 90/90 / 90/90 |
+| Repetitive edit, 21 files plus 3 to leave alone | $0.173, 51 s | $0.101, 77 s | 70/72 / 72/72 |
+
+- The edit saved about 40% because output moved to the cheaper model. The lookup saved nothing: the lead re-read the sources to check the worker.
+- The two misses alone came from one run that swapped the contents of two files.
+- Limits: small synthetic tasks, both too easy to show whether Haiku is weaker; fresh sessions, so long-session effect is untested; delegation was instructed. Allowance impact is unknown.
+- Provisional reading: delegate output-heavy settled edits; keep lookups that the lead will recheck.
+
 **Next observation.** Use a useful bounded task to compare direct execution and an authorized mixed-model path with equivalent acceptance, comparable evidence and confirmed model selection where observable. Include setup, lead review, worker effort, retries, integration, elapsed time and owner rework. Avoid giving one path the other's solution. Act on an observed recurring burden using existing retrieval, reuse and affected-check discipline.
 
 **Decision.** Promote a task-class default only when observed outcomes and the available economic evidence support it. Keep direct execution when handoff outweighs the gain. Record source and cutoff for any usage data. Allowance, tokens and attributable charges answer different questions. Output size and command compression are diagnostic proxies. Leave unavailable measures unknown. Missing cost evidence allows a feasibility or quality conclusion. It leaves savings unknown. Keep required proof and existing spend authority.
