@@ -31,6 +31,8 @@ As of 2026-12-23. Latest skill change is a 2026-12-23 whole-library wording and 
 - Craft references (2026-12-07 and 12-12): neither proved useful; both are gone.
 - Business tests: no-skill baselines were near the maximum, so fix the test before more runs.
 - Handoff tests (2026-12-23, `skill-os-test/coherence/handoff-test`): today's skills found and used an earlier skill's output, unprompted, in 5 of 5 small projects and 5 of 5 cluttered ones with an outdated opposite (84 to 87 files), about 720k tokens. One Sonnet run each, made-up projects, templated filler that some runs searched past; skill selection not tested.
+- First failing-case attempt (2026-12-24, `skill-os-test/failing-case-20261224`): a one-off data correction. A plain Sonnet model did not meaningfully fail in 3 bare calls, so `app-backend` was not run against it. One case only.
+- Second failing-case attempt (2026-12-24, same folder): four changes to a small app with planted knock-on effects. A plain Sonnet agent passed 18 of 18 (382k tokens), so no skill run. One run, small author-made app.
 - Static validation and unit tests establish packaging only.
 - Earlier sibling `skill-os-test` evidence folders are mostly gone; treat references to them as historical.
 
