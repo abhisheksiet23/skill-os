@@ -49,6 +49,14 @@ Two narrower evaluation questions remain: whether copy-only website requests ret
 
 The owner prioritizes selective model mix alongside retrieval and rework improvements. Native worker selection is feasible for a bounded maintenance task. Comparative quality, attributable spend and net savings are still open. The owner reported a five-hour allowance exhausted in about 40 minutes. The historical trace and cause are unavailable. Repeated reads, oversized outputs, duplicate reviews, discarded work and excess reasoning are hypotheses to check against actual work. See [environmental factors](environmental-factors.md) for measurement and host limits.
 
+**Desk research, 2026-12-24.** No matched comparison exists yet, so savings stay unknown.
+
+- Local Claude logs: 10 worker runs against about 3,100 lead calls, about 2% of an estimated $135 at list prices (not a bill or an allowance measure). No worker had a direct-execution twin or a recorded quality result. No worker spawn was found in local Codex logs.
+- Lead context averaged about 154k tokens. Re-reading and writing it made most of the cost, so a handoff matters mainly through what it keeps out of the lead.
+- A general-purpose worker started at about 56k tokens, a web-fetch worker at about 4k.
+- [Prices](https://platform.claude.com/docs/en/about-claude/pricing): Haiku 5.5 is 1/20 of Sonnet 5.6 on input and output for prompts up to 100k tokens, 1/4 above that.
+- [Anthropic's measurement](https://platform.claude.com/docs/en/about-claude/models/optimizing-for-cost-and-intelligence#orchestrator-strategy-delegate-bulk-work), with an Opus 5.5 lead, not this setup: Haiku 5.5 workers on coding cut cost 32% and pass rate about 4 points, no better than lowering effort.
+
 **Next observation.** Use a useful bounded task to compare direct execution and an authorized mixed-model path with equivalent acceptance, comparable evidence and confirmed model selection where observable. Include setup, lead review, worker effort, retries, integration, elapsed time and owner rework. Avoid giving one path the other's solution. Act on an observed recurring burden using existing retrieval, reuse and affected-check discipline.
 
 **Decision.** Promote a task-class default only when observed outcomes and the available economic evidence support it. Keep direct execution when handoff outweighs the gain. Record source and cutoff for any usage data. Allowance, tokens and attributable charges answer different questions. Output size and command compression are diagnostic proxies. Leave unavailable measures unknown. Missing cost evidence allows a feasibility or quality conclusion. It leaves savings unknown. Keep required proof and existing spend authority.
