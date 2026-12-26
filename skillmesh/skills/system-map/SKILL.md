@@ -1,73 +1,97 @@
 ---
 name: system-map
-description: Map an existing code base once, recover its use cases from the code, and save source-linked records that later work can reuse, starting with change impact (which user actions, data and rules a change touches). Use to understand or document what a whole system or module does, or to assess the impact of a change across it; skip single code questions, small known-file edits and specifying new behavior.
+description: Write two readable records of an existing code base, its use cases as built and a source map showing where each one's code is and how it connects. Use to document or understand what a whole system or module does and where it lives; skip single code questions, contained fixes and deciding what the system should do.
 ---
 
 # System Map
 
-**Read the code once, keep what was learned, and use it to answer what a change affects.**
+**Two records: what the system does, and where the code for it is.** They describe the code as built, not what it should do.
 
-- The map belongs to the application's project, not to this skill.
-- A record is only as good as its source line. Without one it is a guess and is marked so.
-- Code shows what the system does. It does not show why, or what it should do.
+Write `use-cases.md` and `source-map.md` in the project's documentation folder, or where the owner says when the source is read-only. Head both with the revision, date and what was left out. Without version control, save a hash of each source file beside them.
 
-## Set the boundary
+## Use cases
 
-- Name the application root, revision, the module or whole system in scope, and the use it is wanted for.
-- Look for an existing map first. Refresh what changed instead of starting over.
-- Read the source only. Write only the map, in the project's existing documentation home, or where the owner says when the source is read-only.
-- Leave out dependencies, generated code, build output and secrets. Say what was left out.
-- A large system: map its entry points and data shallowly, then deepen the module the current use needs.
+One file, never one per use case. Index by area first, then the entries, then the rules. The examples are invented.
 
-## 1. Extract facts without a model
+```text
+Orders: UC-001 Place an order, UC-002 Cancel an order
 
-**Let search, parsers and language tools do the reading.**
+### UC-002 Cancel an order
+**Who:** Customer, own orders only
+**Starts:** Order page, Cancel button
+1. Checks the order has not shipped.
+2. Marks it cancelled and returns the stock.
+3. Requests the refund.
 
-- List entry points: screens and their actions, endpoints, jobs, commands, file imports, message and webhook receivers, database triggers.
-- Link each to the code it calls and the data it reads or writes. Follow links made through strings too: routes, URLs, procedure and table names, configuration.
-- Write a small script where one saves repeated reading, and run it again to refresh. Use whatever parser or language server the project already has. Install nothing without permission.
-- Record what could not be followed, such as reflection, names built at run time or code held only in the database.
+**Otherwise:** Already shipped: refused. Refund fails: order stays cancelled.
+**Rules:** R-01
+**Data:** writes orders, stock_moves · reads customers · unknown: refund log
 
-## 2. Recover use cases
+| Rule | What the code enforces | Where |
+| --- | --- | --- |
+| R-01 | A shipped order cannot be cancelled | orders.py:40, cancel_order.sql:12 |
+```
 
-**Treat each entry point as a candidate, then group those that serve one job.**
+- One use case is one goal a person or outside event achieves, not one screen or endpoint.
+- **Who** is the permission the code checks. With none found: "Anyone who can reach it (no check found)".
+- Plain words. Up to 5 steps and 3 refusals or failures; keep those that change money, data or access. No code names or line numbers.
+- State each rule once, with every place that applies it. Calls do not link copies, so search for the values and messages.
+- **Data** names every table and outside service the source map shows for that use case, and each unknown once.
+- Behavior that looks wrong is described as it is, and listed as a question after the rules.
 
-- Follow the path from the entry point and record actor, trigger, steps, rules, data touched, failure paths and outside effects.
-- Name the use case in the users' words and keep the code's names beside it.
-- Mark actor, purpose and intent as inferred until the owner or a project record confirms them.
-- Behavior that looks wrong is recorded as observed, with the concern. Do not correct it in the description.
-- List entry points and data writers that no use case covers. That list is the coverage gap.
+## Source map
 
-Follow [record format](references/map-records.md).
+Where the code is and how it connects. No opinions, risks or explanations.
 
-## 3. Use the map
+```text
+UC-002 Cancel an order
+  screen    web/order.html          Cancel button     :88
+  server    api/orders.py           cancel            :31
+              reads customers, orders
+  database  db/cancel_order.sql     cancel_order      :5
+              writes orders, stock_moves
+  service   services/refunds.py     request_refund    :14
+              unknown: refund log
+```
 
-**Change impact is the first supported use.**
+Under each step list what it **reads** and **writes**, including lookups made only to check something, and the reads inside procedures it calls.
 
-1. Find the changed symbol, rule, table or screen in the map.
-2. Follow it outwards to callers, readers of the same data and the use cases that reach them.
-   - Search the changed names directly as well. A script can miss links made through constructors, passed functions or strings.
-   - Look for other code that works out the same value. A call link does not show a duplicated rule.
-3. Open the source at each link that matters and confirm it. The map finds candidates; the source decides.
-4. Report affected use cases, what could break, what to test, and where the map could not see.
+Then list by folder and file: what each file holds, in a few words, and the use cases that pass through it.
 
-Other findings, such as conflicting rules, data a script never creates or code nothing seems to call, are noted when met. Do not sweep for them until a task needs them. "Nothing calls it" is a lead to verify, never a reason to delete.
+## Get it right
 
-## Delegate to the lowest capable model
+- **Follow the path to stored data,** including procedures, triggers, queries and page scripts.
+- **A shared name is not a link.** Identify what a call is made on. Find database objects by their definitions, not a naming pattern.
+- **Unknown is not none.** Mark missing code and unfollowed links "unknown". Write "writes none" only when the path was followed to its end.
+- **Build each Data line from the source map,** then compare the two. A name in one and not the other is an error.
+- **Check that the line supports the statement,** not only that it exists. Check every write, permission and rule.
+- Keep secrets and personal data out.
 
-**Give each bounded job to the cheapest model that can pass its check.** Follow [model choice](references/model-choice.md) for the jobs, checks and current model names. Without delegation or a cheaper model, do the work directly; the records are the same.
+Bounded tracing or drafting may go to the lowest capable model; these checks still apply.
+
+## Review
+
+**Others will treat these files as the truth, so the writer does not approve them.** Give a fresh reviewer the two files and the source, not the writer's notes: a model at least as capable as the writer's, never the lowest one used for drafting. The reviewer works from the source to the files, because reading only the text misses what was left out.
+
+1. **Missing use cases:** list the entry points independently. Each is in a use case or named as left out.
+2. **Data:** trace every use case's reads and writes again and compare.
+3. **Claims:** check every Who, Otherwise and rule against its code, and search for other places that apply the same rule.
+4. **Report** each item as wrong, missing or unsupported, with file and line.
+
+Fix them and have the reviewer recheck the fixes. What is still unsettled is marked **unverified** where it appears.
+
+Head both files with the review status: who or which model reviewed, the date, the revision and what was not covered. Without an independent reviewer, write **Not independently reviewed**. An entry whose files have since changed is unverified until rechecked. A review lowers the risk of error but does not remove it: before changing money, data or access on the strength of an entry, open the cited code.
 
 ## Keep it current
 
-- Each record carries its source lines and revision.
-- Before relying on a record, check whether its sources changed. Re-read the changed ones and mark records not yet rechecked as stale.
-- Never refresh a date without rereading the source.
+**A stale record is worse than none.** Update it as part of the change that makes it stale, so code and records are committed together.
 
-## Let other work use it
+1. **Find what changed** since the revision in the header. The by-file list gives the use cases each changed file touches.
+2. **Look for what that list cannot show:** new files and entry points, deleted code, and a changed rule or table used elsewhere.
+3. **Retrace and review only the affected entries,** then move the revision forward. Entries not yet updated are marked unverified.
 
-- Offer one line in the project's instructions: where `use-cases.md` is, and that it describes the code as built. Later work then finds it without this skill.
-- It is a baseline for analysis, design, testing and release checks. It is not the specification: behavior found in code may be a defect.
+Nothing runs this by itself. Offer the project owner this line for `AGENTS.md` or `CLAUDE.md`, and add it only if they agree: "When you change code, update the affected entries in the system map (`use-cases.md`, `source-map.md`)." Changes made without it are caught at the next update by step 1.
 
 ## Hand over
 
-Start with what the person must check, in about 100 words: the answer or what was mapped, the gaps that could change it and the inferred items that need confirmation. Then link the records. Do not repeat them.
+In about 100 words: the review status, what was covered, the unknowns that could mislead and the questions for the owner. Then link the two files.
