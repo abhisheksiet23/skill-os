@@ -2,7 +2,8 @@
 
     python unsaved.py [PROJECT_DIR]
 
-Read-only. Counts come from git; "behind" reflects the last fetch, not the server now.
+Read-only. A folder inside a larger repository is counted on its own files and commits.
+Counts come from git; "behind" reflects the last fetch, not the server now.
 """
 import os, subprocess, sys
 from pathlib import Path
@@ -31,24 +32,27 @@ def inspect(folder, root):
     outside = points_outside(folder, root)
     if outside:
         return f"{name}: NOT CHECKED, its git data is outside this project ({outside})"
-    status = git(folder, "status", "--porcelain", "--untracked-files=all")
+    # A folder without its own .git shares a repository: count only what is under it.
+    shared = not (folder / ".git").exists()
+    only = ["--", "."] if shared else []
+    status = git(folder, "status", "--porcelain", "--untracked-files=all", *only)
     if status is None:
         return f"{name}: NOT CHECKED, git could not read it"
     lines = status.splitlines()
     new = sum(l.startswith("??") for l in lines)
     branch = git(folder, "rev-parse", "--abbrev-ref", "HEAD") or "no commits yet"
     facts = [f"{len(lines) - new} changed and {new} new files not committed" if lines else "nothing uncommitted"]
-    unpushed = git(folder, "rev-list", "--count", "HEAD", "--not", "--remotes")
+    unpushed = git(folder, "rev-list", "--count", "HEAD", "--not", "--remotes", *only)
     if not git(folder, "remote"):
         facts.append("no remote: history exists only here")
     elif unpushed and unpushed != "0":
         facts.append(f"{unpushed} commits on no remote")
-    behind = git(folder, "rev-list", "--count", "HEAD..@{upstream}")
+    behind = git(folder, "rev-list", "--count", "HEAD..@{upstream}", *only)
     if behind and behind != "0":
         facts.append(f"{behind} behind its remote")
     stashes = git(folder, "stash", "list")
     if stashes and not (folder / ".git").is_file():
-        facts.append(f"{len(stashes.splitlines())} stashes")
+        facts.append(f"{len(stashes.splitlines())} stashes" + (" in the shared repository" if shared else ""))
     return f"{name} [{branch}]: " + "; ".join(facts)
 
 
