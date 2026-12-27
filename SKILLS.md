@@ -5,7 +5,7 @@ This is a human review aid, not a routing database. Each skill's description is 
 | Skill | Main job | Boundary |
 | --- | --- | --- |
 | [project-context](skillmesh/skills/project-context/SKILL.md) | Automatic project-owned context, continuation and session assessment | Adopted projects and handoffs; no global memory store or mandatory skill chain |
-| [project-manage](skillmesh/skills/project-manage/SKILL.md) | Outcome control, next-path planning, schedule/AI-tool-spend forecasts and corrective decisions | Tailored AI-led delivery or standalone project review; no simulated roles, routine approval loop or mandatory artifacts |
+| [project-manage](skillmesh/skills/project-manage/SKILL.md) | Outcome control, next-path planning, schedule/AI-tool-spend forecasts and corrective decisions, for one project or a portfolio | Tailored AI-led delivery, standalone project or portfolio review; no simulated roles, routine approval loop or mandatory artifacts |
 | [code-navigation](skillmesh/skills/code-navigation/SKILL.md) | Finding and reading the code a task needs and tracing impact | No required provider or semantic editing; savings are untested |
 | [system-map](skillmesh/skills/system-map/SKILL.md) | Use cases as built and a source map, in two readable files | Draft; formats, accuracy rules and independent review; not requirements for new behavior |
 | [business](skillmesh/skills/business/SKILL.md) | One view of a business idea or question: harm and money checks, a path to something real, pitfalls, and one document later app and website work can build on | New single skill, still being tried; overlaps the six business and research skills below |
