@@ -35,6 +35,8 @@ Omit sections that do not apply. Use project names and existing structure.
 - State any rule list, such as what voids an approval, once.
 
 ## Use cases and acceptance
+
+Where the project has a record of use cases as built, never edit a built entry to express a wish. For a migration, put new use cases in a new file, each naming the ones it replaces. For maintenance, append them to the existing file, marked **Not built**, under new ids.
 **Give each flow the smallest form that leaves nothing to guess.**
 
 - Default to one table for the flows: each row has the flow, its required behavior and its examples.

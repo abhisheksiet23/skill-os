@@ -5,7 +5,7 @@ description: Write two readable records of an existing code base, its use cases 
 
 # System Map
 
-**Two records: what the system does, and where the code for it is.** They describe the code as built, not what it should do.
+**Two records: what the system does, and where the code for it is.** They describe the code as built; only planned entries, marked as such, say what it should do.
 
 Write `use-cases.md` and `source-map.md` in the project's documentation folder, or where the owner says when the source is read-only. Head both with the revision, date and what was left out. Without version control, save a hash of each source file beside them.
 
@@ -58,6 +58,20 @@ Under each step list what it **reads** and **writes**, including lookups made on
 
 Then list by folder and file: what each file holds, in a few words, and the use cases that pass through it.
 
+## Old and new
+
+Keep what exists, what was decided and what is planned apart.
+
+- **As built:** the two records. A wish never edits an entry.
+- **Decisions:** `decisions.md`, one line for each use case the owner has ruled on: keep, change, replace or retire, with the date. A refresh never overwrites it. A retired feature whose code remains is still reachable until removed: say so.
+- **New use cases:** where they go depends on the project.
+  - **Migration,** a new system replacing this one: a new file, `use-cases-next.md`, each entry naming the ids it replaces. `use-cases.md` stays the old system's record.
+  - **Maintenance,** the same code carrying on: append to `use-cases.md` under the next free id, marked **Not built**. A planned change to a built use case is its own entry naming it. Once built, check the code, rewrite as built and remove the mark.
+
+Take the project type from its records; ask when they do not say.
+
+**Ids are permanent.** A refresh starts from the existing ids and never renumbers or reuses one.
+
 ## Get it right
 
 - **Follow the path to stored data,** including procedures, triggers, queries and page scripts.
@@ -88,7 +102,7 @@ Head both files with the review status: who or which model reviewed, the date, t
 
 1. **Find what changed** since the revision in the header. The by-file list gives the use cases each changed file touches.
 2. **Look for what that list cannot show:** new files and entry points, deleted code, and a changed rule or table used elsewhere.
-3. **Retrace and review only the affected entries,** then move the revision forward. Entries not yet updated are marked unverified.
+3. **Retrace and review only the affected entries,** then move the revision forward. Entries not yet updated are marked unverified. Keep **Not built** entries; they have no code to check.
 
 Nothing runs this by itself. Offer the project owner this line for `AGENTS.md` or `CLAUDE.md`, and add it only if they agree: "When you change code, update the affected entries in the system map (`use-cases.md`, `source-map.md`)." Changes made without it are caught at the next update by step 1.
 
