@@ -53,6 +53,8 @@ One run on private work code; details stay outside this repository. Keep adding 
 
 - **Applied, untested (2026-12-28):** one sentence in app-backend asks for forged and second-route cases on protections. The other drafted wording was dropped or held after a devil's-advocate pass; removing a protection to watch a test fail would not have found the missing cases.
 
+- **Blood Browser not adopted (2026-12-29, read only, not run).** [Blood Browser](https://github.com/context-dot-dev/blood-browser) is a free, small headless browser. It is pre-alpha, its pages can differ from Chrome, and on Windows it has no MCP or server mode. No skill change: skills name no browser, and no current failure needs one. Revisit for bulk crawling that existing tools cannot afford.
+
 ## Parked choices and attribution
 
 **A2UI:** the owner parked protocol work after the bounded application POC. Retain task-fit component reuse and innovation; do not interpret a known-library preference as protocol adoption, a universal vendor or permission to migrate an application. Revisit for an actual agent-composed interface need, after checking current protocol/renderer/host compatibility and incremental value. Prior assessment sources: [A2UI announcement](https://developers.googleblog.com/a2ui-10-build-delightful-fast-reliable-agentic-experiences/), [MCP Apps guide](https://a2ui.org/guides/a2ui-in-mcp-apps/). These links are provenance, not current compatibility verification.
