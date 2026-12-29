@@ -28,6 +28,31 @@ As of 2026-11-23. This record replaces completed work in the future backlog. It 
 - **Tracking:** use metadata-only project-local collection for purposeful operations. Avoid sensitive payloads and double counting; logging must not block useful work. Collection availability is implemented, but low-overhead recurring value and savings remain open. The [tracking contract](use-tracking.md#records-and-limits) owns exact behavior; no dashboard or automatic collector is required.
 - **Cleanup and retention:** generated packages, dependency caches and disposable evaluation runs can retire while maintained inputs, accepted decisions, attribution and recovery records remain. Rebuild caches when needed. Update the current view and repair its consumers together; moving an authoring diary elsewhere does not make it useful context.
 
+## Lessons from mapping one large feature (2026-12-28)
+
+One run on private work code; details stay outside this repository. Keep adding here as that exercise continues. These are observations, not yet skill changes.
+
+- **Independent review is worth its cost.** The single-writer map read plausibly but traced the wrong read path, missed a write-side access gap and an edit allowed in a closed state, and missed second places applying a rule. A fresh reviewer working from source to map found them.
+- **Errors clustered where the writer inferred from names or one path:** an unused method taken as live, a detail call taken as the view call, screen limits taken as server rules.
+- **Check settings, not only code.** Whether a permission check runs can depend on configuration; say what the committed settings do and what deployment could change.
+- **system-map gaps to watch:** no help choosing a slice when a feature is too large; no guidance on screen-only rules, automatic (background) writers, or counting layers for a redesign.
+- **The map fed design directly, with holes.** Use cases and rules became the guarantees of a leaner design; the full status list, data access engine and background writers were missing and had to be marked unknown. A map meant for redesign should ask for those.
+- **Test value comes from real work.** This exercise found things the synthetic cases could not; its accuracy against plain search is still unmeasured.
+
+- **Confirm what is being built before designing.** The design step redesigned the studied application; the owner wanted a general framework distilled from it. The questions asked were all about the old application, so they never exposed the misreading. Ask early: rebuild, extend, or take the lessons elsewhere.
+- **A starter is proved by tests that fail without the protection.** Removing the record-access rule or the client filter each failed one test. Passing on the first run alone showed little.
+- **app-backend's required API collection was not produced** for a new starter; in-process tests covered the HTTP surface. Watch whether the requirement earns its cost in this case.
+
+- **A framework needs a small fictional project to be judged** (owner). The master lists it forced in exposed a second protection class (shared data) that a lone work record had not.
+- **Turn "remember to check" into something that fails.** Applying access filters by type, refusing saves without a permission check and testing for bypass calls removed reliance on each feature's author. app-backend asks for enforcement at authoritative boundaries but not for this.
+- **Running the screens found what builds and tests did not:** a sign-in box that kept the previous user's token, a dropdown with no prompt and a table not filling its box.
+
+- **Passing tests and a confident summary hid real holes.** The starter passed all its tests and a browser walk, then an independent reviewer reproduced a cross-client overwrite, a space in a code granting another site, and a handler timeout stopping the app. The author's tests shared the author's assumptions.
+- **Make the reviewer attack the promises and remove each fix.** Its recheck found an incomplete fix and two tests that passed without their fix. Candidate for app-qa and app-backend: a test for a protection counts only if it fails without it.
+- **Candidate app-backend guidance:** ORM-level checks can compare a hand-built object with itself; ownership fields need to be part of the database write condition.
+
+- **Applied, untested (2026-12-28):** one sentence in app-backend asks for forged and second-route cases on protections. The other drafted wording was dropped or held after a devil's-advocate pass; removing a protection to watch a test fail would not have found the missing cases.
+
 ## Parked choices and attribution
 
 **A2UI:** the owner parked protocol work after the bounded application POC. Retain task-fit component reuse and innovation; do not interpret a known-library preference as protocol adoption, a universal vendor or permission to migrate an application. Revisit for an actual agent-composed interface need, after checking current protocol/renderer/host compatibility and incremental value. Prior assessment sources: [A2UI announcement](https://developers.googleblog.com/a2ui-10-build-delightful-fast-reliable-agentic-experiences/), [MCP Apps guide](https://a2ui.org/guides/a2ui-in-mcp-apps/). These links are provenance, not current compatibility verification.

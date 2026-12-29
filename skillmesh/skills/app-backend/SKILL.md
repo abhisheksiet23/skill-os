@@ -129,6 +129,7 @@ Match proof to the work. Prove coherent increments before expanding unverified w
   - Otherwise say it has not been run.
   - A script request does not call for a new test project or API collection.
 - **Application behavior:** test business invariants and API/data boundaries with meaningful unit/integration checks.
+  - For a protection such as access, ownership or duplicate handling, test the forged and second-route cases, not only the normal request: another user's record within the same tenant, a hand-built payload or object, the same call twice at once.
   - Run affected checks in the selected API suite against the authorized development/test API, plus the agreed regression set, before handoff.
   - For any HTTP surface change, handoff names the collection path and what was added or updated.
   - If none exists, it has no assertions, or it was never run with its command-line runner (the Hoppscotch CLI by default) against the local/test target, the work is not complete. When something blocks the run, report the exact blocker and the pending execution.
